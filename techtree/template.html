@@ -96,9 +96,7 @@ td.num, th.num { text-align: right; }
   position: absolute; top: 0; bottom: 0; background: var(--paper); display: flex; flex-direction: column;
   transition: transform 140ms ease-out; z-index: 2;
 }
-#works { left: 0; width: var(--panel-l); border-right: 1px solid var(--ink-2); }
 #detail { right: 0; width: var(--panel-r); border-left: 1px solid var(--ink-2); }
-#works.shut { transform: translateX(-101%); }
 #detail.shut { transform: translateX(101%); }
 .panel.shut { visibility: hidden; transition: transform 140ms ease-out, visibility 0s 140ms; }
 @media (prefers-reduced-motion: reduce) { .panel, .panel.shut { transition: none; } }
@@ -108,15 +106,40 @@ td.num, th.num { text-align: right; }
 .tools input[type=search] { flex: 1; min-width: 0; }
 .tools label { display: flex; gap: 6px; align-items: center; }
 .scroll { flex: 1; overflow: auto; min-height: 0; }
-#works td:first-child, #works th:first-child { border-left: 0; }
-#works td:last-child, #works th:last-child { border-right: 0; }
-#works table { table-layout: fixed; }
-#works th:nth-child(2) { width: 92px; }
-#works th:nth-child(3) { width: 74px; }
-#works td { overflow: hidden; text-overflow: ellipsis; }
-#works tbody tr { cursor: pointer; scroll-margin-top: 28px; }
-#works tbody tr:hover td { background: var(--ink); color: var(--paper); }
-#works tbody tr.on td { background: var(--ink-2); color: var(--paper); }
+#works { flex: 1; overflow: auto; }
+#works .inner { max-width: 1280px; margin: 0 auto; padding: 0 20px 32px; }
+#works .tools { position: sticky; top: 0; z-index: 1; background: var(--paper); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 16px 0 12px; border-bottom: 1px solid var(--hair); }
+#works h1 { font-size: 22px; flex-basis: 100%; }
+.qwrap { position: relative; display: flex; flex: 1 1 260px; max-width: 420px; }
+.qwrap input { flex: 1; min-width: 0; padding: 7px 30px 7px 10px; font-size: 15px; border-color: #b9b9b9; }
+.qwrap input::-webkit-search-cancel-button { display: none; }
+.qwrap input:focus { border-color: var(--ink); outline: 0; }
+#qclear { position: absolute; right: 2px; top: 2px; bottom: 2px; width: 28px; padding: 0; border: 0; box-shadow: none; background: none; color: var(--soft); font-size: 16px; text-transform: none; }
+#qclear:hover, #qclear:focus { background: none; color: var(--ink); }
+#qclear:active { transform: none; }
+.mfilter, .sorter { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.sorter { font-size: 12px; color: var(--soft); gap: 2px; }
+.sorter span { margin-right: 4px; }
+.mfilter button, .sorter button { display: inline-flex; align-items: center; gap: 5px; padding: 2px 6px 2px 2px; border: 1px solid transparent; box-shadow: none; background: none; color: var(--soft); font-size: 12px; text-transform: none; letter-spacing: 0; }
+.sorter button { padding: 2px 8px; }
+.mfilter button:hover, .mfilter button:focus, .sorter button:hover, .sorter button:focus { background: #f0f0f0; color: var(--ink); }
+.mfilter button:active, .sorter button:active { transform: none; }
+.mfilter button[aria-pressed="true"], .sorter button[aria-pressed="true"] { transform: none; background: #ececec; color: var(--ink); border-color: var(--ink); }
+.mfilter.any button[aria-pressed="false"] .mt { opacity: 0.4; }
+#works .tools label { display: flex; gap: 6px; align-items: center; font-size: 12px; color: var(--soft); }
+#works .status { flex-basis: 100%; font-size: 12px; color: var(--soft); padding: 0; border: 0; }
+.wlist { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); column-gap: 28px; }
+.wlist li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 8px 10px 9px; border-bottom: 1px solid var(--hair); border-left: 3px solid transparent; cursor: pointer; scroll-margin-top: 170px; }
+.wlist li:hover { background: #f3f3f3; }
+.wlist li.on { background: #efeaf8; border-left-color: var(--ink-2); }
+.wlist .w { flex: 1; min-width: 0; }
+.wlist .t { font-weight: 600; line-height: 1.3; }
+.wlist .s { font-size: 12px; color: var(--soft); margin-top: 1px; }
+.wlist .dots { display: flex; flex-wrap: wrap; gap: 2px; margin-top: 5px; }
+.wlist .dots i { width: 8px; height: 8px; background: var(--bc); }
+.wlist .mt { margin-top: 2px; }
+.wlist .empty { cursor: default; color: var(--soft); grid-column: 1 / -1; border-bottom: 0; }
+.phead a { font-size: 13px; color: var(--ink-2); flex: 1; }
 .ref { font-style: italic; }
 .status { padding: 4px 12px; border-top: 1px solid var(--ink-2); flex: none; }
 
@@ -124,18 +147,11 @@ svg text { font-family: var(--font); font-size: 12px; }
 .lane line { stroke: var(--hair); stroke-width: 1; }
 .lane text { font-size: 13px; font-weight: 600; fill: var(--soft); }
 .node { cursor: pointer; }
-.node rect.box { fill: var(--paper); stroke: var(--ink); stroke-width: 1; }
-.node text { fill: var(--ink); }
+.node rect.box { fill: var(--bc); stroke: var(--bc); stroke-width: 1; }
+.node text { fill: #fff; }
 .node .n { text-anchor: end; }
-.node:hover rect.box { stroke-width: 2; }
-.node.lit rect.box { fill: var(--ink); }
-.node.lit text { fill: var(--paper); }
-.node.near rect.box { stroke-width: 2; }
-.node.sel rect.box { fill: var(--ink-2); stroke: var(--ink-2); }
-.node.sel text { fill: var(--paper); }
-.node rect.br { stroke: none; }
-.node.dim rect { stroke: var(--dim); }
-.node.dim rect.br { stroke: none; opacity: 0.35; }
+.node:hover rect.box, .node.near rect.box, .node.lit rect.box, .node.sel rect.box { stroke: var(--ink); stroke-width: 2; }
+.node.dim rect.box { fill-opacity: 0.14; stroke-opacity: 0.3; }
 .node.dim text { fill: var(--dim-text); }
 .edge { fill: none; stroke: var(--ink); stroke-width: 1; marker-end: url(#ah); }
 .edge.rev { marker-end: none; marker-start: url(#ah-rev); }
@@ -184,7 +200,10 @@ svg text { font-family: var(--font); font-size: 12px; }
   .bar #treectl { order: 3; flex-basis: 100%; }
   .bar #treectl .div, #zlabel, #selstat { display: none; }
   .bar button, .bar nav a { padding-top: 5px; padding-bottom: 5px; }
-  :root { --panel-l: 100vw; --panel-r: 100vw; }
+  :root { --panel-r: 100vw; }
+  #works .inner { padding: 0 12px 24px; }
+  #works .tools { position: static; }
+  .wlist { grid-template-columns: 1fr; }
   #drawer { height: clamp(200px, 44%, 380px); }
   #drawer .grid { grid-template-columns: 1fr; }
 }
@@ -251,9 +270,6 @@ svg text { font-family: var(--font); font-size: 12px; }
   <span class="mark">Sci-fi tech tree</span>
   <span class="grp" id="treectl">
     <span class="div"></span>
-    <button id="t-works" aria-pressed="false" aria-controls="works">Works</button>
-    <button id="t-detail" aria-pressed="false" aria-controls="detail">Details</button>
-    <span class="div"></span>
     <button id="z-out" aria-label="Zoom out">&minus;</button>
     <button id="z-in" aria-label="Zoom in">+</button>
     <button id="z-fit">Fit</button>
@@ -264,7 +280,7 @@ svg text { font-family: var(--font); font-size: 12px; }
   <span id="selstat"></span>
   <button id="clear" hidden>Clear</button>
   <span class="spacer"></span>
-  <nav><a href="#" id="nav-tree">Tree</a><a href="#about" id="nav-about">About</a></nav>
+  <nav><a href="#" id="nav-tree">Tree</a><a href="#works" id="nav-works">Works</a><a href="#about" id="nav-about">About</a></nav>
 </header>
 
 <main id="stage">
@@ -278,24 +294,8 @@ svg text { font-family: var(--font); font-size: 12px; }
     <g id="vp"><g id="lanes"></g><g id="edges"></g><g id="nodes"></g></g>
   </svg>
 
-  <section class="panel shut" id="works" aria-label="Works">
-    <div class="phead"><h2>Works</h2><button data-close="works">Hide</button></div>
-    <div class="tools">
-      <input type="search" id="q" placeholder="Title or author" aria-label="Filter works by title or author">
-      <select id="medium" aria-label="Medium"><option value="">All media</option></select>
-      <label style="flex-basis:100%"><input type="checkbox" id="unmapped"> Show works with 0 nodes</label>
-    </div>
-    <div class="scroll">
-      <table>
-        <thead><tr><th>Title</th><th>Medium</th><th class="num">Nodes</th></tr></thead>
-        <tbody id="rows"></tbody>
-      </table>
-    </div>
-    <div class="status" id="status"></div>
-  </section>
-
   <aside class="panel shut" id="detail" aria-label="Details">
-    <div class="phead"><h2>Details</h2><button data-close="detail">Hide</button></div>
+    <div class="phead"><a href="#works">&larr; All works</a><button data-close="detail">Close</button></div>
     <div class="scroll"><div id="dbody" class="dbody" aria-live="polite"></div></div>
   </aside>
 
@@ -303,6 +303,18 @@ svg text { font-family: var(--font); font-size: 12px; }
   <div id="drawer" class="shut"></div>
   <div id="tip" hidden></div>
 </main>
+
+<div id="works" hidden><div class="inner">
+  <div class="tools">
+    <h1>Works</h1>
+    <div class="qwrap"><input type="search" id="q" placeholder="Search titles and authors" aria-label="Search works by title or author"><button id="qclear" type="button" aria-label="Clear search" hidden>×</button></div>
+    <div class="mfilter" id="mfilter" role="group" aria-label="Filter by medium"></div>
+    <div class="sorter" id="sorter" role="group" aria-label="Sort"><span>Sort</span><button type="button" data-s="title">Title</button><button type="button" data-s="year">Year</button><button type="button" data-s="ideas">Most ideas</button></div>
+    <label><input type="checkbox" id="unmapped"> Include works not on the tree yet</label>
+    <div class="status" id="status"></div>
+  </div>
+  <ul class="wlist" id="rows"></ul>
+</div></div>
 
 <div id="about" hidden><div class="inner" id="about-inner"></div></div>
 
@@ -329,23 +341,14 @@ let hover = null;    // work id previewed from the list
 const activeWork = () => (hover !== null ? D.works[hover] : sel && sel.kind === "work" ? D.works[sel.id] : null);
 
 // ---------------------------------------------------------------- panels
-const open = { works: false, detail: false };
-function setPanel(name, on, remember = true) {
-  if (on && innerWidth <= 700) {
-    const other = name === "works" ? "detail" : "works";
-    if (open[other]) setPanel(other, false, false);
-  }
+const open = { detail: false };
+function setPanel(name, on) {
   open[name] = on;
   $(name).classList.toggle("shut", !on);
-  $("t-" + name).setAttribute("aria-pressed", on);
-  if (remember) store.set(name, on);
   if (typeof layDrawer === "function" && $("drawer")) layDrawer();
 }
-for (const name of ["works", "detail"]) {
-  $("t-" + name).addEventListener("click", () => setPanel(name, !open[name]));
-  document.querySelector(`[data-close="${name}"]`).addEventListener("click", () => setPanel(name, false));
-}
-const insets = () => ({ l: open.works ? $("works").offsetWidth : 0, r: open.detail ? $("detail").offsetWidth : 0 });
+document.querySelector('[data-close="detail"]').addEventListener("click", () => go(null));
+const insets = () => ({ l: 0, r: open.detail ? $("detail").offsetWidth : 0 });
 
 // ---------------------------------------------------------------- view transform
 const view = { k: 1, x: 0, y: 0 };
@@ -489,7 +492,7 @@ function endPointer(ev) {
 svg.addEventListener("pointerup", endPointer);
 svg.addEventListener("pointercancel", endPointer);
 addEventListener("keydown", (ev) => {
-  if (ev.target.matches("input, select, textarea") || ev.metaKey || ev.ctrlKey || !$("about").hidden) return;
+  if (ev.target.matches("input, select, textarea") || ev.metaKey || ev.ctrlKey || $("stage").hidden) return;
   const s = stageSize();
   if (ev.key === "+" || ev.key === "=") zoomAt(1.25, s.w / 2, s.h / 2);
   else if (ev.key === "-") zoomAt(0.8, s.w / 2, s.h / 2);
@@ -519,9 +522,10 @@ function buildGraph() {
     g.setAttribute("tabindex", "0");
     g.setAttribute("role", "button");
     g.dataset.id = n.id;
+    g.style.setProperty("--bc", `var(--b-${n.branch})`);
     g.setAttribute("aria-label", `${n.label}, ${worksOf[n.id].length} works`);
     const lines = n.lines.map((l, i) => `<text x="12" y="${padY + lineH * (i + 1) - 4}">${esc(l)}</text>`).join("");
-    g.innerHTML = `<rect class="box" width="${nodeW}" height="${n.h}"/><rect class="br" width="4" height="${n.h}" fill="var(--b-${n.branch})"/>${lines}<text class="n" x="${nodeW - 8}" y="${padY + lineH - 4}">${worksOf[n.id].length}</text>`;
+    g.innerHTML = `<rect class="box" width="${nodeW}" height="${n.h}"/>${lines}<text class="n" x="${nodeW - 8}" y="${padY + lineH - 4}">${worksOf[n.id].length}</text>`;
     g.addEventListener("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go({ kind: "node", id: n.id }); } });
     g.addEventListener("pointerenter", () => showTip(n));
     g.addEventListener("pointerleave", hideTip);
@@ -572,34 +576,55 @@ function showTip(n) {
 function hideTip() { $("tip").hidden = true; }
 
 // ---------------------------------------------------------------- works list
-function visibleWorks() {
-  const q = $("q").value.trim().toLowerCase(), m = $("medium").value, all = $("unmapped").checked;
-  const node = sel && sel.kind === "node" ? sel.id : null;
-  return D.works.filter((w) =>
-    (all || w.tech.length || (sel && sel.kind === "work" && sel.id === w.id)) &&
-    (!m || w.medium === m) &&
-    (!node || w.tech.includes(node)) &&
-    (!q || w.title.toLowerCase().includes(q) || (w.author || "").toLowerCase().includes(q)));
+const MEDIA = Object.entries(D.works.reduce((a, w) => (a[w.medium] = (a[w.medium] || 0) + 1, a), {})).sort((a, b) => b[1] - a[1]).map((e) => e[0]);
+let medium = "", sortBy = "title", lastWork = null;
+const LANE_ORDER = Object.fromEntries(D.lanes.map((l, i) => [l.id, i]));
+function matches(w, m) {
+  const q = $("q").value.trim().toLowerCase(), all = $("unmapped").checked;
+  return (all || w.tech.length) && (!m || w.medium === m) &&
+    (!q || w.title.toLowerCase().includes(q) || (w.author || "").toLowerCase().includes(q));
 }
+const SORTS = {
+  title: () => 0,
+  year: (a, b) => (a.year || 9999) - (b.year || 9999),
+  ideas: (a, b) => b.tech.length - a.tech.length,
+};
+const ideas = (n) => `${n} ${n === 1 ? "idea" : "ideas"}`;
 function renderList() {
-  const list = visibleWorks();
-  $("rows").innerHTML = list.map((w) =>
-    `<tr data-id="${w.id}" class="${sel && sel.kind === "work" && sel.id === w.id ? "on" : ""}">` +
-    `<td class="t${w.path ? "" : " ref"}" title="${esc(w.title)}">${esc(w.title)}</td><td>${mtile(w.medium)}</td><td class="num">${w.tech.length}</td></tr>`).join("");
-  const node = sel && sel.kind === "node" ? ` · node: ${nodeById[sel.id].label}` : "";
-  $("status").textContent = `${fmt(list.length)} of ${fmt(D.works.length)} works${node}`;
+  const pool = D.works.filter((w) => matches(w, ""));
+  const list = pool.filter((w) => !medium || w.medium === medium).sort(SORTS[sortBy]);
+  $("qclear").hidden = !$("q").value;
+  $("mfilter").classList.toggle("any", !!medium);
+  $("mfilter").innerHTML = MEDIA.map((m) =>
+    `<button type="button" data-m="${esc(m)}" aria-pressed="${medium === m}">${mtile(m)}${pool.filter((w) => w.medium === m).length}</button>`).join("");
+  for (const b of $("sorter").querySelectorAll("button")) b.setAttribute("aria-pressed", b.dataset.s === sortBy);
+  $("rows").innerHTML = list.map((w) => {
+    const sub = [w.author, w.year, w.tech.length ? ideas(w.tech.length) : "not on the tree yet"].filter(Boolean).map(esc).join(" · ");
+    const dots = [...w.tech].sort((a, b) => LANE_ORDER[nodeById[a].branch] - LANE_ORDER[nodeById[b].branch])
+      .map((t) => `<i ${bc(t)} title="${esc(nodeById[t].label)}"></i>`).join("");
+    return `<li data-id="${w.id}" tabindex="0" class="${lastWork === w.id ? "on" : ""}">` +
+      `<div class="w"><div class="t${w.path ? "" : " ref"}">${esc(w.title)}</div><div class="s">${sub}</div>${dots ? `<div class="dots">${dots}</div>` : ""}</div>${mtile(w.medium)}</li>`;
+  }).join("") || `<li class="empty">No works match.</li>`;
+  $("status").textContent = `${fmt(list.length)} ${list.length === 1 ? "work" : "works"}`;
 }
 $("rows").addEventListener("click", (ev) => {
-  const tr = ev.target.closest("tr");
-  if (tr) go({ kind: "work", id: +tr.dataset.id });
+  const li = ev.target.closest("li[data-id]");
+  if (li) go({ kind: "work", id: +li.dataset.id });
 });
-$("rows").addEventListener("mouseover", (ev) => {
-  const tr = ev.target.closest("tr");
-  const id = tr ? +tr.dataset.id : null;
-  if (id !== hover) { hover = id; paint(); }
+$("rows").addEventListener("keydown", (ev) => {
+  const li = ev.target.closest("li[data-id]");
+  if (li && ev.key === "Enter") go({ kind: "work", id: +li.dataset.id });
 });
-$("rows").addEventListener("mouseleave", () => { hover = null; paint(); });
-for (const id of ["q", "medium", "unmapped"]) $(id).addEventListener("input", renderList);
+$("mfilter").addEventListener("click", (ev) => {
+  const b = ev.target.closest("button");
+  if (b) { medium = medium === b.dataset.m ? "" : b.dataset.m; renderList(); }
+});
+$("sorter").addEventListener("click", (ev) => {
+  const b = ev.target.closest("button");
+  if (b) { sortBy = b.dataset.s; renderList(); }
+});
+$("qclear").addEventListener("click", () => { $("q").value = ""; renderList(); $("q").focus(); });
+for (const id of ["q", "unmapped"]) $(id).addEventListener("input", renderList);
 
 // ---------------------------------------------------------------- details
 const bc = (id) => `style="--bc:var(--b-${nodeById[id].branch})"`;
@@ -632,8 +657,8 @@ function renderDetail() {
     }).filter((r) => r.shared).sort((a, b) => b.score - a.score || b.shared - a.shared).slice(0, 10);
     el.innerHTML = `<h2${w.path ? "" : ' class="ref"'}>${esc(w.title)}</h2><p class="meta">${meta}</p>
       ${w.about ? `<p class="lede">${esc(w.about)}</p>` : ""}
-      <h3>Nodes <span class="c">${w.tech.length}</span></h3>
-      ${w.tech.length ? `<dl>${w.tech.map((t) => `<dt>${nodeLink(t)}</dt>${w.why[t] ? `<dd>${esc(w.why[t])}</dd>` : ""}`).join("")}</dl>` : `<p class="none">0 nodes.</p>`}
+      <h3>Ideas <span class="c">${w.tech.length}</span></h3>
+      ${w.tech.length ? `<dl>${w.tech.map((t) => `<dt>${nodeLink(t)}</dt>${w.why[t] ? `<dd>${esc(w.why[t])}</dd>` : ""}`).join("")}</dl>` : `<p class="none">Not on the tree yet.</p>`}
       ${related.length ? `<h3>Closest works</h3><table><thead><tr><th>Title</th><th>Medium</th><th class="num">Shared</th></tr></thead>
         <tbody>${related.map((r) => `<tr data-id="${r.o.id}"><td class="t${r.o.path ? "" : " ref"}" title="${esc(r.o.title)}">${esc(r.o.title)}</td><td>${mtile(r.o.medium)}</td><td class="num">${r.shared}</td></tr>`).join("")}</tbody></table>` : ""}
       ${w.tags.length ? `<h3>Tags</h3><p class="tags">${w.tags.map((t) => "#" + esc(t)).join(" ")}</p>` : ""}`;
@@ -696,10 +721,8 @@ function renderAbout() {
     <section><h2><span class="sec">2</span> How to use it</h2>
       <ul>
         <li>Select a node to read about it, see what it requires and unlocks, and list every work that depicts it.</li>
-        <li>Select a work from the Works panel to fill in its nodes. Hover a filled node, or open Details, to read why that node applies to that work.</li>
-        <li>Hover a row in the Works panel to preview its nodes without selecting it.</li>
+        <li>Open Works to browse or search every work. Select one to see its ideas filled in on the tree, with the reason each applies.</li>
         <li>Drag to pan. Scroll to pan; pinch or Ctrl+scroll to zoom. Keys: <code>+</code> <code>-</code> zoom, <code>0</code> reset, <code>Esc</code> clear.</li>
-        <li>The Works and Details buttons slide each panel in and out.</li>
         <li>Every selection has its own address. Copy the URL to share a node or a work.</li>
       </ul></section>
     <section><h2><span class="sec">3</span> Where the data comes from</h2>
@@ -723,7 +746,7 @@ function renderAbout() {
 // ---------------------------------------------------------------- routing
 function parse() {
   const h = decodeURIComponent(location.hash.slice(1));
-  if (h === "about") return "about";
+  if (h === "about" || h === "works") return h;
   const m = h.match(/^(work|node)=(.+)$/);
   if (!m) return null;
   if (m[1] === "node") return nodeById[m[2]] ? { kind: "node", id: m[2] } : null;
@@ -736,39 +759,41 @@ function go(s) {
   if (target) location.hash = target;
   else { history.pushState(null, "", location.pathname + location.search); route(); }
 }
+let worksTop = 0;
 function route() {
   const r = parse();
-  const about = r === "about";
-  $("about").hidden = !about;
-  $("stage").hidden = about;
-  $("treectl").hidden = about;
-  $("nav-about").classList.toggle("on", about);
-  $("nav-tree").classList.toggle("on", !about);
-  if (about) { $("selstat").textContent = ""; $("clear").hidden = true; return; }
+  const page = typeof r === "string" ? r : "tree";
+  if (!$("works").hidden && page !== "works") worksTop = $("works").scrollTop;
+  $("about").hidden = page !== "about";
+  $("works").hidden = page !== "works";
+  $("stage").hidden = page !== "tree";
+  $("treectl").hidden = page !== "tree";
+  for (const p of ["tree", "works", "about"]) $("nav-" + p).classList.toggle("on", p === page);
+  if (page !== "tree") {
+    $("selstat").textContent = ""; $("clear").hidden = true;
+    if (page === "works") { renderList(); $("works").scrollTop = worksTop; }
+    return;
+  }
   sel = r;
-  hover = null;
-  setPanel("detail", !!sel && sel.kind === "work", false);
+  if (sel && sel.kind === "work") lastWork = sel.id;
+  setPanel("detail", !!sel && sel.kind === "work");
   renderCard();
-  renderList(); renderDetail(); paint();
+  renderDetail(); paint();
   $("clear").hidden = !sel;
   $("selstat").textContent = !sel ? ""
     : sel.kind === "node" ? `Node: ${nodeById[sel.id].label} · ${worksOf[sel.id].length} works`
-    : `Work: ${D.works[sel.id].title} · ${D.works[sel.id].tech.length} nodes`;
+    : `Work: ${D.works[sel.id].title} · ${ideas(D.works[sel.id].tech.length)}`;
   if (sel && sel.kind === "node") focusNode(sel.id);
-  else if (sel) reveal(D.works[sel.id].tech, false);
-  const on = $("rows").querySelector("tr.on");
-  if (on) on.scrollIntoView({ block: "nearest" });
+  else if (sel && D.works[sel.id].tech.length) frame(...nodeBox(D.works[sel.id].tech), 1);
 }
 $("clear").addEventListener("click", () => go(null));
 addEventListener("hashchange", route);
 addEventListener("popstate", route);
 
-for (const m of [...new Set(D.works.map((w) => w.medium))].sort()) $("medium").add(new Option(m, m));
+
 buildGraph();
 renderAbout();
-const wide = innerWidth >= 1100;
-setPanel("works", store.get("works", wide), false);
-setPanel("detail", false, false);
+setPanel("detail", false);
 home();
 route();
 </script>
