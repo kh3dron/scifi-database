@@ -2,6 +2,8 @@
 rate: 6
 author: Gord Sellar
 read: 10/22/2022
+tech:
+  - uplift
 ---
 
 #intelligence #uplifting 

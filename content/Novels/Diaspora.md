@@ -1,5 +1,19 @@
 ---
 author: "[[Greg Eagan]]"
+tech:
+  - upload
+  - digital-natives
+  - clones
+  - robots
+  - editable
+  - speed
+  - probes
+  - body-mod
+  - genetic
+  - backups
+  - sim-society
+  - physics-eng
+  - speciation
 ---
 
 #von-neumann-like #technical #dimensionality #flesh #self-manipulation 

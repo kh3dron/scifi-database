@@ -2,6 +2,8 @@
 rate: 3
 author: Gregory Ruth
 read: 10/1/2022
+tech:
+  - ai-takeover
 ---
 
 #matrix 

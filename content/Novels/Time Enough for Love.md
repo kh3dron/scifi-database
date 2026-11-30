@@ -1,5 +1,12 @@
 ---
 Author: "[[Robert Heinlein]]"
+tech:
+  - young
+  - cloning
+  - colonies
+  - machine-personhood
+  - genetic
+  - human-ai-bonds
 ---
 #romance 
 

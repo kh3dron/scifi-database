@@ -1,3 +1,13 @@
+---
+tech:
+  - synthetic-life
+  - machine-personhood
+  - ai-companions
+  - colonies
+  - editable
+  - human-ai-bonds
+  - machine-rights
+---
 - Saw Thanksgiving break of 2017, first visit home from college. 
 - [[Syd Mead]]
 - [[Philip K. Dick]]

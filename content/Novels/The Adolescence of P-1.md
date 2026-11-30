@@ -1,3 +1,8 @@
+---
+tech:
+  - ai-takeover
+  - machine-personhood
+---
 #computation #politics 
 
 

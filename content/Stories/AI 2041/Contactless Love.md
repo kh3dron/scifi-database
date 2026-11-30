@@ -1,6 +1,8 @@
 ---
 author: Emily Jin
 read: 9/2/2023
+tech:
+  - robot-labor
 ---
 
 #medical 

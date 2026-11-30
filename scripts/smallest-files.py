@@ -11,7 +11,7 @@ def list_files_recursive(directory):
     file_list = []
     for root, _, files in os.walk(directory):
         for file_name in files:
-            if file_name.endswith(".md") and "People" not in root: # People pages are more for linking than content, ignoring here
+            if file_name.endswith(".md") and "People" not in root and "Tech Tree" not in root: # People pages are more for linking than content, ignoring here
                 file_path = os.path.join(root, file_name)
                 file_name = file_path.replace("../content/", "")[:-3]
                 file_list.append((file_name, get_file_size(file_path)))

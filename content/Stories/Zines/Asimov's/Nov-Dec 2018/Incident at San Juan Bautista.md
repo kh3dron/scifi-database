@@ -1,7 +1,8 @@
-
 ---
 author: Ray Nayler
 read: 9/10/2023
+tech:
+  - hive
 ---
 #minds/omnipotence #past #minds/hive-minds #time/beyond-time #aliens/superior-aliens 
 

@@ -1,3 +1,12 @@
+---
+tech:
+  - habitats
+  - synthetic-life
+  - uplift
+  - moon
+  - mars
+  - outer-settle
+---
 Sequel: [[Rama II]]
 Author: Arthur C. Clarke
 

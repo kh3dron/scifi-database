@@ -2,6 +2,10 @@
 rate: 8
 author: Gregory Ruth
 read: 12/7/2022
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
 ---
 
 #matrix #dreams #horror

@@ -1,6 +1,8 @@
 ---
 Author: Blake Stone-Banks
 read: 9/4/2023
+tech:
+  - ai-companions
 ---
 #children #education #brain-apis #parents #siblings
 

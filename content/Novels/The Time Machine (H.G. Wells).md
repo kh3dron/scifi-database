@@ -1,3 +1,8 @@
+---
+tech:
+  - post-work
+  - speciation
+---
 #class #time/time-travel #devolution #favorites 
 
 - One of the first science fiction stories I ever read, maybe the first! 

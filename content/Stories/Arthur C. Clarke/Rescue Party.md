@@ -2,6 +2,8 @@
 rate: 5
 author: "[[Arthur C. Clarke]]"
 read: 10/9/2022
+tech:
+  - crewed
 ---
 
 

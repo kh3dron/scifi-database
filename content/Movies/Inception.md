@@ -1,3 +1,8 @@
+---
+tech:
+  - full-dive
+  - editable
+---
 #dreams #memory 
 #action #personal #romance
 

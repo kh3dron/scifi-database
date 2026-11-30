@@ -14,7 +14,7 @@ jobs:
     - name: Set up Python
       uses: actions/setup-python@v4
       with:
-        python-version: 3.9
+        python-version: '3.12'
         
     - name: Install dependencies
       run: |
@@ -27,6 +27,7 @@ jobs:
         cd scripts
         python readme-generator.py
         python smallest-files.py
+        python build-techtree.py
       shell: sh
 
     - name: Check for Changes

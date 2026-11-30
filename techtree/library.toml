@@ -1,0 +1,430 @@
+# Reference works with no note in the vault.
+# A work moves out of this file once it gets a note under content/ with a `tech:` list.
+# medium = Novel | Story | Movie | TV | Comic | Game | Setting
+
+[[work]]
+title = "Consider Phlebas"
+author = "Iain M. Banks"
+year = 1987
+medium = "Novel"
+tech = ["asi", "ai-governance", "abundance", "post-work", "habitats", "machine-personhood", "body-mod", "colonies", "orbitals", "ftl", "star-war", "galactic", "bliss"]
+
+[[work]]
+title = "The Player of Games"
+author = "Iain M. Banks"
+year = 1988
+medium = "Novel"
+tech = ["asi", "ai-governance", "abundance", "post-work", "habitats", "machine-personhood", "body-mod", "young", "orbitals", "ftl", "galactic", "bliss", "reputation"]
+
+[[work]]
+title = "Surface Detail"
+author = "Iain M. Banks"
+year = 2010
+medium = "Novel"
+tech = ["upload", "backups", "asi", "habitats", "post-work", "nightmare-matrix", "orbitals", "galactic"]
+
+[[work]]
+title = "Altered Carbon"
+author = "Richard K. Morgan"
+year = 2002
+medium = "Novel"
+tech = ["upload", "backups", "clones", "young", "cloning", "full-dive", "colonies", "speed", "beaming"]
+
+[[work]]
+title = "Neuromancer"
+author = "William Gibson"
+year = 1984
+medium = "Novel"
+tech = ["asi", "full-dive", "brain", "body-mod", "digital-resurrection", "habitats", "cloning", "cryonics", "machine-personhood", "senses", "peak-body"]
+
+[[work]]
+title = "Blindsight"
+author = "Peter Watts"
+year = 2006
+medium = "Novel"
+tech = ["brain", "body-mod", "senses", "matrix", "synthetic-life", "editable", "asi", "cryonics"]
+
+[[work]]
+title = "A Fire Upon the Deep"
+author = "Vernor Vinge"
+year = 1992
+medium = "Novel"
+tech = ["asi", "ai-takeover", "hive", "cosmic-mind", "colonies", "cryonics", "ftl", "star-war", "galactic"]
+
+[[work]]
+title = "Marooned in Realtime"
+author = "Vernor Vinge"
+year = 1986
+medium = "Novel"
+tech = ["brain", "intelligence-amp", "young", "deep-time", "physics-eng"]
+
+[[work]]
+title = "Rainbows End"
+author = "Vernor Vinge"
+year = 2006
+medium = "Novel"
+tech = ["cure", "young", "synthetic-media", "surveillance", "auto-science"]
+
+[[work]]
+title = "Seveneves"
+author = "Neal Stephenson"
+year = 2015
+medium = "Novel"
+tech = ["rings", "habitats", "mining", "genetic", "robot-labor", "speciation", "extinction"]
+
+[[work]]
+title = "Fall; or, Dodge in Hell"
+author = "Neal Stephenson"
+year = 2019
+medium = "Novel"
+tech = ["upload", "cryonics", "universes", "speed", "compute", "synthetic-media", "sim-society", "compute-sats"]
+
+[[work]]
+title = "Aurora"
+author = "Kim Stanley Robinson"
+year = 2015
+medium = "Novel"
+tech = ["crewed", "colonies", "machine-personhood", "cryonics"]
+
+[[work]]
+title = "2312"
+author = "Kim Stanley Robinson"
+year = 2012
+medium = "Novel"
+tech = ["stars", "habitats", "mining", "body-mod", "young", "machine-personhood", "elevator", "earth", "genetic", "mars", "outer-settle"]
+
+[[work]]
+title = "Blue Mars"
+author = "Kim Stanley Robinson"
+year = 1996
+medium = "Novel"
+tech = ["stars", "young", "elevator", "colonies", "mars", "outer-settle"]
+
+[[work]]
+title = "Children of Time"
+author = "Adrian Tchaikovsky"
+year = 2015
+medium = "Novel"
+tech = ["uplift", "upload", "crewed", "cryonics", "colonies", "genetic", "deep-time"]
+
+[[work]]
+title = "Glasshouse"
+author = "Charles Stross"
+year = 2006
+medium = "Novel"
+tech = ["upload", "backups", "editable", "body-mod", "clones", "nanotech", "abundance", "surveillance"]
+
+[[work]]
+title = "Schismatrix"
+author = "Bruce Sterling"
+year = 1985
+medium = "Novel"
+tech = ["body-mod", "genetic", "young", "habitats", "mining", "brain", "stars", "outer-settle", "pantropy", "speciation"]
+
+[[work]]
+title = "Revelation Space"
+author = "Alastair Reynolds"
+year = 2000
+medium = "Novel"
+tech = ["upload", "backups", "brain", "hive", "cryonics", "crewed", "colonies", "body-mod", "ai-takeover", "von-neumann", "star-war", "deep-time", "speciation"]
+
+[[work]]
+title = "House of Suns"
+author = "Alastair Reynolds"
+year = 2008
+medium = "Novel"
+tech = ["clones", "cloning", "young", "machine-personhood", "colonies", "dyson", "cryonics", "memory", "machine-nations", "orbitals", "stellar", "deep-time", "galactic", "intergalactic"]
+
+[[work]]
+title = "Pushing Ice"
+author = "Alastair Reynolds"
+year = 2005
+medium = "Novel"
+tech = ["mining", "fusion", "nanotech", "mass-driver"]
+
+[[work]]
+title = "Hyperion"
+author = "Dan Simmons"
+year = 1989
+medium = "Novel"
+tech = ["asi", "ai-takeover", "colonies", "cryonics", "brain", "young", "full-dive", "cosmic-mind", "habitats", "body-mod", "machine-nations", "pantropy", "ftl", "star-war", "speciation"]
+
+[[work]]
+title = "Foundation"
+author = "Isaac Asimov"
+year = 1951
+medium = "Novel"
+tech = ["colonies", "fusion", "surveillance", "ftl", "galactic"]
+
+[[work]]
+title = "Brave New World"
+author = "Aldous Huxley"
+year = 1932
+medium = "Novel"
+tech = ["cloning", "genetic", "editable", "abundance", "bliss"]
+
+[[work]]
+title = "We"
+author = "Yevgeny Zamyatin"
+year = 1924
+medium = "Novel"
+tech = ["surveillance", "editable", "bliss"]
+
+[[work]]
+title = "Old Man's War"
+author = "John Scalzi"
+year = 2005
+medium = "Novel"
+tech = ["cloning", "body-mod", "young", "brain", "b2b", "colonies", "genetic", "elevator", "peak-body", "ftl", "star-war"]
+
+[[work]]
+title = "Quarantine"
+author = "Greg Egan"
+year = 1992
+medium = "Novel"
+tech = ["brain", "editable", "physics-eng"]
+
+[[work]]
+title = "Zendegi"
+author = "Greg Egan"
+year = 2010
+medium = "Novel"
+tech = ["full-dive", "upload", "digital-resurrection", "em-labor", "machine-personhood"]
+
+[[work]]
+title = "Schild's Ladder"
+author = "Greg Egan"
+year = 2002
+medium = "Novel"
+tech = ["upload", "backups", "colonies", "young", "body-mod", "clones", "beaming", "physics-eng", "built-universes"]
+
+[[work]]
+title = "The Quantum Thief"
+author = "Hannu Rajaniemi"
+year = 2010
+medium = "Novel"
+tech = ["upload", "clones", "em-labor", "backups", "editable", "memory", "surveillance", "compute", "asi", "speed", "nanotech", "mars", "planet-dismantle"]
+
+[[work]]
+title = "Ringworld"
+author = "Larry Niven"
+year = 1970
+medium = "Novel"
+tech = ["habitats", "young", "genetic", "colonies", "orbitals", "ftl"]
+
+[[work]]
+title = "The Metamorphosis of Prime Intellect"
+author = "Roger Williams"
+year = 1994
+medium = "Novel"
+tech = ["asi", "ai-governance", "abundance", "post-work", "young", "cure", "matrix", "upload", "universes", "ai-takeover"]
+
+[[work]]
+title = "Friendship is Optimal"
+author = "Iceman"
+year = 2012
+medium = "Novel"
+tech = ["asi", "upload", "matrix", "ai-takeover", "ai-companions", "compute", "von-neumann", "cosmic-mind", "planet-dismantle", "extinction"]
+
+[[work]]
+title = "Manna"
+author = "Marshall Brain"
+year = 2003
+medium = "Novel"
+tech = ["robot-labor", "ai-governance", "surveillance", "post-work", "abundance", "brain", "full-dive"]
+
+[[work]]
+title = "Down and Out in the Magic Kingdom"
+author = "Cory Doctorow"
+year = 2003
+medium = "Novel"
+tech = ["backups", "cloning", "young", "abundance", "post-work", "brain", "cure", "reputation"]
+
+[[work]]
+title = "Beggars in Spain"
+author = "Nancy Kress"
+year = 1993
+medium = "Novel"
+tech = ["genetic", "intelligence-amp", "young", "fusion", "habitats", "speciation"]
+
+[[work]]
+title = "The Windup Girl"
+author = "Paolo Bacigalupi"
+year = 2009
+medium = "Novel"
+tech = ["synthetic-life", "genetic", "machine-personhood", "machine-rights"]
+
+[[work]]
+title = "Oryx and Crake"
+author = "Margaret Atwood"
+year = 2003
+medium = "Novel"
+tech = ["genetic", "synthetic-life", "uplift", "speciation", "extinction"]
+
+[[work]]
+title = "Star Maker"
+author = "Olaf Stapledon"
+year = 1937
+medium = "Novel"
+tech = ["hive", "cosmic-mind", "dyson", "colonies", "stellar", "star-war", "galactic", "intergalactic", "built-universes", "end-survival"]
+
+[[work]]
+title = "City"
+author = "Clifford D. Simak"
+year = 1952
+medium = "Novel"
+tech = ["uplift", "robot-labor", "body-mod", "post-work", "machine-personhood", "abundance", "machine-caregivers", "machine-nations", "pantropy", "extinction"]
+
+[[work]]
+title = "The Peripheral"
+author = "William Gibson"
+year = 2014
+medium = "Novel"
+tech = ["robots", "nanotech", "surveillance", "full-dive"]
+
+[[work]]
+title = "Ancillary Justice"
+author = "Ann Leckie"
+year = 2013
+medium = "Novel"
+tech = ["hive", "clones", "machine-personhood", "brain", "colonies", "cryonics", "ftl"]
+
+[[work]]
+title = "Software"
+author = "Rudy Rucker"
+year = 1982
+medium = "Novel"
+tech = ["upload", "robots", "self-rep", "machine-personhood", "ai-takeover", "machine-rights", "machine-nations", "moon"]
+
+[[work]]
+title = "Lena"
+author = "qntm"
+year = 2021
+medium = "Story"
+tech = ["upload", "clones", "em-labor", "backups", "speed", "editable"]
+
+[[work]]
+title = "Black Mirror: White Christmas"
+year = 2014
+medium = "TV"
+tech = ["upload", "clones", "em-labor", "speed"]
+
+[[work]]
+title = "Black Mirror: Be Right Back"
+year = 2013
+medium = "TV"
+tech = ["digital-resurrection", "synthetic-media", "robots", "ai-companions", "human-ai-bonds"]
+
+[[work]]
+title = "Black Mirror: The Entire History of You"
+year = 2011
+medium = "TV"
+tech = ["memory", "brain", "surveillance"]
+
+[[work]]
+title = "Black Mirror: USS Callister"
+year = 2017
+medium = "TV"
+tech = ["clones", "full-dive", "nightmare-matrix"]
+
+[[work]]
+title = "Black Mirror: Hang the DJ"
+year = 2017
+medium = "TV"
+tech = ["universes", "clones"]
+
+[[work]]
+title = "Upload"
+year = 2020
+medium = "TV"
+tech = ["upload", "matrix", "full-dive", "cloning"]
+
+[[work]]
+title = "Westworld"
+year = 2016
+medium = "TV"
+tech = ["machine-personhood", "ai-takeover", "robot-labor", "editable", "backups", "upload", "surveillance", "ai-governance", "human-ai-bonds", "machine-rights"]
+
+[[work]]
+title = "Severance"
+year = 2022
+medium = "TV"
+tech = ["editable", "brain"]
+
+[[work]]
+title = "The Expanse"
+year = 2015
+medium = "TV"
+tech = ["mining", "habitats", "stars", "fusion", "crewed", "mars", "outer-settle", "ftl"]
+
+[[work]]
+title = "Psycho-Pass"
+year = 2012
+medium = "TV"
+tech = ["surveillance", "ai-governance", "hive", "brain"]
+
+[[work]]
+title = "Ghost in the Shell: Stand Alone Complex"
+year = 2002
+medium = "TV"
+tech = ["brain", "body-mod", "memory", "editable", "b2b", "machine-personhood", "synthetic-media", "surveillance", "peak-body"]
+
+[[work]]
+title = "Serial Experiments Lain"
+year = 1998
+medium = "TV"
+tech = ["upload", "hive", "full-dive", "instrumentality"]
+
+[[work]]
+title = "Devs"
+year = 2020
+medium = "TV"
+tech = ["universes", "ancestor-sim", "surveillance", "digital-resurrection"]
+
+[[work]]
+title = "Mobile Suit Gundam"
+year = 1979
+medium = "TV"
+tech = ["habitats", "mining", "moon"]
+
+[[work]]
+title = "Zima Blue (Love, Death & Robots)"
+year = 2019
+medium = "TV"
+tech = ["machine-personhood", "body-mod", "pantropy"]
+
+[[work]]
+title = "Mickey 17"
+year = 2025
+medium = "Movie"
+tech = ["cloning", "backups", "colonies", "crewed"]
+
+[[work]]
+title = "The Thirteenth Floor"
+year = 1999
+medium = "Movie"
+tech = ["universes", "ancestor-sim", "full-dive", "digital-natives", "hidden-matrix"]
+
+[[work]]
+title = "A.I. Artificial Intelligence"
+year = 2001
+medium = "Movie"
+tech = ["ai-companions", "machine-personhood", "robot-labor", "digital-resurrection", "human-ai-bonds", "extinction"]
+
+[[work]]
+title = "SOMA"
+year = 2015
+medium = "Game"
+tech = ["upload", "clones", "robots", "backups", "probes", "matrix", "ai-takeover", "extinction"]
+
+[[work]]
+title = "Cyberpunk 2077"
+year = 2020
+medium = "Game"
+tech = ["brain", "body-mod", "upload", "full-dive", "memory", "ai-takeover", "rings", "peak-body"]
+
+[[work]]
+title = "Orion's Arm"
+year = 2000
+medium = "Setting"
+tech = ["asi", "ai-governance", "upload", "clones", "nanotech", "dyson", "compute", "habitats", "colonies", "uplift", "body-mod", "genetic", "von-neumann", "hive", "machine-nations", "pantropy", "orbitals", "stellar", "beaming", "galactic", "planet-dismantle", "exotic-power", "speciation"]

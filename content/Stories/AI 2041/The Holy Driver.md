@@ -1,5 +1,8 @@
 ---
 author: Emily Jin
+tech:
+  - robot-labor
+  - full-dive
 ---
 #brain-apis 
 

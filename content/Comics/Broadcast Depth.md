@@ -2,6 +2,10 @@
 rate: 10
 author: Bill Sienkiewicz
 read: 12/13/2022
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
 ---
 
 #personal #matrix  #favorites 

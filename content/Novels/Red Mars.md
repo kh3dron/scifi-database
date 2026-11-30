@@ -1,3 +1,11 @@
+---
+tech:
+  - stars
+  - elevator
+  - young
+  - mining
+  - mars
+---
 #mystery #terraforming #space/mars #personal #romance 
 #biology #politics 
 

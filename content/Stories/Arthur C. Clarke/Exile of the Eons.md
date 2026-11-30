@@ -1,5 +1,8 @@
 ---
 author: "[[Arthur C. Clarke]]"
+tech:
+  - cryonics
+  - deep-time
 ---
 
 #favorites 

@@ -1,3 +1,7 @@
+---
+tech:
+  - surveillance
+---
 #action #minds/omnipotence #legal #parents #mystery 
 
 - [[Philip K. Dick]]

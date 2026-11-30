@@ -1,3 +1,7 @@
+---
+tech:
+  - cryonics
+---
 #aliens #horror #space #slasher #body-horror 
 
 - One of the first movies I watched in College, Friday night in Copeland!

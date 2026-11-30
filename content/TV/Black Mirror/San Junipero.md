@@ -2,6 +2,11 @@
 rate: 10
 author: Charlie Brooker
 watched: 10/27/2022
+tech:
+  - upload
+  - matrix
+  - young
+  - full-dive
 ---
 
 #personal #romance #dreams #thought #computation #black-mirror #simulated-minds #favorites 

@@ -1,6 +1,8 @@
 ---
 author: Sonia Orin Lyris 
 read: 8/25/2023
+tech:
+  - full-dive
 ---
 #academics
 

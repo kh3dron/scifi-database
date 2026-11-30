@@ -2,6 +2,10 @@
 rate: 9
 author: Dave Gibbons
 read: 10/27/2022
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
 ---
 
 #action #matrix #dreams #favorites 

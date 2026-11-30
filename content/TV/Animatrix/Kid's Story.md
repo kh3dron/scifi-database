@@ -1,3 +1,9 @@
+---
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
+---
 #matrix #students 
 
 - One of the stranger works from this collection. Unclear what the role of this character was meant to be before this short was made - maybe was never meant to be expanded on from the movies.

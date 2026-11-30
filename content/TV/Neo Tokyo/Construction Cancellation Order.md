@@ -1,3 +1,10 @@
+---
+tech:
+  - robot-labor
+  - auto-cities
+  - ai-takeover
+  - self-rep
+---
 #control-problem 
 
 - Has a very famous art style - recognize the main guy's face from twitter and such

@@ -1,3 +1,8 @@
+---
+tech:
+  - full-dive
+  - ai-takeover
+---
 #matrix 
 
 - One of the most #bizarre from this collection, which is saying something 

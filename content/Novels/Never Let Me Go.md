@@ -1,3 +1,8 @@
+---
+tech:
+  - cloning
+  - cure
+---
 
 #medical #students #class #body-horror 
 

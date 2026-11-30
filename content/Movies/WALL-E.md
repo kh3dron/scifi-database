@@ -1,5 +1,13 @@
 ---
 rate: 7
+tech:
+  - post-work
+  - robot-labor
+  - crewed
+  - ai-takeover
+  - machine-personhood
+  - abundance
+  - machine-caregivers
 ---
 
 #YA #abandoned-earth #time/time-gap #cyberpunk #environmental

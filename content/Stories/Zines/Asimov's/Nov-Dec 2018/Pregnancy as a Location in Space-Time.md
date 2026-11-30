@@ -2,6 +2,8 @@
 author: David Edenbach
 read: 9/11/2023
 rate: 8
+tech:
+  - mars
 ---
 #parents #space/mars #suicide #personal 
 

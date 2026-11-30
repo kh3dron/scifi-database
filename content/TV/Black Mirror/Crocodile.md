@@ -2,6 +2,9 @@
 rate: 4
 author: Charlie Brooker
 watched: 10/28/2022
+tech:
+  - memory
+  - surveillance
 ---
 
 #personal #thought #black-mirror 

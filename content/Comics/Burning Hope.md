@@ -2,6 +2,10 @@
 rate: 3
 author: Jon Van Fleet
 read: 10/27/2022
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
 ---
 
 #matrix 

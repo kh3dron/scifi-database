@@ -2,6 +2,11 @@
 rate: 10
 author: Wachowskis
 read: 10/26/2022
+tech:
+  - machine-personhood
+  - ai-takeover
+  - robot-labor
+  - machine-rights
 ---
 
 #intelligence #action #computation

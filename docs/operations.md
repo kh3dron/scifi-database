@@ -5,7 +5,7 @@
 - Node.js >= 22
 - npm >= 10.9.2
 - [Task](https://taskfile.dev/) (optional, for shortcuts)
-- Python 3.9+ (for scripts)
+- Python 3.11+ (for scripts; `build-techtree.py` uses `tomllib`)
 
 ## Taskfile Commands
 
@@ -16,6 +16,8 @@ All shortcuts are defined in `Taskfile.yml` at the project root.
 | `task install` | Install npm dependencies in `webapp/` |
 | `task dev` | Build and serve with hot reload (localhost:8080) |
 | `task build` | Build the static site to `webapp/public/` |
+| `task tree` | Rebuild the tech tree explorer and `content/Tech Tree/` pages |
+| `task deploy` | Build the tech tree and install it for `sfdb.home.tealgardens.com` (run on lawrence) |
 | `task clean` | Remove build artifacts, cache, and node_modules |
 | `task service-install` | Install and enable the systemd user service |
 | `task service-status` | Check if the service is running |
@@ -54,7 +56,20 @@ A GitHub Actions workflow (`.github/workflows/readme_generator.yml`) runs on eve
 
 1. Runs `scripts/readme-generator.py` — regenerates `README.md` with current page counts, tag frequencies, and link usage stats
 2. Runs `scripts/smallest-files.py` — updates `analysis/smallest-files.md` listing entries by file size (useful for finding sparse entries that need more content)
-3. Commits the changes back to the repo if anything changed
+3. Runs `scripts/build-techtree.py` — regenerates `content/tech-tree.html` and `content/Tech Tree/`
+4. Commits the changes back to the repo if anything changed
+
+### Public site: scifidb.net
+
+`.github/workflows/deploy-site.yml` builds the tech tree and publishes it to GitHub Pages on every push to `main` that touches `techtree/`, `content/`, or `scripts/build-techtree.py`. It can also be run by hand from the Actions tab. The published site is one file: `content/tech-tree.html` as `index.html`.
+
+One-time setup, done outside the repo:
+
+- GitHub, Settings → Pages: Source `GitHub Actions`; Custom domain `scifidb.net`; Enforce HTTPS once the certificate is issued.
+- Route 53, hosted zone `scifidb.net`:
+  - `scifidb.net` A: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  - `scifidb.net` AAAA: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
+  - `www.scifidb.net` CNAME: `kh3dron.github.io`
 
 ## Quartz Configuration
 

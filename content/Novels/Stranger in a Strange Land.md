@@ -1,5 +1,7 @@
 ---
 author: "[[Robert Heinlein]]"
+tech:
+  - mars
 ---
 
 

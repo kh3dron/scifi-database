@@ -1,6 +1,9 @@
 ---
 author: Rich Larson
 read: 10/11/2023
+tech:
+  - upload
+  - young
 ---
 #action #flesh #self-manipulation #class #cyberpunk 
 

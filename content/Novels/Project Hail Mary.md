@@ -1,3 +1,9 @@
+---
+tech:
+  - cryonics
+  - crewed
+  - exotic-power
+---
 #time/time-gap #invasion #mystery #technical 
 
 #aliens #language #biology 

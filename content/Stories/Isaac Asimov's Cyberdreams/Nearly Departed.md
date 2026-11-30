@@ -1,6 +1,10 @@
 ---
 Author: Pat Cadigan
 read: 8/25/2023
+tech:
+  - brain
+  - b2b
+  - memory
 ---
 #memory #self-manipulation 
 

@@ -2,6 +2,8 @@
 rate: 8
 author: "[[Issac Asimov]]"
 read: 10/24/2022
+tech:
+  - auto-science
 ---
 
 #computation #aliens #twist 

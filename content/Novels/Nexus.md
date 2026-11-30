@@ -1,3 +1,12 @@
+---
+tech:
+  - brain
+  - b2b
+  - hive
+  - intelligence-amp
+  - editable
+  - upload
+---
 Sequel: [[Crux]]
 
 #religion

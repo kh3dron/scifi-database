@@ -1,3 +1,10 @@
+---
+tech:
+  - ai-takeover
+  - ai-governance
+  - surveillance
+  - reputation
+---
 Feb ‘22, read this on my ipad mini that I brought back from home. Really gritty, which is unusual for sci-fi. Did not care to read the sequel, but some really interesting metaversey-stuff in here, like the gig economy assassination sequence
  #finance 
 

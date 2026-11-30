@@ -1,3 +1,11 @@
+---
+tech:
+  - hive
+  - cosmic-mind
+  - post-work
+  - abundance
+  - instrumentality
+---
 #children/post-humans  #aliens/superior-aliens #religion 
 
 - Written by [[Arthur C. Clarke]]

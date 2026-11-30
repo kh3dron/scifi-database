@@ -1,6 +1,9 @@
 ---
 author: "[[Greg Eagan]]"
 read: 12/22/23
+tech:
+  - genetic
+  - intelligence-amp
 ---
 
 

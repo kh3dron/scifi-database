@@ -1,3 +1,13 @@
+---
+tech:
+  - upload
+  - asi
+  - nanotech
+  - hive
+  - cure
+  - ai-takeover
+  - auto-science
+---
 #AGI #minds/hive-minds 
 
 - Rare speculation on AGI / ASI, which is nice

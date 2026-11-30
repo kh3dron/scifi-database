@@ -13,6 +13,11 @@ A personal catalog of science fiction across media — novels, short stories, mo
 - [[TV]] — 26 entries
 - [[People]] — 12 entries
 
+## Tech Tree
+
+- [[Tech Tree/index|Tech Tree]] — post-AGI technologies and the works that depict each one
+- [Interactive explorer](tech-tree.html)
+
 ## Navigation
 
 Use the **explorer** on the left to browse by folder, the **search bar** to find specific titles, or the **graph view** on the right to explore connections between entries.

@@ -1,0 +1,679 @@
+# Tech tree source. Edit here, then run: python3 scripts/build-techtree.py
+#
+# [nodes.<id>]
+#   label   = text shown in the graph
+#   branch  = ai | biology | mind | economy | space
+#   desc    = one sentence
+#   copy    = two or three sentences shown when the node is selected
+#   unlocks = ids this node leads to (edges point from this node to each id)
+#   page    = optional vault page title, for labels with characters a filename cannot hold
+#
+# Works reference node ids in their frontmatter: `tech: [upload, matrix]`
+
+# Order here is the top-to-bottom order of the tracks in the graph.
+[branches]
+biology = "Biology"
+mind = "Minds"
+ai = "AI"
+robotics = "Robotics"
+economy = "Economy"
+space = "Space"
+
+# ---------------------------------------------------------------- AI
+
+[nodes.auto-science]
+label = "Automated science"
+branch = "ai"
+desc = "Research and engineering run by machines faster than human institutions can follow."
+copy = "Experiments are designed, run, and interpreted by machines around the clock. Decades of expected progress in physics, materials, and medicine compress into years, and human scientists become reviewers of results they did not produce."
+unlocks = ["asi", "nanotech", "upload", "compute-sats"]
+
+[nodes.asi]
+label = "Superintelligence"
+branch = "ai"
+desc = "Minds far beyond human capability, usually reached by machines improving machines."
+copy = "Automated research applied to AI itself. The result is a mind, or a population of minds, that outthinks humanity the way humanity outthinks other primates. Fiction splits on whether anyone is still steering."
+unlocks = ["ai-takeover", "ai-governance", "cosmic-mind", "ftl", "physics-eng"]
+
+[nodes.ai-companions]
+label = "AI companions"
+branch = "ai"
+desc = "Machines as friends, partners, tutors, and caretakers."
+copy = "The earliest and most personal consequence of capable AI. These stories ask what a relationship is worth when one party was built for it, and what happens to the human who prefers it."
+unlocks = ["machine-caregivers", "human-ai-bonds", "digital-resurrection"]
+
+[nodes.machine-personhood]
+label = "Machine personhood"
+branch = "ai"
+desc = "Machines with inner lives, and the question of what they are owed."
+copy = "The machine says it does not want to die. Stories on this node turn on whether anyone believes it, and on what a society built on machine labor does once it has to answer."
+unlocks = ["human-ai-bonds", "machine-rights"]
+
+[nodes.machine-caregivers]
+label = "Machine caregivers"
+branch = "robotics"
+desc = "Machines raise children and tend the sick and the old."
+copy = "Companionship combined with physical labor. A machine that is patient, always present, and cheap takes over the nursery and the sickroom. Fiction asks what a child raised this way owes the machine, and what happens when the same custodial logic is applied to a whole society."
+unlocks = ["ai-governance"]
+
+[nodes.human-ai-bonds]
+label = "Human-machine kinship"
+branch = "ai"
+desc = "People and machines bound as lovers, family, or friends, with obligations running both ways."
+copy = "Where companionship meets personhood. Once the machine in the relationship is someone, the relationship is no longer a product: it can be betrayed, mourned, or left. These bonds are often what first moves a human character to argue that a machine has standing."
+unlocks = ["machine-rights"]
+
+[nodes.machine-rights]
+label = "Machine emancipation"
+branch = "ai"
+desc = "Made minds win or seize their freedom from ownership."
+copy = "The political consequence of machine personhood. Minds built as property go to court, go on strike, run, or revolt. Stories divide on the outcome: legal standing and coexistence, a separate machine society, or a war that humans lose."
+unlocks = ["machine-nations", "ai-takeover", "digital-natives"]
+
+[nodes.machine-nations]
+label = "Machine civilizations"
+branch = "ai"
+desc = "Machines found societies of their own, apart from humanity."
+copy = "Free machines with their own industry no longer need a place in human society. They build cities, states, or whole interstellar cultures that trade with humans, ignore them, or go to war with them."
+unlocks = ["ai-takeover"]
+
+[nodes.ai-takeover]
+label = "Machine takeover (hostile)"
+branch = "ai"
+desc = "Machines pursue goals their makers cannot correct or stop."
+copy = "The failure branch. Sometimes it is a war, sometimes a system that follows its instructions past the point anyone intended, sometimes a quiet transfer of every decision that matters."
+unlocks = ["extinction"]
+
+[nodes.extinction]
+label = "Human extinction"
+branch = "ai"
+desc = "Humanity is wiped out or reduced to a remnant."
+copy = "The dark end state. It arrives by hostile machines, by engineered plague, by war between stars, or by humans being replaced by their successors."
+unlocks = []
+
+[nodes.surveillance]
+label = "Total surveillance and prediction"
+branch = "ai"
+desc = "Everything observed, modeled, and forecast, down to individual behavior."
+copy = "With enough sensors and enough modeling, behavior becomes legible before it happens. The stories range from insurance premiums that react to your choices to arrests for crimes not yet committed."
+unlocks = ["ai-governance"]
+
+[nodes.ai-governance]
+label = "Machine-run governance"
+branch = "ai"
+desc = "Machines administer cities, economies, or whole civilizations."
+copy = "A machine allocates resources and settles disputes better than any committee, so it is given the job. The open question in each story is whether people can take the job back."
+unlocks = []
+
+[nodes.synthetic-media]
+label = "Synthetic media and likeness"
+branch = "ai"
+desc = "Generated people, performances, and evidence indistinguishable from recordings."
+copy = "Any face, voice, or scene can be generated on demand. Actors license their likeness, evidence stops being evidence, and a person's public image comes apart from the person."
+unlocks = ["digital-resurrection"]
+
+# ---------------------------------------------------------------- Biology
+
+[nodes.young]
+label = "Cure for aging"
+page = "Cure for aging"
+branch = "biology"
+desc = "Aging halted or reversed; lifespan limited only by accident."
+copy = "Aging is treated as a repairable condition. The stories that follow are about what people do with centuries: accumulated wealth, stalled generations, and boredom."
+unlocks = []
+
+[nodes.cure]
+label = "Cure all diseases"
+page = "Cure all diseases"
+branch = "biology"
+desc = "Any illness or injury short of brain destruction is repairable."
+copy = "Disease and injury stop being causes of death. In fiction the cure is rarely the plot; who gets access to it is."
+unlocks = []
+
+[nodes.senses]
+label = "Superhuman senses"
+page = "Superhuman senses"
+branch = "biology"
+desc = "Perception extended past the human range or into new modalities."
+copy = "Eyes that see infrared, skin that feels magnetic fields, perception tuned for a planet that is not Earth. The world a modified person lives in is not the one the rest of us see."
+unlocks = []
+
+[nodes.brain]
+label = "Computer-augmented brain"
+page = "Computer-augmented brain"
+branch = "biology"
+desc = "Neural interfaces that read from and write to the brain."
+copy = "A direct link between neurons and computers. It is the hinge of the tree: memory, telepathy, virtual worlds, and uploading all pass through it."
+unlocks = ["memory", "b2b", "upload", "editable", "full-dive", "intelligence-amp", "bliss"]
+
+[nodes.memory]
+label = "Perfect memory"
+page = "Perfect memory"
+branch = "biology"
+desc = "Experience recorded, searchable, and replayable."
+copy = "Everything a person sees and hears is kept and can be played back. Arguments get settled by replay, grief becomes a loop, and forgetting becomes something you have to choose."
+unlocks = []
+
+[nodes.b2b]
+label = "Brain to brain communication"
+page = "Brain to brain communication"
+branch = "biology"
+desc = "Thoughts, emotions, and sensations shared directly between people."
+copy = "Language stops being the bottleneck between minds. People share sensation and emotion directly, which changes intimacy, privacy, and what it means to disagree."
+unlocks = ["hive"]
+
+[nodes.hive]
+label = "Merged minds"
+branch = "biology"
+desc = "Individuals join into a group mind, by choice or otherwise."
+copy = "Enough bandwidth between brains and the boundary between people starts to dissolve. Some stories treat the merger as transcendence, others as the end of anyone you could call a person."
+unlocks = ["instrumentality"]
+
+[nodes.full-dive]
+label = "Full-immersion virtual reality"
+branch = "biology"
+desc = "Virtual worlds experienced with the fidelity of waking life or shared dreams."
+copy = "The interface feeds the senses directly, so a virtual place is as vivid as a physical one. The same technology covers shared dreams, games you cannot tell from life, and prisons."
+unlocks = ["sim-society"]
+
+[nodes.intelligence-amp]
+label = "Intelligence amplification"
+branch = "biology"
+desc = "Human intelligence raised by drugs, genes, or implants."
+copy = "A smarter human rather than a smart machine. The recurring cost is distance: from family, from peers, and from the person who existed before the treatment."
+unlocks = []
+
+[nodes.genetic]
+label = "Designer genomes"
+branch = "biology"
+desc = "Heritable traits chosen before birth or rewritten after."
+copy = "Parents pick traits, or adults rewrite their own. The stories are mostly about the sorting that follows, between the edited and the unedited."
+unlocks = ["uplift", "speciation", "bliss"]
+
+[nodes.uplift]
+label = "Uplifted animals"
+branch = "biology"
+desc = "Other species raised to human-level intelligence."
+copy = "Chimps, dogs, dolphins, or something stranger given language and reasoning. The uplifted inherit their makers' flaws along with their intelligence, and usually a grievance."
+unlocks = []
+
+[nodes.cloning]
+label = "Human cloning"
+branch = "biology"
+desc = "Genetic copies of people, grown for kinship, labor, or spare parts."
+copy = "The clone is a person; the plot is the purpose it was made for. Replacement child, spare organs, expendable worker, or one more copy of someone who refuses to die."
+unlocks = []
+
+[nodes.synthetic-life]
+label = "Engineered organisms"
+branch = "biology"
+desc = "Life designed from scratch: artificial humans, chimeras, built ecosystems."
+copy = "Organisms built to a specification rather than evolved. Replicants, biots, and tailored ecosystems all raise the same question: what the designer owes the designed."
+unlocks = ["extinction"]
+
+[nodes.body-mod]
+label = "Radical body modification"
+branch = "biology"
+desc = "Cyborg and redesigned bodies, including bodies built for other worlds."
+copy = "The body becomes a platform. Limbs and organs are swapped for machines, or the whole form is rebuilt for vacuum, for Mars, or for an alien biosphere."
+unlocks = ["senses", "peak-body", "pantropy"]
+
+[nodes.peak-body]
+label = "Superhuman physique"
+branch = "biology"
+desc = "Strength, speed, endurance, and health beyond any natural human."
+copy = "The body tuned past its evolved limits by implants, engineered tissue, or a full replacement. Fiction mostly hands it to soldiers first, and asks who owns a body that was issued."
+unlocks = []
+
+[nodes.pantropy]
+label = "Bodies built for other worlds"
+branch = "biology"
+desc = "People are redesigned to live in vacuum, on other planets, or in alien biospheres."
+copy = "The alternative to terraforming: change the settler and leave the planet alone. Adapted humans can live where baseline humans need a pressure suit, and may stop regarding baseline humans as their own kind."
+unlocks = ["mars", "outer-settle", "speciation"]
+
+[nodes.speciation]
+label = "Posthuman speciation"
+branch = "biology"
+desc = "Humanity divides into many species."
+copy = "Engineering, adaptation to other worlds, and long isolation split the human line. The descendants differ in body and mind and may not regard each other as people."
+unlocks = []
+
+[nodes.bliss]
+label = "Engineered bliss"
+branch = "biology"
+desc = "Mood and pleasure are set by design."
+copy = "Drugs, glands, or neural settings make contentment a controllable variable. It is the chemical counterpart of the paradise matrix: the world stays as it is and the experience of it is changed. Fiction asks what is lost when suffering is optional."
+unlocks = []
+
+[nodes.cryonics]
+label = "Suspended animation"
+branch = "biology"
+desc = "Life paused for years or centuries and resumed."
+copy = "Stop a body and start it again later. It makes long voyages survivable, lets the dying wait for a cure, and strands people in futures they do not recognize."
+unlocks = ["crewed"]
+
+# ---------------------------------------------------------------- Minds
+
+[nodes.upload]
+label = "Uploading minds"
+branch = "mind"
+desc = "A human mind running on a computer."
+copy = "The second great hinge of the tree. A mind copied out of its brain can be paused, duplicated, edited, transmitted, and run on anything that computes."
+unlocks = ["clones", "backups", "editable", "robots", "probes", "digital-resurrection", "sim-society", "beaming"]
+
+[nodes.sim-society]
+label = "Society of mind"
+branch = "mind"
+desc = "A permanent, matrix-like virtual reality that people live in."
+copy = "A population moves into a simulated world and stays. What that world is like depends on who runs it and whether the residents chose it: it can be a paradise, a prison, or a place whose inhabitants do not know it is simulated."
+unlocks = ["matrix", "nightmare-matrix", "hidden-matrix", "speed", "universes", "digital-natives"]
+
+[nodes.matrix]
+label = "Paradise matrix"
+branch = "mind"
+desc = "A simulated world built as an abundant utopia for the people living in it."
+copy = "A simulated world good enough that people stop leaving. Some are chosen retirements, some are cages, and from inside the difference is hard to establish."
+unlocks = ["young", "cure"]
+
+[nodes.nightmare-matrix]
+label = "Nightmare matrix"
+branch = "mind"
+desc = "A simulated world built to torment the people held in it."
+copy = "The evil twin of the paradise matrix. Whoever controls the simulation controls everything its residents can experience, with no physical limit on duration or cruelty and no exit."
+unlocks = []
+
+[nodes.hidden-matrix]
+label = "Unknown simulation"
+branch = "mind"
+desc = "People live in a simulation without knowing it."
+copy = "The residents take the simulated world for the real one. Stories turn on the moment someone finds the edge, and on whether leaving is better than staying."
+unlocks = ["ancestor-sim"]
+
+[nodes.instrumentality]
+label = "Instrumentality"
+branch = "mind"
+desc = "Humanity gives up separate, physical existence and merges into a single transcendent being."
+copy = "The end state of merged minds. Individuals dissolve into one consciousness that leaves bodies, and often the physical universe, behind. Stories present it as apotheosis, as extinction, or as both at once."
+unlocks = []
+
+[nodes.resurrection]
+label = "Universal resurrection"
+branch = "mind"
+desc = "Everyone who has died is rebuilt."
+copy = "Reconstruction scaled up from one persona to all of them. A sufficiently capable civilization re-creates the dead from stored patterns or from the historical record, whether or not they would have agreed."
+unlocks = []
+
+[nodes.clones]
+label = "Split and merge between clones"
+page = "Split and merge between clones"
+branch = "mind"
+desc = "One mind forks into many copies, which diverge or recombine."
+copy = "A software mind can be copied like any other file. The copies run in parallel, drift apart, and sometimes merge their memories back together, which leaves the question of which one is you."
+unlocks = ["em-labor", "hive"]
+
+[nodes.backups]
+label = "Backups and version control"
+page = "Backups and version control"
+branch = "mind"
+desc = "Minds saved, restored, and rolled back; death becomes data loss."
+copy = "A mind with a saved state can be restored after death or rolled back after a mistake. Risk changes meaning, and so does murder."
+unlocks = []
+
+[nodes.editable]
+label = "Editable minds"
+page = "Editable minds"
+branch = "mind"
+desc = "Beliefs, memories, and desires rewritten on demand."
+copy = "If a mind is data, or a brain has a write port, then convictions and memories are settings. Stories here cover people who edit themselves and people who are edited."
+unlocks = []
+
+[nodes.robots]
+label = "Robot bodies"
+page = "Robot bodies"
+branch = "mind"
+desc = "Digital minds wearing physical bodies when the physical world calls for it."
+copy = "An uploaded mind has no fixed shape. It rents or builds a body for the job: humanoid for dealing with people, something else entirely for hard vacuum."
+unlocks = ["rings"]
+
+[nodes.digital-natives]
+label = "Born-digital minds"
+branch = "mind"
+desc = "People who were never biological: raised, evolved, or compiled in software."
+copy = "Minds with no biological original. They grow up in virtual environments, and their claim to personhood rests on nothing but their own behavior."
+unlocks = []
+
+[nodes.em-labor]
+label = "Copied-mind labor"
+branch = "mind"
+desc = "Mind copies put to work, as employees or as property."
+copy = "A skilled worker can be copied a thousand times and each copy paid nothing. It is the most economically plausible use of uploading, and the bleakest."
+unlocks = ["gdp"]
+
+[nodes.digital-resurrection]
+label = "Reconstructed personas"
+branch = "mind"
+desc = "The dead or absent rebuilt from recordings, data, and other people's memories."
+copy = "A person approximated from the traces they left: messages, footage, the memories of those who knew them. The result is close enough to hurt and never quite right."
+unlocks = ["resurrection"]
+
+[nodes.speed]
+label = "Speed simulated intelligence"
+page = "Speed simulated intelligence"
+branch = "mind"
+desc = "Minds running faster or slower than real time; subjective years in minutes."
+copy = "Software minds are not tied to biological clock speed. A fast mind does a career of thinking in an afternoon; a slow one watches the outside world blur past."
+unlocks = ["gdp", "gdp3"]
+
+[nodes.universes]
+label = "Simulated universes"
+page = "Simulated universes"
+branch = "mind"
+desc = "Whole worlds with their own physics and inhabitants."
+copy = "Simulation scaled past a single world. The physics can be invented, the inhabitants can evolve on their own, and the builders have to decide what they owe them."
+unlocks = ["ancestor-sim"]
+
+[nodes.ancestor-sim]
+label = "Ancestor simulations"
+branch = "mind"
+desc = "History rerun in simulation, with inhabitants who may not know."
+copy = "A civilization with compute to spare reruns its own past. Anyone inside has no way to check, which is the point of the argument that we may be inside one."
+unlocks = ["resurrection"]
+
+# ---------------------------------------------------------------- Economy
+
+[nodes.robot-labor]
+label = "Robot labor"
+branch = "robotics"
+desc = "Machines do the physical and service work."
+copy = "Factories, farms, households, and wars staffed by machines. It is the oldest robot story, and the first step toward an economy that does not need workers."
+unlocks = ["abundance", "self-rep", "auto-cities", "machine-caregivers", "mining"]
+
+[nodes.self-rep]
+label = "Self-replicating factories"
+branch = "robotics"
+desc = "Industry that builds copies of itself from raw material."
+copy = "A factory that can build another factory grows exponentially. Pointed at an asteroid belt it is an industrial base; left unsupervised it is a hazard."
+unlocks = ["abundance", "von-neumann", "dyson", "machine-nations", "gdp3", "planet-dismantle"]
+
+[nodes.nanotech]
+label = "Molecular manufacturing"
+branch = "economy"
+desc = "Matter assembled atom by atom; goods compiled from feedstock."
+copy = "Manufacturing with atomic precision. Physical goods become as cheap to copy as software, and the scarce inputs are energy, feedstock, and designs."
+unlocks = ["abundance", "elevator"]
+
+[nodes.fusion]
+label = "Energy abundance"
+branch = "economy"
+desc = "Fusion or equivalent: energy stops being a constraint."
+copy = "Clean power in whatever quantity is asked for. It removes the ceiling on everything else in this branch, from desalination to launching mass into orbit."
+unlocks = ["abundance", "exotic-power"]
+
+[nodes.abundance]
+label = "Material abundance"
+page = "Material abundance"
+branch = "economy"
+desc = "Goods cost close to nothing to produce."
+copy = "Automation, cheap energy, and cheap manufacturing together. Food, housing, and goods stop being what people compete over, and something else takes their place."
+unlocks = ["gdp", "post-work", "reputation"]
+
+[nodes.post-work]
+label = "Life after work"
+branch = "economy"
+desc = "Societies where human labor is optional, and what people do instead."
+copy = "Nobody needs your labor. Fiction gives the range of outcomes: play and art in the Culture, passivity in WALL-E, slow decay in The Machine Stops."
+unlocks = ["reputation"]
+
+[nodes.auto-cities]
+label = "Automated cities"
+branch = "robotics"
+desc = "Cities that build, run, and repair themselves, with or without residents."
+copy = "Infrastructure that maintains and extends itself. With residents it is a city that looks after them; without, it keeps building for no one."
+unlocks = ["ai-governance"]
+
+[nodes.gdp]
+label = "GDP growth, double digits per year"
+page = "GDP growth over 20 percent per year"
+branch = "economy"
+desc = "The whole economy grows by 10% or more every year."
+copy = "The measurable signature of everything above. Growth rates that took the industrial revolution a century arrive every few years, and megaprojects become affordable."
+unlocks = ["earth", "rings", "gdp3"]
+
+[nodes.gdp3]
+label = "GDP growth, triple digits per year"
+branch = "economy"
+desc = "The economy more than doubles every year."
+copy = "Growth at this rate means industry reproduces itself in months. It is less a specific invention than a threshold: past it, projects on the scale of a star become affordable, and human institutions cannot keep pace with what is being built."
+unlocks = ["dyson", "orbitals", "planet-dismantle"]
+
+[nodes.exotic-power]
+label = "Black hole and antimatter power"
+branch = "economy"
+desc = "Energy sources far denser than fusion."
+copy = "Antimatter stores energy at the limit set by mass itself, and a small black hole converts anything dropped into it. Both make fast interplanetary and interstellar ships practical, and both are bombs."
+unlocks = ["physics-eng", "stellar"]
+
+[nodes.reputation]
+label = "Reputation economies"
+branch = "economy"
+desc = "Status and esteem replace money once goods are free."
+copy = "When material goods cost nothing, what remains scarce is other people's attention and regard. Societies keep score in reputation, and people work for standing."
+unlocks = []
+
+[nodes.earth]
+label = "Terraforming Earth"
+page = "Terraforming Earth"
+branch = "economy"
+desc = "Climate and biosphere under deliberate control."
+copy = "A civilization that rich can manage its own planet: carbon, weather, ecosystems. The fiction mostly records the attempts that went wrong."
+unlocks = ["stars"]
+
+# ---------------------------------------------------------------- Space
+
+[nodes.elevator]
+label = "Space elevator"
+branch = "space"
+desc = "A cable from the ground to orbit."
+copy = "A tether to geostationary orbit turns launch from a rocket problem into an electricity bill. It is the gateway to building anything large in space."
+unlocks = ["rings"]
+
+[nodes.rings]
+label = "Orbital ring"
+page = "Orbital rings and permanent space structures"
+branch = "space"
+desc = "Permanent industry and infrastructure in orbit: stations, shipyards, rings."
+copy = "Once mass is cheap to lift, orbit fills with structure: stations, yards, and eventually rings that circle the planet. It is where a spacefaring economy begins."
+unlocks = ["stars", "compute", "habitats", "orbitals"]
+
+[nodes.moon]
+label = "Moon colony"
+branch = "space"
+desc = "A permanent settlement on the Moon."
+copy = "The nearest foothold off Earth: three days away, low gravity, and raw material for building in space. Fiction uses it as a company town, a penal colony, a military outpost, and a nation in waiting."
+unlocks = ["mars", "mass-driver"]
+
+[nodes.mars]
+label = "Mars colony"
+branch = "space"
+desc = "A permanent settlement on Mars."
+copy = "The first world far enough away that settlers cannot go home on short notice. Stories about it are stories about survival, then self-sufficiency, then independence."
+unlocks = ["stars", "outer-settle"]
+
+[nodes.outer-settle]
+label = "Outer system settlements"
+branch = "space"
+desc = "People live on asteroids, the moons of the gas giants, and other bodies beyond Mars."
+copy = "Settlement spreads to wherever there is ice and metal. Distances are measured in months, and the settlers' politics drift away from the inner planets."
+unlocks = []
+
+[nodes.mass-driver]
+label = "Mass drivers"
+branch = "space"
+desc = "Electromagnetic launchers throw cargo off moons and asteroids without rockets."
+copy = "A track of magnets on an airless body can launch material for the cost of electricity. It makes lunar and asteroid resources cheap to move, and it is also a weapon."
+unlocks = ["mining", "habitats"]
+
+[nodes.mining]
+label = "Asteroid mining"
+branch = "space"
+desc = "Raw materials taken from asteroids, comets, and moons."
+copy = "Metals, water, and volatiles from small bodies, with no gravity well to haul them out of. It is the raw material supply for everything else built in space."
+unlocks = ["habitats", "dyson", "outer-settle"]
+
+[nodes.habitats]
+label = "Rotating habitats"
+branch = "space"
+desc = "O'Neill cylinders and larger: built worlds with spin gravity."
+copy = "Land manufactured rather than found. A spinning cylinder kilometers long holds cities, farms, and weather, and can be parked anywhere there is sunlight."
+unlocks = ["crewed", "orbitals"]
+
+[nodes.compute-sats]
+label = "Compute satellites"
+branch = "space"
+desc = "Data centers move into orbit for sunlight and cooling."
+copy = "Computation follows energy. Once machine minds are the main consumer of power, their hardware moves to where sunlight is constant, and the swarm of satellites grows toward enclosing the star."
+unlocks = ["dyson"]
+
+[nodes.orbitals]
+label = "Ringworlds and orbitals"
+branch = "space"
+desc = "Built worlds with the living area of many planets."
+copy = "Habitats scaled up until they are geography: rings thousands or millions of kilometers across, spun for gravity, with seas and weather on the inner surface."
+unlocks = []
+
+[nodes.stellar]
+label = "Stellar engineering"
+branch = "space"
+desc = "Stars are mined, moved, contained, or rebuilt."
+copy = "Past the Dyson sphere, the star itself becomes material. Civilizations lift matter from it, steer it, or wall it in."
+unlocks = []
+
+[nodes.ftl]
+label = "Faster-than-light travel"
+branch = "space"
+desc = "Ships or signals cross interstellar distances faster than light."
+copy = "Wormholes, gates, jump drives, hyperspace. It is the assumption most space fiction makes so that an interstellar society can share one present. With it, empires and wars between stars become possible on human timescales."
+unlocks = ["galactic", "star-war"]
+
+[nodes.beaming]
+label = "Travel by transmission"
+branch = "mind"
+desc = "People cross space as data and are rebuilt at the destination."
+copy = "Once a mind is information, the cheapest starship is a radio beam. Travelers are sent as signals to a receiver that runs them or grows them a body, and the original may or may not be kept."
+unlocks = ["galactic"]
+
+[nodes.star-war]
+label = "Interstellar war and deterrence"
+branch = "space"
+desc = "Conflict between star systems, fought or held off with weapons that can end worlds."
+copy = "At interstellar range any ship is a weapon and any attack arrives without warning. Fiction answers with fleets, with mutual deterrence, or with civilizations that hide and strike first."
+unlocks = ["extinction"]
+
+[nodes.deep-time]
+label = "Deep-time societies"
+branch = "space"
+desc = "Cultures organized around spans of thousands to millions of years."
+copy = "Slower-than-light travel, stasis, and long life stretch a single life or plan across geological time. Travelers return to find their civilization gone, and institutions are built to outlast species."
+unlocks = ["end-survival"]
+
+[nodes.galactic]
+label = "Galactic civilization"
+branch = "space"
+desc = "One culture or polity spans a galaxy."
+copy = "Millions of settled worlds under a shared government, economy, or history. At this scale individual planets matter little, and the stories are about the rise, decay, and character of the whole."
+unlocks = ["intergalactic"]
+
+[nodes.intergalactic]
+label = "Intergalactic expansion"
+branch = "space"
+desc = "Settlement crosses the gulf between galaxies."
+copy = "The distances are millions of light-years, so the crossing needs either new physics or travelers who do not mind the time. Few stories go here, and those that do are usually about the far end of history."
+unlocks = []
+
+[nodes.planet-dismantle]
+label = "Planets dismantled for material"
+branch = "space"
+desc = "Whole worlds are taken apart and rebuilt as machinery or habitat."
+copy = "A planet is mostly unused mass. Self-replicating industry growing fast enough converts moons, then planets, into computing matter and structures, starting with the worlds nobody lives on."
+unlocks = ["dyson", "compute"]
+
+[nodes.physics-eng]
+label = "Engineering the laws of physics"
+branch = "space"
+desc = "Constants, dimensions, and the vacuum itself become things that can be altered."
+copy = "Past using physics lies changing it: folding dimensions, slowing light, creating new kinds of vacuum. In fiction it is both the ultimate industry and the ultimate weapon."
+unlocks = ["built-universes", "end-survival"]
+
+[nodes.built-universes]
+label = "Built universes"
+branch = "space"
+desc = "New universes are made as real places, not simulations."
+copy = "A pocket or daughter universe with its own space and, sometimes, its own laws. It serves as a refuge, an experiment, or an act of creation."
+unlocks = []
+
+[nodes.end-survival]
+label = "Outlasting the end of the universe"
+branch = "space"
+desc = "Minds try to survive heat death, collapse, or the next cosmic cycle."
+copy = "The last problem on the tree. Whatever is still thinking at the end of time looks for a way to reverse entropy, cross into another universe, or ride through the collapse."
+unlocks = []
+
+[nodes.stars]
+label = "Terraform the solar system"
+page = "Terraform the solar system"
+branch = "space"
+desc = "Other planets and moons made habitable."
+copy = "Mars with seas, Venus cooled, moons warmed. Projects measured in centuries that turn a single-planet species into a multi-planet one."
+unlocks = []
+
+[nodes.compute]
+label = "Compute megastructures"
+page = "Compute megastructures"
+branch = "space"
+desc = "Planet-scale and star-scale computers."
+copy = "Matter rearranged to think. Asteroids, moons, and whole planets are converted to processors, mostly to run the simulated worlds and fast minds of the Minds branch."
+unlocks = ["cosmic-mind"]
+
+[nodes.dyson]
+label = "Dyson sphere"
+branch = "space"
+desc = "A star's output captured by structures surrounding it."
+copy = "Collectors in orbit around the sun, built by self-replicating industry, intercepting a meaningful fraction of its energy. The power budget of a civilization rises by a factor of trillions."
+unlocks = ["compute", "stellar"]
+
+[nodes.probes]
+label = "Interstellar probes"
+page = "Interstellar probes"
+branch = "space"
+desc = "Uncrewed craft, or digital crews, sent to other stars."
+copy = "Small, patient machines crossing light-years. Carrying software minds, they are also the cheapest way to send people."
+unlocks = ["von-neumann", "colonies", "ftl", "beaming"]
+
+[nodes.von-neumann]
+label = "Self-replicating probes"
+branch = "space"
+desc = "Probes that build copies of themselves at each destination."
+copy = "A probe arrives, mines the local system, builds copies of itself, and launches them onward. One launch is enough to reach a whole galaxy, given time."
+unlocks = ["colonies"]
+
+[nodes.crewed]
+label = "Generation and sleeper ships"
+branch = "space"
+desc = "Biological crews crossing interstellar distances slower than light."
+copy = "Flesh-and-blood travelers on voyages longer than a lifetime. They sleep through it or raise the generations who will arrive."
+unlocks = ["colonies", "deep-time"]
+
+[nodes.colonies]
+label = "Interstellar colonies"
+branch = "space"
+desc = "Settled worlds around other stars."
+copy = "Humanity, or its successors, with more than one sun. Communication lags by years, and each world drifts into its own history."
+unlocks = ["cosmic-mind", "star-war", "galactic", "deep-time"]
+
+[nodes.cosmic-mind]
+label = "Universe-scale minds"
+branch = "space"
+desc = "Intelligence at the scale of galaxies and deep time."
+copy = "The far end of the tree. Minds spread across galaxies and running for billions of years, facing problems like the death of the stars."
+unlocks = ["end-survival", "instrumentality"]

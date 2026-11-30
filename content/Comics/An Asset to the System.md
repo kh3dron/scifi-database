@@ -2,6 +2,10 @@
 rate: 9
 author: Troy Nixley
 read: 12/6/2022
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
 ---
 #matrix #personal #action #lovecraftian
 

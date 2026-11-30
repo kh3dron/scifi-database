@@ -1,3 +1,12 @@
+---
+tech:
+  - ai-companions
+  - machine-personhood
+  - genetic
+  - digital-resurrection
+  - post-work
+  - machine-caregivers
+---
 
 #children #medical #uplifting 
 

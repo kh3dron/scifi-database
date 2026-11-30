@@ -2,6 +2,9 @@
 rate: 10
 author: Madeline Ashby
 read: 10/25/2022
+tech:
+  - auto-cities
+  - ai-governance
 ---
 
 #computation #intelligence #twist #favorites #robotic-cities 

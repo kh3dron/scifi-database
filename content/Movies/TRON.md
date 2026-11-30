@@ -1,5 +1,9 @@
 ---
 rate: 10
+tech:
+  - upload
+  - digital-natives
+  - ai-takeover
 ---
 
 #favorites #computation #action #vr 

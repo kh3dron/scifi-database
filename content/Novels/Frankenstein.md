@@ -1,0 +1,4 @@
+---
+tech:
+  - synthetic-life
+---

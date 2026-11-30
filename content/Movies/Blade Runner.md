@@ -1,3 +1,12 @@
+---
+tech:
+  - synthetic-life
+  - machine-personhood
+  - colonies
+  - editable
+  - human-ai-bonds
+  - machine-rights
+---
 #mystery #action #cyberpunk #intelligence #biology #favorites 
 
 - [[Frankenstein]] references abound

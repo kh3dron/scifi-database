@@ -2,6 +2,10 @@
 rate: 6
 author: Ryder Windham
 read: 10/31/2022
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
 ---
 
 #matrix #lovecraftian 

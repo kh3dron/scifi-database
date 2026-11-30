@@ -1,3 +1,9 @@
+---
+tech:
+  - habitats
+  - synthetic-life
+  - crewed
+---
 Sequel: [[Rama Revealed]]
 
 #aliens/superior-aliens #mystery #flesh #politics #megastructures/oneill-cylinder 

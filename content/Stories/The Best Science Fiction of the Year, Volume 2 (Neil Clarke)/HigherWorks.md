@@ -2,6 +2,8 @@
 rate: 1
 author: Gregory Norman Bossert
 read: 10/2/2022
+tech:
+  - b2b
 ---
 
 #action #addiction 

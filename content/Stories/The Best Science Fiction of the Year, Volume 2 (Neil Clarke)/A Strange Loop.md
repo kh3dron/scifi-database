@@ -2,6 +2,10 @@
 rate: 8
 author: T.R. Napper
 read: 10/3/2022
+tech:
+  - editable
+  - memory
+  - brain
 ---
 
 #personal #dreams #thought #addiction #children 

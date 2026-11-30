@@ -19,6 +19,16 @@ tasks:
     cmds:
       - npx quartz build --serve
 
+  tree:
+    desc: Rebuild the tech tree explorer and vault pages
+    cmds:
+      - python3 scripts/build-techtree.py
+
+  deploy:
+    desc: Build the tech tree and install it for sfdb.home.tealgardens.com (lawrence)
+    cmds:
+      - scripts/deploy.sh
+
   clean:
     desc: Clean build artifacts
     dir: webapp

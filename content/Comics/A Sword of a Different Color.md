@@ -2,6 +2,10 @@
 rate: 5
 author: Troy Nixey
 read: 10/27/2023
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
 ---
 
 #action #matrix 

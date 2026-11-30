@@ -2,6 +2,10 @@
 rate: 4
 author: Peter Bagge
 read: 10/27/2022
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
 ---
 #matrix #comedy #parody 
 

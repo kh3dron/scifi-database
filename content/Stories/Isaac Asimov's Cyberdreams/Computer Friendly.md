@@ -1,6 +1,10 @@
 ---
 author: Eileen Gunn
 read: 8/28/23
+tech:
+  - brain
+  - full-dive
+  - ai-governance
 ---
 
 #children #vr 

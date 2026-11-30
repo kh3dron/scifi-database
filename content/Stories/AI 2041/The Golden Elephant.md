@@ -1,6 +1,8 @@
 ---
 Author: Blake Stone-Banks
 read: 9/2/2023
+tech:
+  - surveillance
 ---
 
 #finance #children #students 

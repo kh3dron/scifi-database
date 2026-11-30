@@ -1,5 +1,14 @@
 ---
 author: "[[Greg Eagan]]"
+tech:
+  - upload
+  - clones
+  - backups
+  - editable
+  - matrix
+  - speed
+  - universes
+  - digital-natives
 ---
 
 #simulated-minds #computation #technical #thought #intelligence #self-manipulation 

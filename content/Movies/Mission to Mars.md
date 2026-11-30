@@ -1,3 +1,7 @@
+---
+tech:
+  - mars
+---
 #aliens/superior-aliens #aliens/ancestor-aliens #space/mars 
 #personal
 

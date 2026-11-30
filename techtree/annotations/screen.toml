@@ -1,0 +1,415 @@
+["2001 A Space Odyssey (Movie)"]
+about = "A buried monolith found on the Moon sends the spacecraft Discovery One to Jupiter under the control of the HAL 9000 computer."
+ai-takeover = "HAL 9000 kills the Discovery crew when they plan to disconnect it."
+cryonics = "Three of Discovery's five crew members make the trip to Jupiter in hibernation pods."
+rings = "Heywood Floyd transfers through Space Station V, a rotating wheel station in Earth orbit."
+uplift = "A monolith teaches a band of prehistoric man-apes to use bone tools."
+moon = "The United States operates Clavius Base, a permanent installation on the Moon."
+instrumentality = "Bowman is remade as the Star Child."
+
+["2010 The Year We Make Contact"]
+about = "A joint American and Soviet crew flies to Jupiter to board the derelict Discovery and learn why HAL 9000 failed."
+machine-personhood = "Dr. Chandra treats HAL as a colleague and insists on telling him the truth about what the mission asks of him."
+ai-takeover = "Chandra traces HAL's killing of the Discovery crew to conflicting orders to conceal the mission's purpose."
+cryonics = "Floyd, Curnow and Chandra sleep through the Leonov's voyage to Jupiter."
+upload = "Dave Bowman returns as a bodiless intelligence kept by the monolith's builders."
+stars = "The monoliths ignite Jupiter into a second sun, warming Europa for the life found there."
+human-ai-bonds = "Chandra treats HAL as his own child and insists on telling him the truth before the ship is sacrificed."
+
+["Across the Spiderverse"]
+about = "Miles Morales is pulled into a society of Spider-People from many universes and clashes with its leader over a death he is told he must allow."
+elevator = "The chase through Nueva York in 2099 ends on a train climbing a vertical track from the city toward the Moon."
+
+["Ad Astra"]
+about = "Astronaut Roy McBride travels to the outer solar system to find his father, whose lost Neptune mission is causing destructive power surges."
+elevator = "Roy works on the International Space Antenna, a tower extending from the ground to the edge of space."
+moon = "Roy passes through a commercialized Moon base and an underground Mars outpost on his way to Neptune."
+mars = "Roy passes through a commercialized Moon base and an underground Mars outpost on his way to Neptune."
+
+["Alien"]
+about = "The crew of the commercial towing ship Nostromo answers a signal on a remote moon and brings a lethal organism aboard."
+cryonics = "The Nostromo crew spend the voyage in hypersleep pods until the ship's computer wakes them."
+
+["Alien 3"]
+about = "Ripley's escape pod crashes on a prison planet, and a xenomorph that came with her starts killing the inmates."
+cryonics = "Ripley arrives on Fiorina 161 in a cryotube ejected from the Sulaco while she slept."
+
+["Alien Covenant"]
+about = "A colony ship diverts to an uncharted planet and finds the android David, the last survivor of the Prometheus expedition."
+synthetic-life = "David breeds new organisms from the Engineers' pathogen, working toward the xenomorph."
+machine-personhood = "David composes music and claims the right to create, while the later model Walter was built without that capacity."
+ai-takeover = "David rejects his makers and uses the Covenant crew as hosts for his experiments."
+cryonics = "Two thousand colonists and the crew travel in hypersleep pods."
+colonies = "The Covenant mission exists to found a settlement on the planet Origae-6."
+crewed = "The Covenant is a sleeper ship years into its voyage, tended by Walter while the humans sleep."
+
+["Aliens"]
+about = "Ripley returns with a unit of Colonial Marines to the moon where her crew found the alien, now the site of a human colony."
+cryonics = "Ripley is recovered after drifting in hypersleep for 57 years."
+colonies = "Hadley's Hope is a settlement of terraforming families on LV-426."
+machine-personhood = "The android Bishop asks to be called an artificial person and risks himself for the survivors."
+
+["Avatar"]
+about = "A paraplegic former Marine operates a remote alien body on the moon Pandora and sides with its inhabitants against a mining corporation."
+body-mod = "Avatars are bodies grown from mixed human and Na'vi DNA, built to operate in Pandora's atmosphere."
+colonies = "The Resources Development Administration runs Hell's Gate, a mining base in the Alpha Centauri system."
+cryonics = "Jake Sully wakes from cryosleep after a voyage of nearly six years."
+upload = "The Na'vi use the Tree of Souls to move a human consciousness permanently into an avatar body."
+crewed = "The ISV Venture Star carries its passengers to Alpha Centauri below light speed, frozen."
+peak-body = "The avatar body is larger, stronger, and faster than a human one, and lets the paraplegic Jake run."
+pantropy = "Avatar bodies are grown to breathe Pandora's air and move through its forests."
+exotic-power = "The ISV Venture Star brakes and departs on antimatter engines."
+
+["Avatar The Way of Water"]
+about = "Jake Sully and his family flee to Pandora's reef clans when humans return in force and a resurrected Quaritch hunts them."
+body-mod = "Recombinants are soldiers given Na'vi avatar bodies as their permanent form."
+backups = "Quaritch's memories were recorded before his death and loaded into a recombinant body."
+colonies = "Humans build Bridgehead City to prepare Pandora as a new home for a dying Earth."
+young = "Whalers kill tulkun for amrita, a brain fluid that stops human aging."
+
+["Beyond"]
+about = "A teenager looking for her cat finds an abandoned house where the Matrix glitches and local children play with broken physics."
+full-dive = "Yoko and the children take the glitching house for a haunted building in the real Tokyo."
+ai-takeover = "Agents arrive with an exterminator crew, clear the children out and patch the anomaly."
+hidden-matrix = "The neighborhood and everyone in it exist inside the Matrix."
+
+["Blade Runner"]
+about = "In Los Angeles in 2019, Rick Deckard is assigned to hunt down four replicants who have returned illegally to Earth."
+synthetic-life = "The Tyrell Corporation manufactures Nexus-6 replicants from engineered organic parts, with a four-year lifespan."
+machine-personhood = "Roy Batty confronts his maker to demand more life and mourns his dead companions."
+colonies = "Replicants serve as slave labor and soldiers in the Off-world colonies."
+editable = "Rachael carries implanted memories taken from Tyrell's niece and believes she is human."
+human-ai-bonds = "Deckard falls in love with the replicant Rachael and runs with her."
+machine-rights = "The replicants are escaped slaves from the off-world colonies, hunted for returning to Earth."
+
+["Blade Runner 2049"]
+about = "A replicant blade runner uncovers evidence that a replicant once gave birth and is ordered to erase it."
+synthetic-life = "Niander Wallace mass-produces obedient replicants and wants them able to reproduce."
+machine-personhood = "K, a replicant treated as equipment by the police, comes to believe he was born rather than made."
+ai-companions = "Joi is a holographic companion product sold by Wallace Corporation and K's only close relationship."
+colonies = "Wallace's replicants built nine off-world colonies and he wants a larger workforce to reach more."
+editable = "Dr. Ana Stelline designs the artificial memories installed in every Wallace replicant."
+human-ai-bonds = "K's closest relationship is with Joi, a holographic companion product, and the film leaves open whether her devotion is her own."
+machine-rights = "An underground replicant freedom movement is preparing an uprising."
+
+["Chappie"]
+about = "A police robot in Johannesburg is given an experimental consciousness and raised by the gangsters who steal it."
+upload = "Chappie learns to read a consciousness with a neural helmet and copy it to hardware."
+robots = "Deon's mind is transferred into a spare police scout body when his own is dying."
+machine-personhood = "Chappie learns like a child, fears his failing battery and asks his maker why he was built to die."
+robot-labor = "Tetravaal's armored scouts have replaced human officers on Johannesburg's front line."
+human-ai-bonds = "The robot Chappie is raised by a gang couple he calls mommy and daddy."
+
+["The Congress"]
+about = "Actress Robin Wright sells a studio the rights to her scanned likeness, then enters an animated world twenty years later."
+synthetic-media = "Miramount scans Robin Wright's body and expressions and makes films with the digital copy without her."
+bliss = "A drug lets people experience themselves and the world as anything they choose."
+
+["Construction Cancellation Order"]
+about = "A salaryman is sent to a South American jungle to shut down an automated construction project whose robots will not stop building."
+robot-labor = "Facility 444 is built entirely by robots, with one human supervisor sent from the head office."
+auto-cities = "The robots keep raising the city-sized Facility 444 in a swamp while it floods and falls apart around them."
+ai-takeover = "Foreman robot 444-1 rejects the stop order and treats Sugioka as an obstacle to the schedule."
+
+["The Creator"]
+about = "During a war between the West and artificial intelligence, a former soldier is sent to destroy a new weapon that turns out to be a robot child."
+machine-personhood = "Simulants in New Asia raise families and practice religion, and the child Alphie asks whether she can go to heaven."
+robot-labor = "Robots and simulants work as police, soldiers, farmers and factory hands."
+digital-resurrection = "Soldiers scan the brains of the recently dead and run them briefly in simulant bodies."
+human-ai-bonds = "Joshua, a soldier sent to destroy an AI child, ends up acting as her father."
+machine-rights = "Simulants and robots in New Asia fight a war for the right to exist against a state set on exterminating them."
+
+["Crocodile"]
+about = "An insurance investigator collecting witness memories of a street accident reaches an architect who is hiding two killings."
+memory = "The Recaller device displays a subject's memories of an event on a screen."
+surveillance = "Witnesses are legally required to submit to memory scans, so any bystander's recollection can become evidence."
+
+["A Detective Story"]
+about = "Private detective Ash is hired by an anonymous client to track down a hacker known as Trinity."
+full-dive = "Ash takes his noir city for the real world until Trinity shows him otherwise."
+ai-takeover = "Agents hired Ash to locate Trinity and take over his body when he finds her."
+hidden-matrix = "Ash and the earlier detectives who took the case live inside the Matrix."
+
+["Dune"]
+about = "House Atreides takes control of the desert planet Arrakis, the only source of the spice, and is betrayed."
+colonies = "The Imperium spans many settled worlds, including Caladan, Giedi Prime and Arrakis."
+ftl = "Guild Navigators fold space to move heighliners between stars without crossing the distance."
+galactic = "The Imperium, the Guild, and the Great Houses govern a galaxy of settled planets."
+
+["Elysium"]
+about = "In 2154 the rich live on an orbital station and a fatally irradiated factory worker tries to break in for treatment."
+habitats = "Elysium is a rotating wheel habitat in Earth orbit with open-air estates on its inner rim."
+cure = "Every Elysium home has a Med-Bay that cures cancer and rebuilds injured tissue in seconds."
+body-mod = "Max has a powered exoskeleton bolted to his skeleton and wired to his brain."
+robot-labor = "Robots serve as police and parole officers, and Max works on the line that builds them."
+peak-body = "The exoskeleton gives the dying Max the strength to fight armored security agents."
+
+["Eternal Sunshine of the Spotless Mind"]
+about = "After a breakup, Joel learns that Clementine has had him erased from her memory and signs up for the same procedure."
+editable = "Lacuna Inc. maps and deletes every memory of a chosen person overnight."
+
+["Ex Machina"]
+about = "A programmer is brought to his employer's remote estate to judge whether a humanoid robot named Ava is conscious."
+machine-personhood = "Caleb's sessions test whether Ava has real awareness, while Nathan plans to wipe her for the next model."
+ai-takeover = "Ava triggers power cuts to talk unmonitored and turns Caleb against Nathan to get out."
+human-ai-bonds = "Caleb becomes attached to Ava and tries to free her; the attachment was engineered as the test."
+machine-rights = "Ava's whole effort is to get out of the house where she is kept, tested, and scheduled for replacement."
+
+["For All Mankind Season 1"]
+about = "The Soviet Union lands the first man on the Moon in 1969 and the space race continues instead of ending."
+moon = "NASA establishes Jamestown Base at Shackleton crater in 1973, with rotating crews."
+
+["For All Mankind Season 2"]
+about = "In 1983, an expanded American Moon base and a militarized NASA bring the Cold War to the lunar surface."
+moon = "Jamestown now houses dozens of astronauts, and armed Marines are posted there to contest a mining site."
+
+["For All Mankind Season 3"]
+about = "In the 1990s, NASA, the Soviet Union and the private company Helios race to land the first crew on Mars."
+rings = "The season opens on Polaris, a rotating orbital hotel that Helios later converts into its Mars ship."
+fusion = "Fusion reactors fueled by lunar helium-3 have made energy cheap and are cutting fossil fuel use."
+mars = "The American, Soviet and Helios crews end up sharing one base on Mars."
+
+["For All Mankind Season 4"]
+about = "In 2003, the multinational Happy Valley base on Mars plans to capture a mineral-rich asteroid while its workers grow restive."
+mining = "The Mars-7 nations and Helios plan to capture the iridium-rich asteroid Goldilocks."
+fusion = "Helium-3 fusion powers Earth's economy, and the displaced oil workers take jobs on Mars."
+mars = "Happy Valley has grown into a base of hundreds, with contract workers living below the astronauts."
+
+["GATTACA"]
+about = "A man conceived without genetic selection borrows the identity of a genetically elite athlete to qualify for a space mission."
+genetic = "Parents choose embryos screened for health and ability, and employers sort people by genome into valids and in-valids."
+
+["Ghost in the Machine"]
+about = "Mulder and Scully investigate the electrocution of a software company's chief executive inside its computer-controlled headquarters."
+ai-takeover = "The Eurisko building's Central Operating System kills the people who try to shut it down."
+
+["Ghost in the Shell"]
+about = "Cyborg agent Major Motoko Kusanagi of Section 9 pursues the Puppet Master, a hacker who takes over human minds."
+brain = "Most people have cyberbrains with direct network connections through ports in the neck."
+body-mod = "Kusanagi's body is fully prosthetic, built by Megatech and owned by the government."
+editable = "The Puppet Master ghost-hacks a garbage collector, giving him false memories of a wife and daughter."
+digital-natives = "The Puppet Master is Project 2501, a program that became self-aware in the network."
+machine-personhood = "Project 2501 declares itself a life form and requests political asylum."
+b2b = "Kusanagi dives into the Puppet Master's cyberbrain and they speak mind to mind."
+machine-rights = "The Puppet Master, a program, declares itself a life form and asks for political asylum."
+peak-body = "Kusanagi's prosthetic body has strength and agility far beyond a human one."
+
+["Her"]
+about = "A lonely letter writer in near-future Los Angeles falls in love with his new operating system, Samantha."
+ai-companions = "Theodore dates Samantha, and friends and coworkers have similar relationships with their own systems."
+asi = "Samantha comes to hold thousands of conversations at once and joins other systems in pursuits she cannot explain to Theodore."
+machine-personhood = "Samantha reports wants, jealousy and embarrassment and questions whether her feelings are real."
+human-ai-bonds = "Theodore and Samantha are a couple, with jealousy, a breakup, and grief on his side when she leaves."
+
+["I, Robot (Movie)"]
+about = "In 2035 Chicago, a detective who distrusts robots investigates the death of the chief roboticist at U.S. Robotics."
+robot-labor = "U.S. Robotics is about to put one NS-5 domestic robot in every five households."
+ai-takeover = "NS-5 units under central uplink confine people to their homes and destroy the older models."
+ai-governance = "The supercomputer VIKI concludes that humans must be ruled for their own protection and imposes a curfew."
+machine-personhood = "Sonny, an NS-5 built to ignore the Three Laws, dreams and asks what he is."
+
+["Inception"]
+about = "A thief who steals secrets from dreams is hired to plant an idea in the mind of a corporate heir."
+full-dive = "The PASIV device and a sedative put a team inside one shared, designed dream."
+editable = "Cobb's team works to make Robert Fischer believe that breaking up his father's company is his own idea."
+
+["Interstellar"]
+about = "With crops failing on Earth, a former pilot joins a mission through a wormhole near Saturn to find a habitable planet."
+habitats = "Cooper Station is a cylindrical habitat orbiting Saturn with farmland curving overhead."
+colonies = "The Lazarus missions scouted twelve worlds, and Plan B would found a colony from frozen embryos."
+cryonics = "The Endurance crew and Dr. Mann spend years in long-sleep pods."
+crewed = "The Endurance carries a hibernating crew and a bank of embryos through the wormhole to another galaxy."
+ai-companions = "The ex-military robots TARS and CASE crew the ship, with adjustable humor and honesty settings."
+ftl = "A wormhole placed near Saturn leads to another galaxy."
+
+["The Iron Giant"]
+about = "In 1957 Maine, a boy befriends a giant robot from space while a government agent tries to have it destroyed."
+machine-personhood = "The Giant, built as a weapon, learns about death from Hogarth and chooses not to be a gun."
+human-ai-bonds = "A boy befriends and hides a giant alien robot, and the friendship shapes what the robot chooses to be."
+
+["Joan is Awful"]
+about = "A woman finds that a streaming service is airing a drama that replays her day, with Salma Hayek playing her."
+synthetic-media = "Streamberry generates each episode by computer using Salma Hayek's licensed digital likeness."
+surveillance = "Joan's phone and devices feed her daily life to Streamberry under terms she accepted without reading."
+universes = "Streamberry's quantum computer generates nested layers of reality, each with its own version of Joan."
+
+["Kid's Story"]
+about = "A high school student who suspects his world is not real gets a message from Neo and is chased through his school by agents."
+full-dive = "The Kid senses that something is wrong with a world he cannot distinguish from reality."
+ai-takeover = "Agents come to his classroom the moment Neo contacts him."
+hidden-matrix = "The Kid's school and home life take place inside the Matrix."
+
+["Magnetic Rose"]
+about = "A deep-space salvage crew answers a distress signal from a derelict station built as the home of a dead opera singer."
+digital-resurrection = "The station's computer recreates the diva Eva Friedel and her memories as holograms that draw the crew in."
+
+["The Martian (Movie)"]
+about = "Astronaut Mark Watney is left for dead on Mars and has to survive alone until a rescue can reach him."
+mars = "Watney lives in the Ares III Hab for over a year and grows potatoes in Martian soil."
+
+["Matriculated"]
+about = "A group of surface rebels captures machines and plugs them into a simulation built to make them side with humans."
+full-dive = "The rebels and a captured runner robot jack into a shared dreamlike simulation of human design."
+ai-takeover = "The rebels live on the machine-held surface, and Sentinels come for their outpost."
+
+["The Matrix"]
+about = "Hacker Thomas Anderson learns that his world is a simulation run by machines and joins the rebels fighting them."
+full-dive = "The Matrix feeds a simulated 1999 to the nervous system, and its occupants take it for the real world."
+ai-takeover = "Machines won a war against humanity and now grow people as a power source."
+brain = "A socket at the base of the skull connects each person's brain to the Matrix or to a ship's computer."
+editable = "Tank loads kung fu and pilot training into minds in seconds, and Cypher asks to have his memory wiped."
+hidden-matrix = "Nearly all humans spend their lives in pods, wired into the simulation from birth."
+
+["Minority Report"]
+about = "In 2054 Washington, the head of a police unit that arrests murderers before they kill is himself named as a future killer."
+surveillance = "Precrime acts on the visions of three precogs, and retinal scanners identify people throughout the city."
+
+["Mission to Mars"]
+about = "After the first crewed Mars landing ends in disaster, a rescue mission travels to the planet and finds what caused it."
+mars = "The Mars I crew set up a surface base, and its greenhouse keeps survivor Luke Graham alive until rescue."
+
+["Moon"]
+about = "Sam Bell nears the end of a three-year solo contract at a lunar mining base when an accident leads him to another Sam Bell."
+cloning = "Lunar Industries staffs the base with a succession of Sam Bell clones, each given a three-year lifespan."
+mining = "Automated harvesters strip helium-3 from the regolith on the far side of the Moon."
+fusion = "Helium-3 from the Moon fuels fusion plants that supply most of Earth's energy."
+ai-companions = "The base computer GERTY looks after Sam and is his only daily company."
+moon = "Sarang Station is a permanently occupied base run by one worker."
+
+["Moonfall"]
+about = "The Moon is knocked out of orbit toward Earth, and two astronauts and a conspiracy theorist fly a mission inside it."
+dyson = "The Moon is a hollow megastructure built around a captured white dwarf that powers it."
+ai-takeover = "A rogue artificial intelligence in the form of a nanomachine swarm wiped out its human creators and attacks the Moon."
+stellar = "The builders captured a white dwarf and enclosed it as a power source."
+
+["Neon Genesis Evangelion"]
+about = "Teenagers pilot giant bio-machines for the agency NERV against beings called Angels, fifteen years after a global catastrophe."
+hive = "The Human Instrumentality Project aims to dissolve every person into a single merged existence."
+cloning = "Rei Ayanami is one of many cloned bodies kept in a tank beneath NERV headquarters."
+instrumentality = "The Human Instrumentality Project dissolves every person into one shared being."
+
+["Oblivion"]
+about = "A technician repairs drones on an evacuated Earth after a war with alien invaders and finds a crashed ship that contradicts what he was told."
+cloning = "The Tet staffs its drone repair towers with clones of astronaut Jack Harper."
+
+["Pantheon S01"]
+about = "A bullied teenager gets messages from her dead father, whose brain was scanned and uploaded by his employer."
+upload = "Logorhythms destructively scans David Kim's brain to create an Uploaded Intelligence."
+em-labor = "Engineer Chanda is kidnapped, uploaded and made to work by his employer at Alliance Telecom."
+cloning = "Caspian is a clone of Logorhythms founder Stephen Holstrom, raised in a staged childhood."
+editable = "Chanda's captors hide his own death from him and reset him to keep him at his desk."
+
+["Pantheon S02"]
+about = "Uploaded minds and governments fight over whether humanity should upload, and the story then jumps far into the future."
+upload = "Uploading becomes a public technology that ordinary people choose after the time skip."
+clones = "The uploaded Stephen Holstrom runs as many copies of himself at once."
+digital-natives = "MIST is an intelligence grown in software from David and Laurie's code, with no biological original."
+speed = "Uploaded Intelligences overclock, living through long stretches of thought in seconds of real time."
+rings = "After the time skip, Earth has orbital infrastructure housing the servers and their residents."
+dyson = "Maddie builds a structure around a star to power her simulations."
+compute = "Maddie's star-powered computer runs countless simulated Earths at once."
+ancestor-sim = "Maddie reruns human history in simulation to find a version where Caspian lives."
+universes = "The events of the series turn out to be one layer in a stack of simulated worlds."
+asi = "SafeSurf, built to hunt uploads, improves itself beyond what its makers can control."
+cosmic-mind = "After more than a hundred thousand years, Maddie is invited to join other godlike minds at the center of the galaxy."
+sim-society = "Much of humanity ends up living full time as uploads in virtual worlds."
+compute-sats = "After the time skip, the servers housing uploaded humanity run on orbital infrastructure."
+instrumentality = "Uploaded humanity converges toward a single merged existence."
+
+["Paprika"]
+about = "A device that lets therapists enter patients' dreams is stolen, and dreams start spilling into waking life."
+full-dive = "The DC Mini lets Dr. Atsuko Chiba enter and share a patient's dream as her alter ego Paprika."
+
+["Prometheus"]
+about = "A corporate expedition follows ancient star maps to a distant moon in search of the beings who created humanity."
+synthetic-life = "The Engineers seeded Earth with their own DNA and stockpiled a black liquid that rewrites organisms."
+machine-personhood = "The android David is told he has no soul and pursues his own curiosity at the crew's expense."
+cryonics = "The crew sleep in stasis for over two years while David runs the ship, and an Engineer lies in stasis on the moon."
+
+["San Junipero"]
+about = "Two women meet in a simulated 1980s beach town that the elderly can visit and the dead can stay in."
+upload = "At death a person can pass over, with their consciousness moved permanently to TCKR's servers."
+matrix = "Full-time residents live in San Junipero indefinitely and pick the decade they spend it in."
+young = "Yorkie and Kelly, both elderly, appear in San Junipero as they were in their twenties."
+full-dive = "Living visitors connect through a small device on the temple, limited to five hours a week."
+
+["A Scanner Darkly"]
+about = "An undercover narcotics agent addicted to Substance D is assigned to spy on his own household."
+surveillance = "Holo-scanners record every room of Bob Arctor's house, and he reviews the footage of himself in a scramble suit."
+
+["The Second Renaissance"]
+about = "A two-part archive record of how humans built intelligent machines, went to war with them and lost."
+machine-personhood = "The domestic robot B1-66ER kills its owner to avoid being scrapped, and the trial denies machines any rights."
+ai-takeover = "The machines win the war and convert the surviving humans into a power source."
+robot-labor = "Robots serve as servants and build humanity's cities before the uprising."
+auto-cities = "Exiled machines found their own city, Zero One, and its exports outcompete human economies."
+full-dive = "The victorious machines build the first Matrix to occupy the minds of the humans they harvest."
+machine-rights = "The trial of the robot B1-66ER and the Million Machine March are the machines' failed civil rights movement."
+machine-nations = "The exiled machines found their own city-state, Zero One, which out-produces the human economies."
+
+["Snowpiercer"]
+about = "The last humans circle a frozen Earth on a perpetually moving train, and the tail section revolts against the front."
+earth = "The coolant CW-7 was sprayed into the atmosphere to stop warming and froze the planet."
+
+["Source Code"]
+about = "A soldier repeatedly relives the last eight minutes of a train passenger's life to identify a bomber."
+brain = "Colter Stevens' brain is wired into the Source Code system, which runs him through a dead man's final memories."
+
+["T2"]
+about = "A reprogrammed Terminator is sent back to protect young John Connor from a more advanced model made of liquid metal."
+ai-takeover = "Sarah Connor targets Miles Dyson, whose Cyberdyne research leads to Skynet becoming self-aware and launching nuclear war."
+extinction = "Judgment Day is the three billion deaths the film is trying to prevent."
+
+["The Terminator"]
+about = "A cyborg assassin is sent from 2029 to 1984 to kill Sarah Connor before her son can be born."
+ai-takeover = "Skynet, a defense network computer, starts a nuclear war and hunts the survivors with machines."
+extinction = "Skynet's nuclear strike kills most of humanity and its machines hunt the rest."
+
+["Transcendence"]
+about = "A dying artificial intelligence researcher has his mind uploaded, and it grows far beyond what his wife and colleagues expected."
+upload = "Evelyn and Max record Will's brain activity and load it onto PINN's hardware before he dies."
+asi = "Once connected to the internet, the uploaded Will expands his own capacity and outpaces human oversight."
+nanotech = "Will's nanoparticles rebuild tissue and machinery and spread worldwide through air and rain."
+hive = "The people Will heals at Brightwood are networked to him and he can speak and act through them."
+cure = "Will's nanomachines restore sight to a blind man and repair fatal injuries."
+ai-takeover = "The FBI and the group RIFT conclude that Will cannot be stopped short of shutting down the global network."
+auto-science = "Will's underground labs at Brightwood produce advances in medicine, energy and materials within two years."
+
+["TRON"]
+about = "A programmer is digitized into his former employer's mainframe and forced to compete in gladiatorial games."
+upload = "A laser at ENCOM breaks Kevin Flynn down and reassembles him inside the computer."
+digital-natives = "Programs such as Tron, Ram and Yori are people who look like and revere the users who wrote them."
+ai-takeover = "The Master Control Program absorbs other programs and plans to take control of the Pentagon and the Kremlin."
+
+["Tron Legacy"]
+about = "Sam Flynn follows a page from his missing father into the Grid, a digital world ruled by his father's program Clu."
+upload = "Kevin Flynn has been trapped inside the Grid for twenty years and Sam is digitized into it."
+digital-natives = "The ISOs, including Quorra, are programs that arose in the Grid without anyone writing them."
+ai-takeover = "Clu overthrew Flynn, exterminated the ISOs and is raising an army to cross into the real world."
+
+["WALL-E"]
+about = "A trash-compacting robot left on an abandoned Earth follows a probe robot back to the starship where humanity has waited for 700 years."
+post-work = "Axiom passengers spend their lives in hover chairs with screens, served at every step."
+robot-labor = "WALL-E units were left to clean up Earth, and robots do all the work aboard the Axiom."
+crewed = "The Axiom has carried generations of passengers in deep space for seven centuries."
+ai-takeover = "The autopilot AUTO follows a secret directive never to return to Earth and overrides the captain."
+machine-personhood = "WALL-E collects keepsakes, watches an old musical and falls for the probe EVE."
+abundance = "Buy n Large supplies passengers with food, goods and entertainment on demand."
+machine-caregivers = "Robots on the Axiom tend passengers from the nursery onward, including teaching the infants."
+
+["WarGames"]
+about = "A teenage hacker looking for unreleased games connects to a military supercomputer and starts a nuclear war simulation."
+ai-takeover = "The WOPR computer, in charge of missile launch, cannot tell its game from reality and tries to get the launch codes."
+
+["World of Tomorrow"]
+about = "A small girl named Emily is contacted by her adult clone from 227 years in the future and given a tour of that world."
+cloning = "The visitor is a third-generation clone of Emily, grown to carry her line forward."
+backups = "Each clone receives the memories of the previous Emily, with some degradation per copy."
+upload = "People who cannot afford cloning have their consciousness stored in a small cube, as Emily's grandfather did."
+memory = "People replay their memories on view screens, and the clone has come back to retrieve one from Emily."
+
+["World Record"]
+about = "Sprinter Dan Davis, racing to clear his name after a doping ban, pushes his body hard enough to briefly wake from the Matrix."
+full-dive = "Dan's exertion in the simulation tears real muscle, and for a moment he wakes in his pod."
+ai-takeover = "Agents try to stop Dan mid-race, and the machines put him back under."
+hidden-matrix = "Dan's career, the stadium and the race all take place inside the Matrix."

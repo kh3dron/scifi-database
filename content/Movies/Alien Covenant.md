@@ -1,3 +1,12 @@
+---
+tech:
+  - synthetic-life
+  - machine-personhood
+  - ai-takeover
+  - cryonics
+  - colonies
+  - crewed
+---
 [[H.R. Giger]]
 
 - Watched in Fall of 2021, finding this by complete surprise! 

@@ -1,6 +1,9 @@
 ---
 Author: Emily Jin
 read: 9/2/2023
+tech:
+  - synthetic-media
+  - surveillance
 ---
 
 #politics 

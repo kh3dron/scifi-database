@@ -2,6 +2,8 @@
 rate: 8
 author: "[[Issac Asimov]]"
 read: 12/26/2022
+tech:
+  - ai-governance
 ---
 
 #politics #personal #computation 

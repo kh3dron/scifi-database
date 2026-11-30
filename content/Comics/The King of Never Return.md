@@ -2,6 +2,10 @@
 rate: 6
 author: Ted McKeever
 read: 12/5/2022
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
 ---
 
 #matrix #action 

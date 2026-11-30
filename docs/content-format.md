@@ -18,6 +18,16 @@ read: 12/6/2022
 
 Frontmatter fields are not standardized across all entries — most entries omit it entirely.
 
+The `tech` field is the exception: a list of tech tree node ids, read by `scripts/build-techtree.py`. See [tech-tree.md](tech-tree.md).
+
+```yaml
+---
+tech:
+  - upload
+  - matrix
+---
+```
+
 ### Inline Tags
 
 Tags go at the top of the file body (after any frontmatter), as Obsidian-style inline hashtags:

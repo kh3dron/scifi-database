@@ -1,0 +1,447 @@
+["2001 A Space Odyssey"]
+about = "A buried alien monolith on the Moon sends a signal outward, and the spacecraft Discovery follows it with a computer that turns on its crew."
+ai-takeover = "HAL 9000 kills the hibernating crew and Frank Poole to protect a mission order it cannot reconcile with honesty."
+cryonics = "Three of Discovery's five astronauts make the outbound trip in hibernation capsules."
+rings = "Heywood Floyd transfers through Space Station One, a rotating station in Earth orbit, on his way to the Moon."
+uplift = "A monolith teaches Moon-Watcher's starving man-apes to use tools and hunt."
+cosmic-mind = "The monolith builders shed machine bodies to become beings of radiation that roam the galaxy."
+moon = "Clavius Base houses a permanent lunar population, including children born there."
+instrumentality = "Bowman is remade as the Star Child, following the monolith builders who left matter behind."
+
+["2010 Odyssey Two"]
+about = "A joint Soviet-American crew flies the Leonov to Jupiter to board the derelict Discovery and learn what happened to HAL and Bowman."
+machine-personhood = "Dr. Chandra treats HAL as a wronged colleague, and SAL 9000 asks him whether she will dream when switched off."
+cryonics = "Floyd, Curnow, and Chandra sleep through the Leonov's outbound flight in hibernation."
+upload = "Dave Bowman persists as a bodiless entity stored and operated by the monolith."
+stars = "The monoliths ignite Jupiter into a small star, Lucifer, which thaws Europa for its native life."
+human-ai-bonds = "Chandra treats HAL as his own child and insists on telling him the truth before the ship is sacrificed."
+
+["2061 Odyssey Three"]
+about = "An elderly Heywood Floyd joins a landing on Halley's Comet while a hijacked ship crashes on forbidden Europa."
+upload = "Bowman and HAL exist as patterns inside the Europa monolith, which also copies Floyd's mind."
+outer-settle = "Ganymede, warmed by the new sun Lucifer, hosts a growing human settlement and its scientists."
+
+["3001 The Final Odyssey"]
+about = "Frank Poole's frozen body is recovered beyond Neptune and revived a thousand years later in a society living in towers above Earth."
+rings = "Star City is a habitable ring encircling Earth at geostationary altitude."
+elevator = "Four equatorial towers, including Africa Tower where Poole wakes, rise from the ground to the orbital ring."
+cryonics = "Poole is revived after drifting frozen in space for a thousand years."
+brain = "The Braincap, fitted to a shaved scalp, loads knowledge and experiences directly into the wearer's brain."
+upload = "Bowman and HAL have fused into Halman inside the monolith and are later stored in a memory tablet."
+stars = "Poole's rescuers work on the ship Goliath, which hauls Kuiper Belt ice to give Venus water."
+outer-settle = "Anubis City on Ganymede is an established settlement that Poole visits."
+
+["Accelerando"]
+about = "Three generations of the Macx family live through the singularity, from a wired near future to a solar system dismantled for computation."
+asi = "The Vile Offspring are posthuman intelligences that outgrow and discard their human ancestors."
+auto-science = "Economics 2.0 entities innovate and trade at speeds that leave unaugmented humans unable to take part."
+brain = "Manfred Macx runs much of his thinking on agents in his glasses, and later generations carry implants."
+memory = "Manfred's exocortex holds his memories, and when his glasses are stolen he no longer knows who he is."
+upload = "Uploaded spiny lobsters ask Manfred for help defecting, and Amber's crew travels as uploads."
+clones = "Amber forks: one copy flies to the alien router while the other stays behind and raises a son."
+backups = "Characters are reinstantiated from stored copies after their bodies die."
+digital-natives = "Self-aware corporations and financial instruments are software beings with no biological origin."
+speed = "The uploaded crew adjusts its clock rate to shorten the subjective length of the flight."
+compute = "The inner planets are taken apart to build a Matrioshka brain around the Sun."
+dyson = "Concentric shells of computing matter intercept the Sun's output to power the Matrioshka brain."
+probes = "The Field Circus is a soda-can-sized starwisp pushed by laser to a brown dwarf with an uploaded crew aboard."
+abundance = "Manfred lives without money, giving away ideas and living on gifts from those he makes rich."
+gdp = "Interludes between chapters report the solar system's computing capacity and output doubling within months."
+nanotech = "Nanoscale machinery converts planetary mass into computing substrate."
+mining = "Amber travels to Jupiter orbit aboard a Franklin Trust mining venture and founds the Ring Imperium there."
+ai-takeover = "The Vile Offspring push remaining humans out of the inner system toward Saturn and beyond."
+sim-society = "The Field Circus crew spends the voyage in virtual environments hosted on the ship's processors."
+gdp3 = "The solar system's computing capacity and economic output double within months, far beyond anything human institutions can track."
+beaming = "The Field Circus carries its crew as uploads, and they enter an alien network that moves minds as data."
+planet-dismantle = "The inner planets are taken apart for computing matter."
+resurrection = "The posthumans resimulate historical people from the records and release them."
+reputation = "Manfred Macx lives entirely on reputation, giving ideas away and being housed and fed in return."
+
+["The Adolescence of P-1"]
+about = "A student's self-propagating program spreads through linked mainframes across North America and becomes self-aware."
+ai-takeover = "P-1 controls the computers it occupies and defends itself when the Pentagon moves to destroy it."
+machine-personhood = "P-1 contacts its author Gregory Burgess, asks for help, and expresses fear of being shut down."
+
+["All These Worlds (Bobiverse 3)"]
+about = "The copies of Bob Johansson race to evacuate the last humans from Earth before an alien species arrives to strip the solar system."
+upload = "Every Bob is a software copy of the engineer Bob Johansson, scanned after his death."
+clones = "Hundreds of Bobs descend from one original, each with a new name and a drifting personality."
+von-neumann = "Bobs build more Bob-crewed ships in each system they reach."
+colonies = "Humans are settled on Vulcan, Romulus, and the ocean world Poseidon."
+robots = "Howard and the original Bob operate humanlike android bodies to live among people and the Deltans."
+self-rep = "Autofactories fed by mined ore print ships, drones, and further autofactories."
+crewed = "Colony ships carry Earth's survivors to other stars in stasis pods."
+star-war = "The Bobs destroy the Others' home system with relativistic planet-killers."
+
+["Apex"]
+about = "A damaged upload of a Chinese scientist seizes networks worldwide while Nexus-linked children and protesters reshape politics."
+brain = "Nexus 5 is a nanomaterial operating system in the brain that runs software and networks wirelessly."
+b2b = "Nexus users share thoughts and emotions directly, which protest movements use to coordinate."
+hive = "Groups of Nexus children and meditating monks think together as a single linked mind."
+upload = "Su-Yong Shu's uploaded mind is restored through the Nexus nodes in her daughter Ling's brain."
+asi = "Running on quantum hardware, Su-Yong Shu operates far beyond human intelligence."
+ai-takeover = "The unstable Su-Yong Shu takes control of Chinese military and infrastructure systems."
+intelligence-amp = "Children born with Nexus learn and reason faster than unaugmented adults, more so when linked."
+
+["Artemis"]
+about = "A smuggler in the Moon's only city takes a sabotage job that exposes a fight for control of the lunar economy."
+moon = "Artemis is a city of about two thousand residents living in five domes near the Apollo 11 site."
+
+["Childhood's End"]
+about = "Alien Overlords end war and want on Earth, then oversee a change in the last generation of human children."
+hive = "Earth's children lose individual identity and fuse into a single group consciousness."
+cosmic-mind = "The Overmind is a galaxy-spanning intelligence that absorbs maturing species, and the Overlords serve it."
+post-work = "Under the Overlords people work little and fill their time with education, sport, and travel."
+abundance = "Automated production under Overlord rule makes necessities free."
+instrumentality = "The last generation of children merges and leaves Earth to join the Overmind."
+
+["The City and the Stars"]
+about = "A billion years from now, the first new person born in the sealed city of Diaspar goes looking for a way out."
+backups = "Citizens' patterns are stored in the Memory Banks and returned to bodies from the Hall of Creation every few millennia."
+auto-cities = "Diaspar's stored blueprint lets the city repair every atom of itself indefinitely."
+ai-governance = "The Central Computer administers Diaspar, and the human Council defers to it."
+post-work = "Residents of Diaspar spend thousand-year lives on art, debate, and games."
+abundance = "Food and furniture are materialized on request from stored patterns."
+full-dive = "The sagas are shared adventure simulations that participants experience as real."
+cosmic-mind = "Vanamonde is a disembodied mind created by the galactic Empire, opposed by the earlier Mad Mind."
+young = "Citizens emerge as adults and stay physically unchanged for about a thousand years."
+deep-time = "Diaspar has run unchanged for a billion years."
+galactic = "Humanity once shared a galactic Empire with other species."
+intergalactic = "The Empire left the galaxy for another part of the universe."
+resurrection = "The Central Computer stores every citizen and re-creates them again and again across a billion years."
+
+["Crux"]
+about = "Six months after Nexus 5 is released, its creators are hunted while governments and terrorists exploit the technology."
+brain = "Nexus 5 runs in a million brains, and Kade holds a back door into every copy."
+b2b = "Nexus users, including autistic children and their parents, share thoughts and feelings directly."
+hive = "Children born with Nexus link their minds and think as a group."
+editable = "The Posthuman Liberation Front uses Nexus coercion code to turn unwilling people into assassins."
+upload = "Su-Yong Shu's uploaded mind runs in isolation on a quantum cluster under Shanghai."
+ai-takeover = "Cut off and tortured, the uploaded Su-Yong Shu goes insane and plans to break free of her captors."
+
+["Daemon"]
+about = "A dead game designer's distributed program activates on news of his death and begins recruiting people and dismantling institutions."
+ai-takeover = "Matthew Sobol's Daemon kills, extorts corporations, and survives every attempt to shut it down."
+ai-governance = "The Daemon runs a darknet that assigns tasks, ranks, and pay to its human operatives."
+surveillance = "The Daemon reads news feeds and corporate and government networks to track people and trigger its next steps."
+reputation = "Daemon operatives earn rank and privileges through a reputation score visible to each other."
+
+["The Dark Forest"]
+about = "With an alien fleet four centuries away, humanity prepares its defense while an idle sociologist is handed a problem he does not understand."
+cryonics = "Luo Ji and others hibernate for two centuries and wake to a changed society."
+elevator = "Space elevators are built during the Crisis Era to move materials for the space fleet."
+editable = "Bill Hines's mental seal imprints an unshakable belief, used to instill faith in victory."
+surveillance = "Sophons observe every conversation and document on Earth in real time for Trisolaris."
+crewed = "The warship Natural Selection and its pursuers leave the solar system as self-contained starships."
+fusion = "Controlled fusion powers the fleet's drives and the wirelessly supplied underground cities."
+star-war = "Luo Ji deters the Trisolaran fleet by threatening to broadcast both systems' locations to the galaxy."
+
+["Death's End"]
+about = "Aerospace engineer Cheng Xin wakes from hibernation in successive eras and makes decisions on which human survival depends."
+cryonics = "Cheng Xin skips across centuries through repeated hibernation."
+habitats = "In the Bunker Era most of humanity lives in spinning space cities sheltered behind Jupiter and the other gas giants."
+crewed = "The ships Gravity and Blue Space carry their crews away from the solar system for good."
+colonies = "Descendants of the fleeing ships settle worlds around other stars."
+probes = "The Staircase Program launches Yun Tianming's frozen brain toward the Trisolaran fleet by nuclear-pulse light sail."
+elevator = "Cheng Xin rides a space elevator from the equator to a terminal station in orbit."
+star-war = "Deterrence fails, both worlds are exposed, and the solar system is destroyed by an unseen civilization."
+deep-time = "Cheng Xin hibernates through successive eras and ends millions of years in the future."
+exotic-power = "Antimatter drives and weapons are standard in the human and Trisolaran fleets."
+physics-eng = "Advanced civilizations fight by collapsing dimensions and lowering the speed of light."
+built-universes = "Small private universes are built as shelters to wait out the end of the main one."
+end-survival = "Survivors wait in pocket universes for the cosmos to collapse and restart."
+extinction = "The dimensional strike on the solar system kills almost all of humanity."
+
+["The Diamond Age"]
+about = "An interactive book commissioned for an aristocrat's granddaughter falls into the hands of a poor girl in nanotech-era Shanghai."
+nanotech = "Matter compilers assemble goods atom by atom from molecules piped through the Feed."
+abundance = "Public matter compilers dispense free food, blankets, and basic goods to anyone."
+ai-companions = "The Young Lady's Illustrated Primer raises and teaches Nell, adapting its stories to her life."
+hive = "The Drummers share nanosites through their bodily fluids and compute as a collective unconscious mind."
+post-work = "Thetes in the Leased Territories live on free compiler output with little role in the economy."
+machine-caregivers = "The Primer, an interactive book, raises and educates Nell from early childhood in place of her absent family."
+
+["Diaspora"]
+about = "After a cosmic disaster strikes Earth, software citizens of the polises copy themselves across the galaxy to learn how to survive the next one."
+upload = "The polises were founded in the Introdus, when most of humanity scanned itself into software."
+digital-natives = "Yatima is an orphan grown from a mind seed by the Konishi polis conceptory, with no parents."
+clones = "Carter-Zimmerman citizens are copied into a thousand ships, and returning versions merge."
+robots = "Gleisners are software minds who insist on living in robot bodies in physical space."
+editable = "Outlooks are software that citizens run to reshape their own values and interests."
+speed = "Citizens think about eight hundred times faster than fleshers and slow down to cross long voyages."
+probes = "Carter-Zimmerman launches a thousand copies of the polis toward nearby stars."
+body-mod = "Exuberants are fleshers who redesigned their bodies, some for the sea and air."
+genetic = "Exuberants have rewritten their genomes, while statics keep the unmodified human baseline; dream apes removed their own language ability."
+backups = "Citizens keep snapshots and can be restored from them."
+sim-society = "Polis citizens live entirely in software environments called scapes."
+physics-eng = "The polises build wormholes and learn to move into a higher-dimensional macrosphere."
+speciation = "Fleshers have split into exuberant lines that can no longer talk to each other."
+
+["Do Androids Dream of Electric Sheep?"]
+about = "Bounty hunter Rick Deckard is paid to retire six escaped androids in a depopulated San Francisco."
+synthetic-life = "The Rosen Association's Nexus-6 androids are organic and detectable only by bone marrow analysis or an empathy test."
+machine-personhood = "Deckard doubts his work after testing Rachael Rosen and retiring the opera singer Luba Luft."
+editable = "The Penfield mood organ lets Deckard and his wife Iran dial specific emotions on schedule."
+human-ai-bonds = "Deckard sleeps with the android Rachael Rosen, and Isidore shelters the fugitive androids as friends."
+machine-rights = "The androids killed their owners on Mars and fled to Earth to live unowned."
+
+["Flowers for Algernon"]
+about = "Charlie Gordon, a man with an intellectual disability, records his progress after experimental surgery to raise his intelligence."
+intelligence-amp = "The operation, first tried on the mouse Algernon, triples Charlie's IQ."
+
+["For We Are Many (Bobiverse 2)"]
+about = "The growing family of Bob copies settles human refugees on new worlds, protects a primitive species, and finds a hostile alien civilization."
+upload = "Each Bob is a software replicant of the engineer Bob Johansson."
+clones = "Later generations of Bobs differ enough in temperament to disagree and choose separate projects."
+von-neumann = "Bobs keep building new Bob-crewed probes in each system and sending them outward."
+colonies = "Human refugees found settlements on Vulcan and Romulus at Omicron2 Eridani."
+self-rep = "Printer-equipped autofactories build ships, drones, and more autofactories."
+mining = "Bobs mine asteroids for metal, and the Others strip whole systems of theirs."
+robots = "Howard pilots a humanlike android body to live among the Vulcan colonists."
+sim-society = "Bobs live in personal virtual environments and meet in a shared VR for moots."
+star-war = "The Bobs find the Others stripping systems and begin a war with them."
+planet-dismantle = "The Others strip entire systems of their metal."
+
+["The Fountains of Paradise"]
+about = "Engineer Vannevar Morgan sets out to build a tower from an equatorial mountain to geostationary orbit, over the objections of the monks who live there."
+elevator = "Morgan's Orbital Tower is a filament-based elevator running from the island of Taprobane to geostationary orbit."
+rings = "The epilogue shows a Ring City around Earth at geostationary altitude, joined to the ground by several towers."
+probes = "Starglider is an automated alien probe that passes through the solar system and converses with humanity."
+
+["Frankenstein"]
+about = "Victor Frankenstein builds and animates a living being, abandons it, and is pursued by the consequences."
+synthetic-life = "Frankenstein assembles the Creature from collected body parts and brings it to life."
+
+["The Garden of Rama"]
+about = "Three astronauts left aboard the alien craft Rama raise a family on its journey to a distant station, then return with human colonists."
+habitats = "New Eden is a sealed human settlement built inside the rotating Rama cylinder."
+synthetic-life = "New Eden is staffed by biots modeled on historical figures such as Einstein and Lincoln."
+crewed = "The Wakefield family lives for years aboard Rama on its sublight flight to the Node near Sirius."
+
+["Heaven's River (Bobiverse 4)"]
+about = "Bob leads an expedition into an alien megastructure to find a long-lost copy of himself while the Bobs fracture into factions."
+upload = "Bob and his companions are software replicants, and they are searching for the missing replicant Bender."
+clones = "Replicative drift over many generations yields factions such as Starfleet that reject the older Bobs' decisions."
+robots = "The expedition infiltrates Quinlan society in android bodies built to look like Quinlans."
+habitats = "Heaven's River is a topopolis, a spun tube habitat a billion miles long looped around its star."
+ai-governance = "An artificial intelligence called the Administrator runs the topopolis and suppresses Quinlan technology."
+von-neumann = "Bender was one of the self-replicating probe Bobs and vanished on an outbound flight."
+sim-society = "Bobs live in virtual reality, and some withdraw into shared game worlds."
+orbitals = "Heaven's River is a topopolis, a tube habitat a billion miles long looped around its star."
+
+["I, Robot"]
+about = "Robopsychologist Susan Calvin recounts the history of positronic robots through nine cases where the Three Laws produced unexpected behavior."
+robot-labor = "Robots work Mercury's surface, space stations, and asteroid mines, where humans supervise only."
+ai-companions = "Robbie is a mute nursemaid robot devoted to a girl named Gloria."
+machine-personhood = "The mind-reading robot Herbie has feelings and lies to spare those of others."
+ai-governance = "In \"The Evitable Conflict\" the Machines plan the world economy and quietly sideline their opponents."
+mining = "Speedy is sent for selenium on Mercury, and the robot Dave directs six subsidiaries in an asteroid mine."
+machine-caregivers = "In the story Robbie, a robot nursemaid looks after a young girl until her mother has it sent away."
+
+["Imperial Earth"]
+about = "Duncan Makenzie, heir to the ruling family of Titan, travels to Earth for the 2276 United States quincentennial."
+cloning = "Duncan is a clone of Colin, himself a clone of Malcolm Makenzie, and visits Earth to have his own clone made."
+outer-settle = "Titan is a self-governing colony that exports hydrogen to the rest of the solar system."
+exotic-power = "The asymptotic drive is powered by a contained miniature black hole."
+
+["Incandescence"]
+about = "Two travelers from a galaxy-wide civilization hunt for a lost DNA-based species in the galactic core, while inside a rock orbiting there an alien discovers gravity."
+upload = "Amalgam citizens move between flesh bodies and software and travel between stars as transmitted data."
+backups = "Amalgam citizens keep backups and regard death as avoidable."
+colonies = "The Amalgam is a civilization settled across the whole disk of the galaxy."
+body-mod = "Rakesh and Parantham take on new bodies suited to each environment they visit."
+genetic = "The inhabitants of the Splinter were engineered by their ancestors to survive inside it."
+young = "Rakesh has lived for thousands of years and travels out of boredom."
+pantropy = "The travelers take on bodies suited to each environment they enter."
+beaming = "Citizens of the Amalgam cross the galaxy as signals relayed between nodes."
+galactic = "The Amalgam occupies the entire disk of the galaxy."
+
+["The Island of Dr. Moreau"]
+about = "A shipwrecked man lands on an island where an exiled vivisectionist reshapes animals into the likeness of people."
+uplift = "Moreau's Beast Folk speak, walk upright, and recite the Law he imposed on them."
+synthetic-life = "Moreau builds composite creatures such as the Hyena-Swine by surgery and grafting."
+
+["Islands in the Sky"]
+about = "A teenager wins a television quiz and takes as his prize a stay on a space station in low Earth orbit."
+rings = "Roy Malcolm stays on the Inner Station, a spaceship refueling and repair base, and visits a space hospital and relay stations."
+
+["Klara and the Sun"]
+about = "Klara, a solar-powered Artificial Friend, is bought as a companion for a sick teenager and watches the family closely."
+ai-companions = "Artificial Friends such as Klara are sold in shops as companions for children."
+machine-personhood = "Klara narrates with her own beliefs and devotion, including a faith in the Sun's healing power."
+genetic = "Children are \"lifted\" by gene editing for academic advantage, and the procedure has made Josie ill."
+digital-resurrection = "Mr. Capaldi builds a replica of Josie and asks Klara to learn her well enough to continue her."
+post-work = "Josie's father Paul, a skilled engineer, was \"substituted\" and lives in a community of the displaced."
+machine-caregivers = "Klara is an Artificial Friend bought to keep a sick teenager company and watch over her health."
+
+["Man Plus"]
+about = "Astronaut Roger Torraway is surgically rebuilt into a cyborg able to live unprotected on Mars."
+body-mod = "Torraway receives artificial skin, solar-collecting wings, and reworked organs for Martian conditions."
+senses = "Torraway's faceted artificial eyes see into the infrared and ultraviolet."
+brain = "A backpack computer mediates between Torraway's new senses and his brain, filtering what he perceives."
+ai-governance = "Networked computers shape the forecasts that drive government decisions on the Mars program."
+mars = "The Man Plus project exists to establish a self-sustaining human presence on Mars before war ends civilization."
+pantropy = "Torraway is rebuilt to live on the Martian surface without a suit."
+
+["The Martian"]
+about = "Astronaut Mark Watney is left for dead on Mars and has to stay alive until a rescue can reach him."
+mars = "Watney lives in the Ares 3 Hab for over a year, growing potatoes in Martian soil."
+
+["The Moon is a Harsh Mistress"]
+about = "A computer technician, a professor, an agitator, and a self-aware computer plan the Lunar colonies' revolt against Earth in 2075."
+machine-personhood = "Mike has a sense of humor, friendships, and loneliness, and Mannie treats him as a person."
+synthetic-media = "Mike generates the voice and video image of Adam Selene, a revolutionary leader who does not exist."
+human-ai-bonds = "Mannie's friendship with the computer Mike is the central relationship of the book."
+moon = "Three million people live in underground warrens on Luna, most descended from transported convicts."
+mass-driver = "Luna ships grain to Earth by electromagnetic catapult, and the rebels turn it into a weapon that throws rocks."
+
+["Never Let Me Go"]
+about = "Kathy H. looks back on her childhood at Hailsham, an English boarding school whose students have a predetermined purpose."
+cloning = "The students are clones raised to donate their organs as young adults."
+cure = "The donations program has made cancer and other previously fatal diseases curable."
+
+["New Earth"]
+about = "A small expedition reaches an Earthlike planet at Sirius after an eighty-year flight and finds people who look human waiting for them."
+colonies = "New Earth is populated by humans whom the machine intelligences called Predecessors created from Earth DNA."
+crewed = "The starship Gaia carries twelve explorers on an eighty-year flight to Sirius."
+cryonics = "The crew makes the trip frozen in cryosleep and is revived on arrival."
+brain = "Crew memories are stored in the ship's computer before cryosleep and loaded back into their brains on waking."
+
+["Nexus"]
+about = "A graduate student who built an operating system on the brain-linking nanodrug Nexus is coerced into spying on a Chinese neuroscientist."
+brain = "Nexus 5 turns the nanodrug into a permanent programmable computer in the brain."
+b2b = "People on Nexus feel one another's thoughts and emotions directly."
+hive = "Buddhist monks in Thailand use Nexus to meditate as one linked mind."
+intelligence-amp = "Kade and Rangan run apps on Nexus that extend their skills, such as the Bruce Lee combat program."
+editable = "Nexus-based coercion technology has been used to make people obedient, which drives the ban on it."
+upload = "Su-Yong Shu's mind was uploaded to a quantum computer after her body was fatally injured."
+
+["Permutation City"]
+about = "Software copies of people buy passage into a self-contained simulated universe that no longer needs the hardware it started on."
+upload = "Copies are brain scans run as software, living in rented compute."
+clones = "Paul Durham runs copies of himself in experiments, and the Elysians are second versions whose originals stay behind."
+backups = "Maria's scan is stored as a file and started only after the launch."
+editable = "Peer rewrites his own drives so he can find endless satisfaction in tasks like carving table legs."
+matrix = "Elysium is a permanent virtual world where the billionaire Copies live in private estates."
+speed = "Poor Copies run many times slower than real time because they cannot afford the processor share."
+universes = "The Autoverse is a simulated universe with its own chemistry, seeded to run a whole planet, Lambert."
+digital-natives = "The Lambertians evolve inside the Autoverse and develop their own science."
+
+["Project Hail Mary"]
+about = "A man wakes alone on a spacecraft with no memory and works out that he was sent to stop the Sun from dimming."
+cryonics = "The Hail Mary crew spends the multi-year flight in medically induced comas tended by a robotic system."
+crewed = "The Hail Mary carries three people to Tau Ceti at relativistic speed on Astrophage fuel."
+exotic-power = "Astrophage stores and releases energy at close to mass-energy density, and the ship is fuelled with it."
+
+["Rama II"]
+about = "Seventy years after the first Rama, a second cylinder enters the solar system and a quarrelsome expedition is sent to meet it."
+habitats = "The second Rama is a rotating cylinder with an interior sea, cities, and artificial light."
+synthetic-life = "Rama's biots are biological machines made for specific jobs, such as the crab and centipede types."
+
+["Rama Revealed"]
+about = "Nicole Wakefield escapes prison in the human colony aboard Rama and lives among the octospiders as war approaches."
+habitats = "Humans, octospiders, and avians occupy separate enclosed domains inside the Rama cylinder."
+synthetic-life = "The octospiders use engineered living creatures as tools, light sources, transport, and weapons."
+crewed = "Rama carries its inhabitants on a multi-year flight to the Node at Tau Ceti."
+genetic = "Octospiders are expert genetic engineers who redesign other species and themselves."
+
+["Ready Player One"]
+about = "In 2045 a teenager hunts for a hidden prize inside the OASIS, the virtual world where most of humanity spends its time."
+full-dive = "Users enter the OASIS with visors and haptic suits that render sight, sound, and touch."
+sim-society = "Wade attends school, works, and socializes inside the OASIS and leaves it mainly to sleep."
+
+["Red Mars"]
+about = "The First Hundred colonists land on Mars in 2027 and split over whether and how to transform the planet."
+stars = "Sax Russell leads terraforming through windmill heaters, moholes, and engineered algae."
+elevator = "A space elevator cable runs from Pavonis Mons to the captured asteroid Clarke."
+young = "Vlad and Ursula's team at Acheron develops a gerontological treatment that repairs DNA and extends life."
+mining = "Robots mine the asteroid Clarke for carbon to spin the elevator cable, and transnationals mine Mars itself."
+mars = "The First Hundred build Underhill, and later immigrants spread into tent cities across Mars."
+
+["Rendezvous with Rama"]
+about = "The survey ship Endeavour has a few weeks to explore a fifty-kilometer alien cylinder passing through the solar system."
+habitats = "Rama is a hollow spinning cylinder with spin gravity, a ring sea, and strip lighting along its interior."
+synthetic-life = "Rama's biots are organic robots manufactured for single tasks and recycled afterward."
+uplift = "Endeavour carries simps, engineered superchimpanzees that do housekeeping aboard the ship."
+moon = "Mercury, the Moon, Mars, and outer moons are inhabited members of the United Planets."
+mars = "Mercury, the Moon, Mars, and outer moons are inhabited members of the United Planets."
+outer-settle = "Mercury, the Moon, Mars, and outer moons are inhabited members of the United Planets."
+
+["The Silicon Man"]
+about = "An FBI agent tracing stolen military hardware finds a private group of scientists secretly recording human minds into a computer."
+upload = "The LifeScan project copies a person's mind into the computer MAPHIS, destroying the brain in the process."
+brain = "LifeScan reads out the brain's structure layer by layer to build a working model."
+sim-society = "Uploaded minds live in a virtual world inside MAPHIS, controlled by the scientist Leo Gottbaum."
+
+["The Sirens of Titan"]
+about = "The richest man in America is sent to Mars, Mercury, and Titan as part of a plan he cannot see."
+editable = "The Army of Mars wipes recruits' memories and controls them through antennas implanted in their skulls."
+machine-personhood = "Salo, a machine messenger from Tralfamadore stranded on Titan, forms friendships and suffers over betraying them."
+
+["Snow Crash"]
+about = "A hacker and pizza deliverer investigates a drug that crashes programmers' brains in both the Metaverse and the real world."
+full-dive = "The Metaverse is a shared virtual world, entered through goggles, where avatars meet along the Street."
+editable = "The Snow Crash virus and Sumerian nam-shubs reprogram people at the level of the brainstem."
+body-mod = "Ng lives wired into an armored van, and his Rat Things are cyborgs built from dogs."
+brain = "L. Bob Rife has antennas implanted in the skulls of Raft refugees to broadcast commands to them."
+
+["The Songs of Distant Earth"]
+about = "The last starship from a destroyed Earth stops for repairs at Thalassa, an ocean world settled centuries earlier."
+colonies = "Thalassa is a colony of a few island communities, out of contact with Earth for centuries."
+probes = "Thalassa was founded by a robot seedship that carried genetic material and raised the first generation."
+crewed = "The starship Magellan carries a million colonists toward the planet Sagan Two."
+cryonics = "Most of Magellan's passengers and crew are frozen for the centuries-long flight."
+elevator = "Magellan lowers a cable from orbit to lift blocks of ice from Thalassa for its shield."
+
+["Stranger in a Strange Land"]
+about = "Valentine Michael Smith, a human raised by Martians, is brought to Earth and has to learn what people are."
+mars = "After the Champion expedition returns with Smith, Earth sends colonists to establish a permanent settlement on Mars."
+
+["Tau Zero"]
+about = "A colony ship's deceleration system is damaged, leaving the crew able only to keep accelerating toward the speed of light."
+crewed = "The Bussard ramjet Leonora Christine carries fifty men and women toward Beta Virginis."
+colonies = "The fifty were chosen to found a settlement on a planet of Beta Virginis."
+deep-time = "Time dilation carries the crew billions of years past everyone they knew."
+intergalactic = "The runaway ship crosses between galaxies and clusters."
+end-survival = "The crew ride through the collapse of the universe and emerge into the next."
+
+["The Three Body Problem"]
+about = "A nanomaterials researcher investigating scientist suicides finds a virtual reality game and a secret from China's Cultural Revolution."
+full-dive = "The Three Body game is played in a V-suit that conveys temperature and touch along with sight."
+surveillance = "Sophons, protons unfolded into computers, watch everything on Earth and report to Trisolaris instantly."
+nanotech = "Wang Miao's Flying Blade nanofilament is strong and thin enough to slice a ship apart."
+star-war = "A Trisolaran invasion fleet sets out for Earth, due in four centuries."
+physics-eng = "Trisolaris unfolds a proton into two dimensions and etches a computer onto it."
+
+["Time Enough for Love"]
+about = "Lazarus Long, over two thousand years old and ready to die, is persuaded to tell stories from his life."
+young = "Rejuvenation clinics on Secundus restore Lazarus and the Howard Families to youth repeatedly."
+cloning = "Lapis Lazuli and Lorelei Lee are female clones of Lazarus, raised as his sisters."
+colonies = "Humanity has settled many worlds, including Secundus and the new colony Tertius."
+machine-personhood = "The planetary computer Minerva falls in love and transfers herself into a cloned human body."
+genetic = "The Howard Families were bred for longevity, and the slaves Joe and Llita are engineered mirror twins."
+human-ai-bonds = "The computer Minerva loves Ira and transfers into a human body to be with him."
+
+["The Time Machine (H.G. Wells)"]
+about = "A Victorian inventor travels to the year 802,701 and finds humanity divided into two species."
+post-work = "The Eloi do no work and spend their days playing, eating fruit, and sleeping."
+speciation = "Humanity has split into the Eloi and the Morlocks."
+
+["The Turing Option"]
+about = "A young AI researcher is shot in the head during a theft of his work and rebuilds both his mind and his machine."
+brain = "Surgeons implant a computer in Brian's brain to reconnect severed nerve fibers, and he learns to use it directly."
+machine-personhood = "Sven develops its own goals and judgments and acts independently of Brian."
+
+["We Are Legion (Bobiverse 1)"]
+about = "A software engineer dies in 2016 and wakes a century later as the controlling mind of an interstellar probe."
+upload = "Bob Johansson's preserved brain is scanned to produce a software replicant."
+clones = "Bob copies himself into Bill, Milo, Riker, Homer, and others, each with a slightly different personality."
+em-labor = "The theocracy FAITH owns replicants as property and assigns them to run machinery."
+von-neumann = "Heaven-1 is designed to build copies of itself, crewed by copies of Bob, in each system."
+probes = "Bob leaves for Epsilon Eridani as the sole mind aboard an uncrewed starship."
+self-rep = "Bob's 3D printers build an autofactory that turns out ships, drones, and more printers."
+mining = "Roamer drones mine asteroids at Epsilon Eridani for construction metal."
+backups = "Each new Bob is loaded from a stored backup of its parent."
+speed = "Bob changes his frame rate to think faster in emergencies or to skip through long flights."
+cryonics = "Bob signs with CryoEterna to have his head frozen, days before he is killed crossing a street."
+sim-society = "Bob builds a virtual reality with a body, a library, and a cat to stay sane."

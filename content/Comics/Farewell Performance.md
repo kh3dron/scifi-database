@@ -2,6 +2,10 @@
 rate: 3
 author: Jim Krueger
 read: 12/3/2022
+tech:
+  - full-dive
+  - ai-takeover
+  - hidden-matrix
 ---
 
 #action #matrix 

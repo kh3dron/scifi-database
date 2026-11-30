@@ -2,6 +2,8 @@
 rate: 8
 author: Paul Chadwick
 read: 10/20/2022
+tech:
+  - ai-takeover
 ---
 
 

@@ -1,5 +1,7 @@
 ---
 author: Hao Jingfang
+tech:
+  - ai-companions
 ---
 
 #personal #intelligence #children #self-manipulation #thought 

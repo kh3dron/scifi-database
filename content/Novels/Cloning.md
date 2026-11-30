@@ -1,3 +1,7 @@
+---
+tech:
+  - cloning
+---
 #cloning #romance 
 
 - One of the oldest books I owned in high school

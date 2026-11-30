@@ -66,6 +66,8 @@ total_tag_count = 0
 total_link_count = 0
 
 for root, dirs, files in os.walk(directory):
+    if 'Tech Tree' in root:
+        continue
     for filename in files:
         if filename.endswith('.md'):
             file_path = os.path.join(root, filename)

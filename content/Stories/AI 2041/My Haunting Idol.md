@@ -1,6 +1,9 @@
 ---
 author: Emily Jin
 read: 2/19/2024
+tech:
+  - synthetic-media
+  - full-dive
 ---
 #mystery 
 

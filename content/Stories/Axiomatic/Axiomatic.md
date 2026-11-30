@@ -1,6 +1,9 @@
 ---
 author: "[[Greg Eagan]]"
 read: 12/30/23
+tech:
+  - editable
+  - brain
 ---
 #self-manipulation #crime 
 

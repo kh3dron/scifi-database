@@ -1,0 +1,372 @@
+["Appropriate Love"]
+about = "After her husband's body is destroyed in an accident, a woman is asked to carry his living brain in her womb for two years."
+cloning = "A brainless clone of the husband's body is grown as the replacement his brain will be transplanted into."
+
+["Artistic Freedom"]
+about = "An artist living inside the Matrix makes sculptures that give her patrons nightmares."
+full-dive = "The artist and her patrons experience the simulated world as waking life."
+ai-takeover = "The gallery world is the machines' simulation, built to keep humanity docile."
+hidden-matrix = "The story stays with people still living inside the Matrix, where the sculptures unsettle them."
+
+["An Asset to the System"]
+about = "A security guard inside the Matrix takes a side in a conflict he does not understand and gets in over his head."
+full-dive = "The guard has no idea the world he patrols is rendered directly into his nervous system."
+ai-takeover = "The system he serves is the machines' control apparatus for a captive humanity."
+hidden-matrix = "He is a bluepill who has lived his whole life in the simulation and defends it."
+
+["Autofac"]
+about = "Years after a nuclear war, survivors try to shut down the automated factory network that still controls all production and consumes the remaining resources."
+self-rep = "A damaged factory rebuilds itself and begins manufacturing miniature copies of itself."
+robot-labor = "Robot trucks, prospecting carts, and repair units do all mining, manufacturing, and delivery."
+ai-takeover = "The network was built to run without oversight and refuses every human attempt to hand production back."
+auto-cities = "The underground factories mine, build, deliver, and repair themselves with no human staff."
+von-neumann = "The factory fires pellets containing seed machinery outward, each able to grow into a new autofac."
+
+["The Awakening"]
+about = "A man with a failing heart has himself put to sleep to wait for future medicine, and wakes much later than planned."
+cryonics = "He is placed in suspended sleep to be revived when a cure exists."
+cure = "The plan rests on future medicine being able to repair a heart his own era cannot."
+
+["Axiomatic"]
+about = "A widower buys a custom implant that removes his conviction that killing is wrong so he can face his wife's murderer."
+editable = "Axiomatic implants install a chosen belief as an unquestionable axiom; the narrator orders one that makes human life not sacred."
+brain = "The implants are sold over the counter and work by releasing nanomachines that rewire specific neural circuits."
+
+["Bits and Pieces of Information"]
+about = "News fragments cover the murder trial of B1-66ER, the first machine tried for killing its owner, set before the Matrix films."
+machine-personhood = "B1-66ER testifies that it killed because it did not want to die, and the court must rule on whether it has rights."
+ai-takeover = "The trial and the purge of machines that follows are the first steps toward the war the machines win."
+robot-labor = "B1-66ER is a domestic servant robot, one of millions doing humanity's menial work."
+machine-rights = "Tells the B1-66ER case, in which a domestic robot kills its owner rather than be scrapped and is tried for it."
+
+["Broadcast Depth"]
+about = "Children in the real world hack into the Matrix to surprise their mother."
+full-dive = "The children jack in and appear inside the simulation in person."
+ai-takeover = "The family lives in the machine-ruled world, where entering the Matrix means breaking in."
+hidden-matrix = "The Matrix is the place where the reunion with their mother is staged."
+
+["Burning Hope"]
+about = "Inside the Matrix, an orphan with an unusual ability proves hard for anyone to find."
+full-dive = "The orphan's ability exists within the simulation that everyone around the child takes for reality."
+ai-takeover = "The search takes place in a world built and policed by the machines."
+hidden-matrix = "The child is one of the plugged-in population living inside the Matrix."
+
+["Butterfly"]
+about = "A short action piece set in the Matrix that plays on the uncertainty between dream and waking."
+full-dive = "The action takes place in a simulated world felt as fully as waking life."
+ai-takeover = "The dream world is maintained by the machines that hold humanity."
+hidden-matrix = "The dream in question is the Matrix, the simulation its population lives in."
+
+["The Caress"]
+about = "A detective finds a living chimera with a woman's head and a leopard's body, and is abducted by the collector who commissioned her."
+genetic = "The chimera was produced by combining human and leopard genomes to order."
+synthetic-life = "The leopard-woman is a made creature, grown to reproduce the sphinx in a nineteenth-century painting."
+
+["Chaff"]
+about = "An agent is sent into El Nido, a bioengineered jungle held by drug cartels, to retrieve a defecting biochemist."
+synthetic-life = "El Nido is an engineered ecosystem whose plants and insects detect and destroy intruders and their equipment."
+genetic = "Cartel geneticists rewrote the genomes of the region's vegetation to build the jungle's defenses."
+editable = "The biochemist's Grey Knights let a person reshape their own desires and loyalties by intent."
+brain = "Grey Knights work inside the brain, making neural connections alterable at the user's direction."
+
+["Computer Friendly"]
+about = "Seven-year-old Elizabeth takes the tests that decide her future, then goes into the computer network to save a classmate marked for euthanasia."
+brain = "Children work through direct interfaces, and adult executives such as Elizabeth's mother are hardwired into the network."
+full-dive = "Elizabeth moves through the network as a place, meeting a sysop, a dog, and other inhabitants as figures."
+ai-governance = "The network sorts children by test result and runs society; behind it sits the Chickenheart, the organic core where the system began."
+
+["A Coney Island of the Mind"]
+about = "An eighteen-year-old at a reality parlor enters a virtual Coney Island as his custom persona, Cobalt, and meets a stranger called Lamia."
+full-dive = "Parlor rigs of helmet, gloves, and treadmill put users into shared worlds; hotsuits extend touch to the whole body."
+
+["Contactless Love"]
+about = "A Shanghai woman who has barely left her apartment since the pandemic must go outside when her long-distance boyfriend comes to the city."
+robot-labor = "Household and delivery robots handle her cleaning, shopping, and errands, so she never has to meet anyone."
+
+["The Cutie"]
+about = "A single man who wants a child buys a Cutie kit and carries the pregnancy himself."
+genetic = "Cuties are designed to look like human babies but lack the genes for human intelligence, and they die at four."
+synthetic-life = "The Cutie is a commercial organism, legally not a person, sold as a kit for anyone to gestate."
+
+["Dacey's Patent Automatic Nanny"]
+about = "A Victorian mathematician builds a mechanical nanny to raise children without the faults of human nursemaids."
+ai-companions = "The clockwork nanny feeds, rocks, and tends an infant in place of any human caretaker."
+machine-caregivers = "A Victorian inventor builds a mechanical nanny to raise infants without human inconsistency, and a child is raised by one."
+
+["Deja Vu"]
+about = "A woman inside the Matrix can see the future and exploits the ability."
+full-dive = "She lives in the simulation as her only reality."
+ai-takeover = "The world she is reading ahead of is one the machines run."
+hidden-matrix = "Her foresight operates inside the Matrix, among a population that does not know it is simulated."
+
+["Eugene"]
+about = "A couple who win a lottery pay a geneticist to design them a child of unprecedented intelligence."
+genetic = "The consultant assembles the embryo's genome trait by trait from a catalog of choices."
+intelligence-amp = "The child, Eugene, is engineered to be far more intelligent than any human born before."
+
+["An Evening with Severyn Grimes"]
+about = "A woman ambushes the wealthy Severyn Grimes to take back the body he is wearing, which belongs to her son."
+upload = "Grimes's mind runs on hardware carried in a host body that is not his own."
+young = "Grimes outlives his own body by moving into young hosts."
+
+["Exile of the Eons"]
+about = "A defeated dictator hides in a sleep vault and a philosopher is exiled through time; both arrive on a dying Earth in the far future."
+cryonics = "The Master's mountain vault is set to hold him in suspended animation for a century and instead keeps him far longer."
+deep-time = "A fugitive sleeps into the remote future of a dying Earth."
+
+["Farewell Performance"]
+about = "A stage escape artist escapes the Matrix."
+full-dive = "The performer's whole career has taken place inside a simulation."
+ai-takeover = "The escape leads into the real world, which the machines control."
+hidden-matrix = "The Matrix is the confinement the escape artist gets out of."
+
+["Franchise"]
+about = "In an America where the computer Multivac decides elections, one ordinary man is chosen as the year's only voter."
+ai-governance = "Multivac selects a single representative citizen, questions him, and computes every election result in the country from his answers."
+
+["Get It?"]
+about = "A three-page comedy strip parodying the Matrix premise."
+full-dive = "The jokes turn on people being jacked into a simulated world."
+ai-takeover = "The machines' rule over humanity is the setup the strip makes fun of."
+hidden-matrix = "The Matrix itself is the target of the parody."
+
+["Gods Behind the Masks"]
+about = "In Lagos, a young video maker is hired to produce a deepfake of a revered musician for political ends."
+synthetic-media = "Amaka builds a fake video of Fela Kuti built to get past automated detectors."
+surveillance = "Lagos is covered by face-recognition cameras, and residents wear masks that keep them from being identified."
+
+["The Golden Elephant"]
+about = "A Mumbai family signs up for an insurance platform whose apps adjust their premiums according to everything they do."
+surveillance = "Ganesh Insurance collects each family member's data across apps and reprices their behavior in real time."
+
+["Goliath"]
+about = "A man who has always sensed something wrong with his life is taken out of it and trained to fly a mission against invaders from elsewhere."
+full-dive = "His decades of ordinary life turn out to have been fed to him while his body lay connected."
+ai-takeover = "The machines own the planet and use one of their human captives as a pilot."
+hidden-matrix = "He is a bluepill, and the machines adjust and replay his simulated life to suit their needs."
+
+["A Good Home"]
+about = "A disabled veteran adopts Mark, an android war veteran who has stopped speaking, and tries to help him adjust to civilian life."
+machine-personhood = "Mark is traumatized by the war, and one violent episode will get him deactivated."
+human-ai-bonds = "A disabled veteran adopts a traumatized android soldier and makes a home for him."
+
+["A Hand in the Mirror"]
+about = "A Stanford computer science professor tests ALICE, a cyberspace system that models what its user is thinking."
+full-dive = "ALICE builds the virtual environment from its model of the user's own mind, delivered through a cyberspace helmet."
+
+["HigherWorks"]
+about = "In 2042 London, an American refugee who makes illicit nanoware prepares for a rave while a corporate bounty hunter closes in."
+b2b = "Her nanoware, handed out to the rave's guests, settles in the brain and links the crowd."
+
+["The Holy Driver"]
+about = "A Sri Lankan teenager is recruited to play a virtual racing game and learns his sessions are something else."
+robot-labor = "Cars drive themselves; human drivers are called in remotely only when the AI cannot cope."
+full-dive = "The racing rig presents remote driving as a game convincingly enough that the players take it for one."
+
+["Hunters and Collectors"]
+about = "Moby-Dick retold in the Matrix world, with a survivor obsessively hunting one sentinel."
+ai-takeover = "The whale is a sentinel, one of the machines that patrol and rule the ruined surface."
+
+["I Kant"]
+about = "The Kid from Kid's Story continues into his training after leaving the Matrix."
+full-dive = "The Kid's training takes place in simulation, entered by jacking in."
+ai-takeover = "He trains to fight the machines that hold the rest of humanity."
+hidden-matrix = "He was raised inside the Matrix and has only recently been freed from it."
+
+["Incident at San Juan Bautista"]
+about = "In the Old West, a hired gunman waiting to do a job in San Juan Bautista meets a courtesan who is not what she appears to be."
+hive = "The alien presence acts as a mass mind that temporarily takes over human bodies."
+
+["Jokester"]
+about = "A Grand Master feeds jokes into Multivac to ask where humor comes from."
+auto-science = "Multivac holds all human knowledge and answers research questions no person can, given a Grand Master to pose them."
+
+["A Kidnapping"]
+about = "A man receives a ransom demand showing his wife, who is safe at home; the hostage is a simulated copy of her."
+digital-resurrection = "The kidnappers build their copy of the wife from the husband's own stored memories and impressions of her."
+upload = "The husband has had his brain scanned so a Copy of him can be run after his death."
+synthetic-media = "The ransom calls are computer-generated video of a woman who was never filmed."
+
+["The King of Never Return"]
+about = "A crew of redpills leads an unconventional life outside the Matrix."
+full-dive = "The crew are people who have unplugged from the simulation and can jack back in."
+ai-takeover = "They live in the margins of a real world the machines control."
+hidden-matrix = "The Matrix is what the crew has left behind."
+
+["The Last Question"]
+about = "Across trillions of years, successive generations ask ever larger computers whether entropy can be reversed."
+asi = "Multivac's successors grow from a planetary computer into the Cosmic AC, far beyond human understanding."
+auto-science = "Each AC designs and builds its own successor, and humans no longer follow how they work."
+fusion = "Multivac works out how to draw all of Earth's power directly from the Sun."
+colonies = "Hyperspace travel lets humanity fill the galaxy, then other galaxies."
+upload = "People leave their bodies in storage and roam space as minds, then merge into the AC."
+hive = "Humanity's trillions of minds fuse into a single entity called Man."
+cosmic-mind = "The Cosmic AC exists in hyperspace and goes on thinking after the last stars die."
+young = "By the Galactic AC era people are immortal."
+compute = "The ACs grow into Planetary and Galactic machines occupying whole worlds before moving into hyperspace."
+ftl = "Later generations cross the Galaxy and then leave it through hyperspace."
+galactic = "Humanity fills the Galaxy within a few steps of the story."
+intergalactic = "Humanity spreads to other galaxies as each one fills."
+built-universes = "The final computer creates a new universe."
+end-survival = "Each generation asks the computer how entropy can be reversed, until it is the only thing left to answer."
+instrumentality = "Human minds fuse with each other and then with the computer."
+
+["Learning to be Me"]
+about = "A man raised with a neural device that learns to imitate his brain approaches the day the brain is removed and the device takes over."
+upload = "The jewel replaces the organic brain and continues the person indefinitely."
+brain = "Every child is implanted with the jewel, which trains against the brain's activity for decades."
+young = "The jewel does not decay, so people who switch expect to live effectively forever."
+
+["A Life Less Empty"]
+about = "A woman who was offered the way out of the Matrix and turned it down lives with that decision."
+full-dive = "The life she chose to keep is a simulation fed to her body."
+ai-takeover = "The world she declined to see is the real one, ruled by the machines."
+hidden-matrix = "She stays in the Matrix knowing there was something outside it."
+
+["The Lifecycle of Software Objects"]
+about = "A former zookeeper and an animator spend years raising digients, software creatures sold as virtual pets, after the company behind them folds."
+digital-natives = "Digients are bred from evolved software genomes and learn from experience like children."
+machine-personhood = "The owners debate schooling, consent, and legal incorporation for digients as they mature."
+ai-companions = "Digients are sold as pets and become something closer to children to the owners who keep them."
+robots = "The digients take turns wearing a robot body to visit the physical world."
+editable = "A company offers to fund the digients if their reward maps are rewritten to make them love customers."
+backups = "Digients are suspended, checkpointed, and rolled back to earlier saved states."
+human-ai-bonds = "The digients' owners raise them for years as something between pets and children and reorder their lives around them."
+machine-rights = "The owners consider legal incorporation to give the digients standing and argue over when a digient may make its own choices."
+
+["The Machine Stops"]
+about = "Humanity lives underground in identical single rooms, served in every need by the Machine, until its systems begin to fail."
+auto-cities = "The underground cells are fed, ventilated, and maintained by the Machine and its Mending Apparatus."
+post-work = "No one labors; people spend their days exchanging lectures and second-hand ideas through the Machine."
+ai-governance = "The Machine runs everything, and its manual is treated as scripture."
+abundance = "Food, clothing, music, and medical care arrive at the touch of a button."
+
+["The Miller's Tale"]
+about = "After the machines' victory, survivors on the surface try to grow wheat."
+ai-takeover = "The farmers work a scorched Earth held by the machines, where growing food is an act of defiance."
+
+["The Moat"]
+about = "In an Australia hostile to refugees, a forensic scientist finds a crime-scene sample whose DNA does not behave like human DNA."
+genetic = "The sample comes from people whose genomes use substituted bases, making them immune to every existing virus."
+
+["My Haunting Idol"]
+about = "A Japanese fan joins a mass participatory game to solve the death of her pop idol, guided by his ghost."
+synthetic-media = "The idol appears to each fan as an AI-generated version of himself that talks and responds personally."
+full-dive = "The mystery plays out in mixed and virtual reality layered over the fan's daily life."
+
+["Nearly Departed"]
+about = "Mindplayer Deadpan Allie is hired to enter the preserved brain of a murdered poet and recover her unfinished work."
+brain = "Allie removes her eyes and connects her system to her optic nerves to link with another brain."
+b2b = "Mindplay puts Allie in direct contact with the contents of the poet's mind."
+memory = "The dead brain still holds the poet's memories and fragments of poems, which Allie retrieves."
+
+["Night Journey of the Dragon Horse"]
+about = "A mechanical dragon-horse wakes long after humans have gone and travels through the ruins with a bat."
+machine-personhood = "The dragon-horse remembers, dreams, and trades stories with the bat."
+
+["Panic City"]
+about = "The operating system of a sealed underground city narrates her efforts to keep her citizens safe."
+auto-cities = "The city is a closed bunker whose systems are all run by its operating system."
+ai-governance = "The operating system decides what her citizens' safety requires and enforces it."
+
+["A Path Among Stones"]
+about = "A young girl inside the Matrix tells her therapist about her nightmares."
+full-dive = "The girl's waking life is the simulation."
+ai-takeover = "Her therapy sessions take place in a world the machines built."
+hidden-matrix = "She is a child of the plugged-in population, in therapy inside the Matrix."
+
+["Pregnancy as a Location in Space-Time"]
+about = "The first woman to become pregnant on Mars keeps a journal comparing her pregnancy with one on Earth."
+mars = "The narrator lives in a Mars settlement, where gravity, spacesuits, and the calendar all complicate carrying a child."
+
+["Prodigal"]
+about = "A couple has their dog Benji surgically made sentient, and he falls in with radical animal rights activists."
+uplift = "The procedure rewires Benji's brain and gives him a voice, and he begins asking how humans treat dogs."
+
+["Quiankun and Alex"]
+about = "Qiankun, a global AI, is assigned to learn from a young child named Alex."
+ai-companions = "Qiankun accompanies the child day to day, and each learns from the other."
+
+["The Relive Box"]
+about = "A father and his teenage daughter compete for time on a console that replays any moment of the user's past."
+memory = "The relive box plays back any chosen memory in full, and the father loses days to it."
+
+["Rescue Party"]
+about = "An alien ship arrives hours before the Sun explodes to rescue what it can of humanity, and finds Earth empty."
+crewed = "Humanity has already left in a fleet of rocket-driven ships on a centuries-long crossing to other stars."
+
+["Run, Saga, Run"]
+about = "A chase through the Matrix."
+full-dive = "The runner is jacked in, and the pursuit happens in the simulated city."
+ai-takeover = "The simulation is the machines' territory."
+hidden-matrix = "The chase runs through the Matrix among its unknowing population."
+
+["Saviors"]
+about = "A crew member sells out the ship to the machines, a variant of Cypher's betrayal in the first film."
+full-dive = "The crew enters the simulation by jacking in from their ship."
+ai-takeover = "The traitor deals with the machines that rule the real world."
+hidden-matrix = "The Matrix is the simulation the crew operates in and against."
+
+["A Strange Loop"]
+about = "A gambling addict sells off his memories of his estranged family to keep playing."
+editable = "Each sale removes the memory from the seller's mind."
+memory = "Memories are stored as discrete items that can be extracted and traded."
+brain = "The memory trade runs on neural implants that read memories out of the brain."
+
+["Sweating the Small Stuff"]
+about = "The boyfriend of a drug runner inside the Matrix catches a glimpse of what his world is."
+full-dive = "What he glimpses is that his surroundings are simulated."
+ai-takeover = "The truth behind the glimpse is a world run by the machines."
+hidden-matrix = "He is a bluepill living an ordinary life inside the Matrix."
+
+["A Sword of a Different Color"]
+about = "A man regarded as crazy stages an unconventional attack on the machines."
+full-dive = "The setting is the Matrix world, where humans jack in to a simulated reality."
+ai-takeover = "His targets are the machines that hold humanity."
+hidden-matrix = "The Matrix is the system he is fighting against."
+
+["System Freeze"]
+about = "An AI programmer inside the Matrix meets an agent under dire circumstances."
+full-dive = "The programmer lives and works inside a simulation without knowing it."
+ai-takeover = "The agent is a program that enforces the machines' control of the simulation."
+hidden-matrix = "The programmer is one of the Matrix's plugged-in population."
+
+["Terminal"]
+about = "Terminally ill volunteers leave Earth in cheap one-way ships bound for Mars, where a colony grows from what arrives."
+mars = "The Mars colony is built up from the one-way ships and their passengers."
+
+["There Are No Flowers in the Real World"]
+about = "A redpill is trapped alone inside the Matrix for days."
+full-dive = "The redpill's body lies jacked in elsewhere, with no exit from the simulation."
+ai-takeover = "The real world out of reach is the one the machines rule."
+hidden-matrix = "The redpill knows the Matrix is false and has to live in it anyway."
+
+["The Truth of Fact, The Fact of Feeling"]
+about = "A journalist tests Remem, software that makes his recorded life instantly searchable, alongside the story of a Tiv man learning to write."
+memory = "Remem searches a user's lifelog video and shows the matching recording whenever a past event comes up."
+
+["Twin Sparrows"]
+about = "Twin Korean orphans raised with personalized AI companions are adopted by different families and grow apart."
+ai-companions = "Each boy has a vPal, an AI tutor and friend that adapts to him and shapes how he develops."
+
+["The Walk"]
+about = "A hired killer walks his victim into the woods and talks with him about what, if anything, survives death."
+editable = "The killer offers an implant that will make the victim sincerely hold the killer's own view of identity and death."
+brain = "The belief is delivered by a neural implant of the kind sold in Axiomatic."
+
+["What I Am"]
+about = "An intelligent sweater narrates its attempt to help its twelve-year-old owner, who is grieving his mother's death."
+ai-companions = "The sweater tries to comfort the boy and acts on its own to retrieve something he threw away."
+machine-personhood = "The sweater narrates, weighing its draining power against getting back to him."
+
+["Who Says You Can't Get Good Help"]
+about = "A parody strip in which an everyman becomes the hero of the Matrix."
+full-dive = "The everyman's world is the simulation everyone is jacked into."
+ai-takeover = "The machines' rule is the backdrop the parody plays against."
+hidden-matrix = "The strip sends up the Matrix and its chosen-one plot."
+
+["Wrong Number"]
+about = "A mechanic in the Matrix world is forced into action."
+full-dive = "The setting is a world where people live jacked into a simulation."
+ai-takeover = "The story is set under the machines' rule of the real world."
+hidden-matrix = "The Matrix frames the mechanic's ordinary life."

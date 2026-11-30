@@ -1,3 +1,10 @@
+---
+tech:
+  - full-dive
+  - editable
+  - body-mod
+  - brain
+---
 #action #mystery #technical #brain-apis #gui-futurism 
 
 Spring ‘18, after long nights in the CS computer lab. I was so excited to be taking my first real CS class, I would stay late in the lab and work ahead in class. The only place open to get food afterwards was Maggie’s, so I would go there and eat a sandwich and read this from 10-11 before going to sleep.

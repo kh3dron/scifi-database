@@ -1,3 +1,12 @@
+---
+tech:
+  - habitats
+  - colonies
+  - cryonics
+  - crewed
+  - ai-companions
+  - ftl
+---
 #space/space-settling #space #children #action #time/time-gap #relativity #space/black-holes
 
 

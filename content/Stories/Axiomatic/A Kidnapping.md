@@ -1,6 +1,10 @@
 ---
 author: "[[Greg Eagan]]"
 read: 1/2/2024
+tech:
+  - digital-resurrection
+  - upload
+  - synthetic-media
 ---
 #crime #simulated-minds #hacking 
 

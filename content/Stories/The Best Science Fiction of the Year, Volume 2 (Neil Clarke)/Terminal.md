@@ -2,6 +2,8 @@
 rate: 4
 author: Lavie Tidhar
 read: 10/13/2022
+tech:
+  - mars
 ---
 
 #space #space/mars #suicide 

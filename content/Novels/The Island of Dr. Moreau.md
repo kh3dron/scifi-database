@@ -1,5 +1,8 @@
 ---
 Author: H.G. Wells
+tech:
+  - uplift
+  - synthetic-life
 ---
 
 #uplifting #biology

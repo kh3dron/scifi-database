@@ -1,3 +1,29 @@
+---
+tech:
+  - asi
+  - auto-science
+  - brain
+  - memory
+  - upload
+  - clones
+  - backups
+  - digital-natives
+  - speed
+  - compute
+  - dyson
+  - probes
+  - abundance
+  - gdp
+  - nanotech
+  - mining
+  - ai-takeover
+  - sim-society
+  - gdp3
+  - beaming
+  - planet-dismantle
+  - resurrection
+  - reputation
+---
 #fix-up
 - Technically an anthology, but has since been published in a single book, and that's how I read it
 - Gets credit for being intensely speculative and futuristic, while attempting to stay realistic. Probably the furthest I've encountered someone trying to intelligently speculate and with the most aggressive vision, which is the credit many give this book. 

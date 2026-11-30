@@ -1,3 +1,8 @@
+---
+tech:
+  - habitats
+  - synthetic-life
+---
 Sequel: [[The Garden of Rama]]
 
 #aliens/superior-aliens #mystery #flesh 

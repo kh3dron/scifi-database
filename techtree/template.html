@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sci-fi tech tree</title>
+<meta name="description" content="A map of the technologies science fiction expects after AGI, and the stories that depict each one.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%235b21b6'/%3E%3Cpath d='M3 8h4M7 4v8M7 4h6M7 12h6' stroke='%23fdfdfd' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<style>
+:root {
+  /* PRESS RUN: violet second ink, grotesk face */
+  --ink: #111;
+  --ink-2: #5b21b6;
+  --paper: #fdfdfd;
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: "Berkeley Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --size: 14px;
+  --btn-shadow: #bbb;
+  --dim: #b4b4b4;
+  --dim-text: #767676;
+  --soft: #5f5f5f;
+  --hair: #dcdcdc;
+  --b-ai: #c2410c;
+  --b-robotics: #be185d;
+  --b-biology: #15803d;
+  --b-mind: #0e7490;
+  --b-economy: #a16207;
+  --b-space: #1d4ed8;
+  --m-novel: #33568f;
+  --m-story: #2b7a69;
+  --m-movie: #b0412c;
+  --m-tv: #a2386b;
+  --m-comic: #a66a12;
+  --m-game: #4d7c0f;
+  --m-setting: #5f5f5f;
+  --panel-l: min(372px, 92vw);
+  --panel-r: min(380px, 92vw);
+}
+* { border-radius: 0; box-shadow: none; box-sizing: border-box; }
+html, body { height: 100%; margin: 0; overflow: hidden; }
+body {
+  font-family: var(--font); font-size: var(--size); font-variant-numeric: tabular-nums;
+  background: var(--paper); color: var(--ink); line-height: 1.4;
+  display: flex; flex-direction: column;
+}
+h1, h2, h3 { font-size: var(--size); margin: 0; }
+p { margin: 0 0 8px; }
+a { color: var(--ink-2); text-decoration: underline; cursor: pointer; }
+:focus-visible { outline: 1px dotted var(--ink-2); outline-offset: 2px; }
+th, button, .build-tag, .hl-ink { text-transform: uppercase; letter-spacing: 0.05em; }
+.hl-ink { display: inline-block; padding: 0 6px; background: var(--ink); color: var(--paper); }
+input, select { font: inherit; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); padding: 2px 8px; }
+button {
+  font: inherit; cursor: pointer; color: var(--ink); background: var(--paper);
+  border: 1px solid var(--ink); padding: 1px 10px; box-shadow: 2px 2px var(--btn-shadow); user-select: none;
+}
+button:hover { background: var(--ink); color: var(--paper); }
+button:active, button[aria-pressed="true"] { transform: translate(2px, 2px); box-shadow: none; }
+button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+summary {
+  display: inline-block; cursor: pointer; padding: 2px 10px; border: 1px solid var(--ink);
+  box-shadow: 2px 2px var(--btn-shadow); user-select: none; list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary::before { content: "[+] "; }
+details[open] > summary::before { content: "[\2212] "; }
+summary:hover { background: var(--ink); color: var(--paper); }
+details[open] > summary { transform: translate(2px, 2px); box-shadow: none; }
+details > summary + * { margin-top: 8px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid var(--ink); padding: 2px 8px; text-align: left; white-space: nowrap; }
+th { background: var(--ink-2); color: var(--paper); font-weight: normal; position: sticky; top: 0; }
+td.num, th.num { text-align: right; }
+[hidden] { display: none !important; }
+
+.bar {
+  display: flex; align-items: center; gap: 10px; padding: 5px 12px; white-space: nowrap;
+  border-bottom: 1px solid var(--ink-2); flex: none; overflow: hidden;
+}
+.bar .mark { font-weight: bold; }
+.bar .div { width: 1px; align-self: stretch; background: var(--ink); flex: none; }
+.bar .grp { display: flex; gap: 6px; align-items: center; }
+.bar .spacer { flex: 1; }
+#zlabel { min-width: 4ch; text-align: right; }
+.grp .div { align-self: stretch; }
+#selstat { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.bar nav { display: flex; gap: 4px; }
+.bar nav a { color: var(--ink); text-decoration: none; border: 1px solid var(--ink); padding: 0 10px; }
+.bar nav a:hover { background: var(--ink); color: var(--paper); }
+.bar nav a.on { background: var(--ink-2); color: var(--paper); border-color: var(--ink-2); }
+
+#stage { flex: 1; position: relative; min-height: 0; overflow: hidden; }
+#svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; user-select: none; }
+#svg.dragging { cursor: grabbing; }
+.panel {
+  position: absolute; top: 0; bottom: 0; background: var(--paper); display: flex; flex-direction: column;
+  transition: transform 140ms ease-out; z-index: 2;
+}
+#works { left: 0; width: var(--panel-l); border-right: 1px solid var(--ink-2); }
+#detail { right: 0; width: var(--panel-r); border-left: 1px solid var(--ink-2); }
+#works.shut { transform: translateX(-101%); }
+#detail.shut { transform: translateX(101%); }
+.panel.shut { visibility: hidden; transition: transform 140ms ease-out, visibility 0s 140ms; }
+@media (prefers-reduced-motion: reduce) { .panel, .panel.shut { transition: none; } }
+.phead { display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-bottom: 1px solid var(--ink-2); flex: none; }
+.phead h2 { flex: 1; }
+.tools { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; padding: 8px 12px; border-bottom: 1px solid var(--ink-2); flex: none; }
+.tools input[type=search] { flex: 1; min-width: 0; }
+.tools label { display: flex; gap: 6px; align-items: center; }
+.scroll { flex: 1; overflow: auto; min-height: 0; }
+#works td:first-child, #works th:first-child { border-left: 0; }
+#works td:last-child, #works th:last-child { border-right: 0; }
+#works table { table-layout: fixed; }
+#works th:nth-child(2) { width: 92px; }
+#works th:nth-child(3) { width: 74px; }
+#works td { overflow: hidden; text-overflow: ellipsis; }
+#works tbody tr { cursor: pointer; scroll-margin-top: 28px; }
+#works tbody tr:hover td { background: var(--ink); color: var(--paper); }
+#works tbody tr.on td { background: var(--ink-2); color: var(--paper); }
+.ref { font-style: italic; }
+.status { padding: 4px 12px; border-top: 1px solid var(--ink-2); flex: none; }
+
+svg text { font-family: var(--font); font-size: 12px; }
+.lane line { stroke: var(--hair); stroke-width: 1; }
+.lane text { font-size: 13px; font-weight: 600; fill: var(--soft); }
+.node { cursor: pointer; }
+.node rect.box { fill: var(--paper); stroke: var(--ink); stroke-width: 1; }
+.node text { fill: var(--ink); }
+.node .n { text-anchor: end; }
+.node:hover rect.box { stroke-width: 2; }
+.node.lit rect.box { fill: var(--ink); }
+.node.lit text { fill: var(--paper); }
+.node.near rect.box { stroke-width: 2; }
+.node.sel rect.box { fill: var(--ink-2); stroke: var(--ink-2); }
+.node.sel text { fill: var(--paper); }
+.node rect.br { stroke: none; }
+.node.dim rect { stroke: var(--dim); }
+.node.dim rect.br { stroke: none; opacity: 0.35; }
+.node.dim text { fill: var(--dim-text); }
+.edge { fill: none; stroke: var(--ink); stroke-width: 1; marker-end: url(#ah); }
+.edge.rev { marker-end: none; marker-start: url(#ah-rev); }
+.edge.dim { stroke: var(--dim); marker-end: url(#ah-dim); }
+.edge.rev.dim { marker-end: none; marker-start: url(#ah-rev-dim); }
+.edge.lit { stroke-width: 2; }
+
+#card {
+  position: absolute; z-index: 2; display: flex; flex-direction: column; overflow: hidden;
+  background: var(--paper); border: 1px solid var(--ink-2); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+}
+#card .chead {
+  flex: none; display: flex; align-items: baseline; gap: 10px; cursor: pointer;
+  background: var(--ink-2); color: var(--paper); padding: 8px 10px 8px 12px; border-left: 5px solid var(--bc);
+  font-size: 16px; font-weight: 600; line-height: 1.2;
+}
+#card .chead .t { flex: 1; }
+#card .chead .x { font-size: 12px; font-weight: normal; opacity: 0.85; }
+#card .cbody { overflow: auto; padding: 12px 14px 16px; overscroll-behavior: contain; }
+#card .lede { font-size: 16px; }
+#drawer {
+  position: absolute; z-index: 2; bottom: 0; left: 0; right: 0; height: clamp(220px, 38%, 380px);
+  display: flex; flex-direction: column; background: var(--paper); border-top: 1px solid var(--ink-2);
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.12); transition: transform 160ms ease-out, left 140ms ease-out, right 140ms ease-out;
+}
+#drawer.shut { transform: translateY(103%); visibility: hidden; transition: transform 160ms ease-out, visibility 0s 160ms; }
+@media (prefers-reduced-motion: reduce) { #drawer, #drawer.shut { transition: none; } }
+#drawer .dhead { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 8px 16px; border-bottom: 1px solid var(--hair); }
+#drawer .dhead b { font-size: 15px; }
+#drawer .dhead .cnt { color: var(--soft); font-size: 12px; display: inline-flex; align-items: center; gap: 5px; }
+#drawer .dhead .sp { flex: 1; }
+#drawer .grid { flex: 1; overflow: auto; overscroll-behavior: contain; padding: 12px 16px 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px 24px; align-content: start; }
+#drawer .wk { min-width: 0; }
+#drawer .wk .h { display: flex; gap: 8px; align-items: baseline; font-weight: 600; }
+#drawer .wk .h .mt { align-self: flex-start; margin-top: 2px; }
+#drawer .wk .h .m { font-weight: normal; font-size: 12px; color: var(--soft); }
+#drawer .wk p { margin: 2px 0 0 54px; font-size: 13px; color: var(--soft); }
+#drawer a { color: var(--ink); text-decoration: none; }
+#drawer a:hover, #drawer a:focus-visible { text-decoration: underline; }
+@media (max-width: 700px) {
+  html, body { height: 100dvh; }
+  .bar { flex-wrap: wrap; row-gap: 6px; }
+  .bar .spacer { order: 1; }
+  .bar #clear { order: 1; }
+  .bar nav { order: 2; }
+  .bar #treectl { order: 3; flex-basis: 100%; }
+  .bar #treectl .div, #zlabel, #selstat { display: none; }
+  .bar button, .bar nav a { padding-top: 5px; padding-bottom: 5px; }
+  :root { --panel-l: 100vw; --panel-r: 100vw; }
+  #drawer { height: clamp(200px, 44%, 380px); }
+  #drawer .grid { grid-template-columns: 1fr; }
+}
+#tip {
+  position: absolute; z-index: 3; width: 300px; max-width: 80vw; pointer-events: none;
+  background: var(--paper); border: 1px solid var(--ink); padding: 6px 8px;
+}
+#tip b { display: block; }
+#tip .k { color: var(--dim-text); }
+
+#dbody { padding: 14px 16px 24px; }
+.dbody h2 { font-size: 22px; line-height: 1.2; margin-bottom: 4px; }
+.dbody h3 { font-size: 12px; font-weight: 600; color: var(--soft); margin: 18px 0 8px; padding-top: 10px; border-top: 1px solid var(--hair); }
+.dbody h3 .c { font-weight: normal; }
+.dbody p { margin: 0 0 8px; }
+.dbody .meta { font-size: 12px; color: var(--soft); margin-bottom: 12px; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.dbody .lede { font-size: 16px; line-height: 1.35; margin-bottom: 10px; }
+.dbody .none { color: var(--soft); }
+.dbody a { color: var(--ink); text-decoration: none; }
+.dbody a:hover, .dbody a:focus-visible { text-decoration: underline; }
+.dbody a.more { color: var(--ink-2); text-decoration: underline; }
+.dbody ul { margin: 0; padding: 0 0 0 16px; }
+.dbody li { padding: 1px 0; }
+.mt { display: inline-block; flex: none; min-width: 46px; text-align: center; font-size: 11px; font-weight: 600; line-height: 16px; padding: 0 6px; color: #fff; background: var(--mc, var(--soft)); border-radius: 2px; }
+.dbody dt .mt { align-self: center; margin-right: 2px; }
+.dbody dt.w { flex-wrap: nowrap; align-items: baseline; }
+.dbody dt.w .mt { align-self: flex-start; margin-top: 2px; }
+.dbody dt.w + dd { margin-left: 54px; }
+.sw { display: inline-block; width: 8px; height: 8px; flex: none; background: var(--bc, var(--ink)); }
+.btag { display: inline-flex; align-items: center; gap: 5px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.dbody a.chip { display: inline-flex; align-items: baseline; gap: 6px; font-size: 13px; padding: 2px 8px 2px 7px; border: 1px solid #b9b9b9; border-left: 4px solid var(--bc, var(--ink)); background: var(--paper); }
+.dbody a.chip:hover, .dbody a.chip:focus-visible { border-color: var(--ink); border-left-color: var(--bc, var(--ink)); text-decoration: none; }
+.chip .c { color: var(--soft); font-size: 12px; }
+.dbody dl { margin: 0; }
+.dbody dt { margin-top: 10px; font-weight: 600; display: flex; flex-wrap: wrap; gap: 0 6px; align-items: baseline; }
+.dbody dt:first-child { margin-top: 0; }
+.dbody dt .m { font-weight: normal; font-size: 12px; color: var(--soft); }
+.dbody dt .sw { align-self: center; }
+.dbody dd { margin: 1px 0 0; font-size: 13px; color: var(--soft); }
+.dbody table { font-size: 13px; }
+.dbody th { background: none; color: var(--soft); border: 0; border-bottom: 1px solid var(--hair); position: static; font-size: 11px; padding: 2px 6px 2px 0; }
+.dbody td { border: 0; border-bottom: 1px solid var(--hair); padding: 3px 6px 3px 0; }
+.dbody td.t { max-width: 210px; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+.dbody tbody tr { cursor: pointer; }
+.dbody tbody tr:hover td { background: #f0f0f0; }
+.tags { word-spacing: 4px; font-size: 12px; color: var(--soft); }
+
+#about { flex: 1; overflow: auto; }
+#about .inner { max-width: 84ch; margin: 0 auto; padding: 16px; }
+#about h1 { font-size: 20px; margin: 8px 0 6px; }
+#about .lede { margin-bottom: 14px; border-bottom: 3px double var(--ink-2); padding-bottom: 12px; }
+#about section { border-top: 1px solid var(--ink-2); padding: 10px 0 14px; }
+#about section:first-of-type { border-top: 0; }
+#about h2 { margin-bottom: 8px; }
+#about h2 .sec { color: var(--ink-2); }
+#about ul { margin: 0 0 8px; padding-left: 2ch; }
+#about table { width: auto; min-width: 40ch; }
+.build-tag { border: 1px solid var(--ink); padding: 0 6px; font-family: var(--mono); }
+</style>
+</head>
+<body>
+<header class="bar">
+  <span class="mark">Sci-fi tech tree</span>
+  <span class="grp" id="treectl">
+    <span class="div"></span>
+    <button id="t-works" aria-pressed="false" aria-controls="works">Works</button>
+    <button id="t-detail" aria-pressed="false" aria-controls="detail">Details</button>
+    <span class="div"></span>
+    <button id="z-out" aria-label="Zoom out">&minus;</button>
+    <button id="z-in" aria-label="Zoom in">+</button>
+    <button id="z-fit">Fit</button>
+    <button id="z-home">Reset</button>
+    <span id="zlabel"></span>
+    <span class="div"></span>
+  </span>
+  <span id="selstat"></span>
+  <button id="clear" hidden>Clear</button>
+  <span class="spacer"></span>
+  <nav><a href="#" id="nav-tree">Tree</a><a href="#about" id="nav-about">About</a></nav>
+</header>
+
+<main id="stage">
+  <svg id="svg" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Tech tree graph">
+    <defs>
+      <marker id="ah" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L8,4L0,8z" fill="#111"/></marker>
+      <marker id="ah-dim" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L8,4L0,8z" fill="#b4b4b4"/></marker>
+      <marker id="ah-rev" viewBox="0 0 8 8" refX="0" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M8,0L0,4L8,8z" fill="#111"/></marker>
+      <marker id="ah-rev-dim" viewBox="0 0 8 8" refX="0" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M8,0L0,4L8,8z" fill="#b4b4b4"/></marker>
+    </defs>
+    <g id="vp"><g id="lanes"></g><g id="edges"></g><g id="nodes"></g></g>
+  </svg>
+
+  <section class="panel shut" id="works" aria-label="Works">
+    <div class="phead"><h2>Works</h2><button data-close="works">Hide</button></div>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Title or author" aria-label="Filter works by title or author">
+      <select id="medium" aria-label="Medium"><option value="">All media</option></select>
+      <label style="flex-basis:100%"><input type="checkbox" id="unmapped"> Show works with 0 nodes</label>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Title</th><th>Medium</th><th class="num">Nodes</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div class="status" id="status"></div>
+  </section>
+
+  <aside class="panel shut" id="detail" aria-label="Details">
+    <div class="phead"><h2>Details</h2><button data-close="detail">Hide</button></div>
+    <div class="scroll"><div id="dbody" class="dbody" aria-live="polite"></div></div>
+  </aside>
+
+  <div id="card" hidden></div>
+  <div id="drawer" class="shut"></div>
+  <div id="tip" hidden></div>
+</main>
+
+<div id="about" hidden><div class="inner" id="about-inner"></div></div>
+
+<script>
+const D = /*__DATA__*/;
+const $ = (id) => document.getElementById(id);
+const NS = "http://www.w3.org/2000/svg";
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = (n) => n.toLocaleString("en-US");
+const store = {
+  get(k, d) { try { const v = localStorage.getItem("tt." + k); return v === null ? d : v === "1"; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("tt." + k, v ? "1" : "0"); } catch {} },
+};
+
+const nodeById = Object.fromEntries(D.nodes.map((n) => [n.id, n]));
+const worksOf = Object.fromEntries(D.nodes.map((n) => [n.id, []]));
+D.works.forEach((w) => w.tech.forEach((t) => worksOf[t].push(w)));
+const requires = Object.fromEntries(D.nodes.map((n) => [n.id, []]));
+const unlocks = Object.fromEntries(D.nodes.map((n) => [n.id, []]));
+D.edges.forEach((e) => { unlocks[e.u].push(e.v); requires[e.v].push(e.u); });
+
+let sel = null;      // {kind: "work"|"node", id}
+let hover = null;    // work id previewed from the list
+const activeWork = () => (hover !== null ? D.works[hover] : sel && sel.kind === "work" ? D.works[sel.id] : null);
+
+// ---------------------------------------------------------------- panels
+const open = { works: false, detail: false };
+function setPanel(name, on, remember = true) {
+  if (on && innerWidth <= 700) {
+    const other = name === "works" ? "detail" : "works";
+    if (open[other]) setPanel(other, false, false);
+  }
+  open[name] = on;
+  $(name).classList.toggle("shut", !on);
+  $("t-" + name).setAttribute("aria-pressed", on);
+  if (remember) store.set(name, on);
+  if (typeof layDrawer === "function" && $("drawer")) layDrawer();
+}
+for (const name of ["works", "detail"]) {
+  $("t-" + name).addEventListener("click", () => setPanel(name, !open[name]));
+  document.querySelector(`[data-close="${name}"]`).addEventListener("click", () => setPanel(name, false));
+}
+const insets = () => ({ l: open.works ? $("works").offsetWidth : 0, r: open.detail ? $("detail").offsetWidth : 0 });
+
+// ---------------------------------------------------------------- view transform
+const view = { k: 1, x: 0, y: 0 };
+const K_MIN = 0.12, K_MAX = 2.5, PAD = 20;
+const stageSize = () => ({ w: $("stage").clientWidth, h: $("stage").clientHeight });
+function applyView() {
+  $("vp").setAttribute("transform", `translate(${view.x},${view.y}) scale(${view.k})`);
+  $("zlabel").textContent = Math.round(view.k * 100) + "%";
+  hideTip();
+  placeCard();
+}
+const FOCUS_K = 1.8;
+const drawerH = () => ($("drawer").classList.contains("shut") ? 0 : $("drawer").offsetHeight);
+function layDrawer() { const i = insets(); $("drawer").style.left = i.l + "px"; $("drawer").style.right = i.r + "px"; }
+const cardW = (k) => Math.max(300, D.size.nodeW * k);
+function placeCard() {
+  const c = $("card");
+  if (c.hidden || !sel || sel.kind !== "node") return;
+  const n = nodeById[sel.id], top = n.y * view.k + view.y;
+  c.style.left = n.x * view.k + view.x + "px";
+  c.style.top = top + "px";
+  c.style.width = cardW(view.k) + "px";
+  c.style.maxHeight = Math.max(140, stageSize().h - drawerH() - Math.max(top, 0) - 12) + "px";
+}
+let anim = 0;
+function stopAnim() { if (anim) cancelAnimationFrame(anim); anim = 0; }
+function animateTo(t) {
+  stopAnim();
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { Object.assign(view, t); applyView(); return; }
+  const from = { ...view }, t0 = performance.now(), dur = 320;
+  const step = (now) => {
+    const u = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - u, 3);
+    view.k = from.k + (t.k - from.k) * e;
+    view.x = from.x + (t.x - from.x) * e;
+    view.y = from.y + (t.y - from.y) * e;
+    applyView();
+    anim = u < 1 ? requestAnimationFrame(step) : 0;
+  };
+  anim = requestAnimationFrame(step);
+}
+function focusNode(id) {
+  const s = stageSize(), i = insets(), n = nodeById[id], k = FOCUS_K;
+  animateTo({ k, x: i.l + (s.w - i.l - i.r - cardW(k)) / 2 - n.x * k, y: Math.max(36, (s.h - drawerH()) * 0.1) - n.y * k });
+}
+function zoomAt(factor, cx, cy) {
+  const k = Math.min(K_MAX, Math.max(K_MIN, view.k * factor));
+  view.x = cx - ((cx - view.x) * k) / view.k;
+  view.y = cy - ((cy - view.y) * k) / view.k;
+  view.k = k;
+  applyView();
+}
+function frame(x0, y0, x1, y1, maxK) {
+  const s = stageSize(), i = insets();
+  const aw = Math.max(120, s.w - i.l - i.r - PAD * 2), ah = Math.max(120, s.h - PAD * 2);
+  view.k = Math.max(K_MIN, Math.min(maxK, aw / (x1 - x0), ah / (y1 - y0)));
+  view.x = i.l + PAD + (aw - (x1 - x0) * view.k) / 2 - x0 * view.k;
+  view.y = PAD + (ah - (y1 - y0) * view.k) / 2 - y0 * view.k;
+  applyView();
+}
+const fitAll = () => frame(0, 0, D.size.w, D.size.h, 1);
+function home() {
+  const s = stageSize(), i = insets();
+  view.k = Math.max(0.6, Math.min(1, (s.h - PAD * 2) / D.size.h));
+  view.x = i.l + PAD;
+  view.y = Math.max(PAD, (s.h - D.size.h * view.k) / 2);
+  applyView();
+}
+function nodeBox(ids) {
+  const ns = ids.map((i) => nodeById[i]);
+  return [Math.min(...ns.map((n) => n.x)), Math.min(...ns.map((n) => n.y)),
+    Math.max(...ns.map((n) => n.x + D.size.nodeW)), Math.max(...ns.map((n) => n.y + n.h))];
+}
+function reveal(ids, all) {
+  if (!ids.length) return;
+  const s = stageSize(), i = insets(), k = view.k;
+  const vis = (id) => {
+    const n = nodeById[id], x0 = n.x * k + view.x, y0 = n.y * k + view.y;
+    return x0 >= i.l && x0 + D.size.nodeW * k <= s.w - i.r && y0 >= 0 && y0 + n.h * k <= s.h;
+  };
+  if (all ? ids.every(vis) : ids.some(vis)) return;
+  const [x0, y0, x1, y1] = nodeBox(ids), aw = s.w - i.l - i.r, bw = (x1 - x0) * k;
+  view.x = i.l + (bw <= aw - PAD * 2 ? (aw - bw) / 2 : PAD) - x0 * k;
+  view.y = (s.h - (y1 - y0) * k) / 2 - y0 * k;
+  if ((y1 - y0) * k > s.h - PAD * 2) view.y = Math.max(PAD, (s.h - D.size.h * k) / 2);
+  applyView();
+}
+$("z-in").addEventListener("click", () => { const s = stageSize(); zoomAt(1.25, s.w / 2, s.h / 2); });
+$("z-out").addEventListener("click", () => { const s = stageSize(); zoomAt(0.8, s.w / 2, s.h / 2); });
+$("z-fit").addEventListener("click", fitAll);
+$("z-home").addEventListener("click", home);
+
+const svg = $("svg");
+svg.addEventListener("wheel", (ev) => {
+  ev.preventDefault();
+  stopAnim();
+  const r = svg.getBoundingClientRect();
+  if (ev.ctrlKey || ev.metaKey) zoomAt(Math.exp(-ev.deltaY * 0.01), ev.clientX - r.left, ev.clientY - r.top);
+  else { view.x -= ev.deltaX; view.y -= ev.deltaY; applyView(); }
+}, { passive: false });
+
+const ptrs = new Map();
+let drag = null;
+svg.addEventListener("pointerdown", (ev) => {
+  if (ev.button > 0) return;
+  stopAnim();
+  ptrs.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+  svg.setPointerCapture(ev.pointerId);
+  if (ptrs.size === 1) {
+    const g = ev.target.closest && ev.target.closest(".node");
+    drag = { x: ev.clientX, y: ev.clientY, moved: false, node: g ? g.dataset.id : null };
+  } else if (drag) drag.moved = true;
+});
+svg.addEventListener("pointermove", (ev) => {
+  const p = ptrs.get(ev.pointerId);
+  if (!p) return;
+  if (ptrs.size === 2) {
+    const [a, b] = [...ptrs.values()];
+    const before = Math.hypot(a.x - b.x, a.y - b.y);
+    p.x = ev.clientX; p.y = ev.clientY;
+    const [c, d] = [...ptrs.values()];
+    const after = Math.hypot(c.x - d.x, c.y - d.y), r = svg.getBoundingClientRect();
+    if (before > 0) zoomAt(after / before, (c.x + d.x) / 2 - r.left, (c.y + d.y) / 2 - r.top);
+    return;
+  }
+  const dx = ev.clientX - p.x, dy = ev.clientY - p.y;
+  if (drag && !drag.moved && Math.hypot(ev.clientX - drag.x, ev.clientY - drag.y) < 5) return;
+  if (drag) drag.moved = true;
+  svg.classList.add("dragging");
+  p.x = ev.clientX; p.y = ev.clientY;
+  view.x += dx; view.y += dy;
+  applyView();
+});
+function endPointer(ev) {
+  if (!ptrs.delete(ev.pointerId)) return;
+  if (ptrs.size) return;
+  svg.classList.remove("dragging");
+  const d = drag;
+  drag = null;
+  if (ev.type === "pointerup" && d && !d.moved) go(d.node && !(sel && sel.kind === "node" && sel.id === d.node) ? { kind: "node", id: d.node } : null);
+}
+svg.addEventListener("pointerup", endPointer);
+svg.addEventListener("pointercancel", endPointer);
+addEventListener("keydown", (ev) => {
+  if (ev.target.matches("input, select, textarea") || ev.metaKey || ev.ctrlKey || !$("about").hidden) return;
+  const s = stageSize();
+  if (ev.key === "+" || ev.key === "=") zoomAt(1.25, s.w / 2, s.h / 2);
+  else if (ev.key === "-") zoomAt(0.8, s.w / 2, s.h / 2);
+  else if (ev.key === "0") home();
+  else if (ev.key === "Escape") go(null);
+});
+
+// ---------------------------------------------------------------- graph
+const nodeEls = {}, edgeEls = [];
+function buildGraph() {
+  const { nodeW, lineH, padY } = D.size;
+  for (const e of D.edges) {
+    const p = document.createElementNS(NS, "path");
+    p.setAttribute("d", e.d);
+    $("edges").appendChild(p);
+    edgeEls.push({ e, p });
+  }
+  for (const [i, l] of D.lanes.entries()) {
+    const g = document.createElementNS(NS, "g");
+    g.setAttribute("class", "lane");
+    g.innerHTML = `${i ? `<line x1="0" x2="${D.size.w}" y1="${l.y0 - 4}" y2="${l.y0 - 4}"/>` : ""}<rect x="16" y="${l.y0 + 5}" width="8" height="8" fill="var(--b-${l.id})"/><text x="30" y="${l.y0 + 13}">${esc(D.branches[l.id])}</text>`;
+    $("lanes").appendChild(g);
+  }
+  for (const n of D.nodes) {
+    const g = document.createElementNS(NS, "g");
+    g.setAttribute("transform", `translate(${n.x},${n.y})`);
+    g.setAttribute("tabindex", "0");
+    g.setAttribute("role", "button");
+    g.dataset.id = n.id;
+    g.setAttribute("aria-label", `${n.label}, ${worksOf[n.id].length} works`);
+    const lines = n.lines.map((l, i) => `<text x="12" y="${padY + lineH * (i + 1) - 4}">${esc(l)}</text>`).join("");
+    g.innerHTML = `<rect class="box" width="${nodeW}" height="${n.h}"/><rect class="br" width="4" height="${n.h}" fill="var(--b-${n.branch})"/>${lines}<text class="n" x="${nodeW - 8}" y="${padY + lineH - 4}">${worksOf[n.id].length}</text>`;
+    g.addEventListener("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go({ kind: "node", id: n.id }); } });
+    g.addEventListener("pointerenter", () => showTip(n));
+    g.addEventListener("pointerleave", hideTip);
+    g.addEventListener("focus", () => showTip(n));
+    g.addEventListener("blur", hideTip);
+    $("nodes").appendChild(g);
+    nodeEls[n.id] = g;
+  }
+}
+function paint() {
+  const w = activeWork();
+  let lit = null, near = null, selNode = null;
+  if (w) lit = new Set(w.tech);
+  else if (sel && sel.kind === "node") {
+    selNode = sel.id;
+    near = new Set([...requires[selNode], ...unlocks[selNode]]);
+  }
+  const active = w || selNode;
+  for (const n of D.nodes) {
+    const on = lit && lit.has(n.id), s = n.id === selNode, nr = near && near.has(n.id);
+    nodeEls[n.id].setAttribute("class", "node" + (on ? " lit" : "") + (s ? " sel" : "") + (nr ? " near" : "") + (active && !on && !s && !nr ? " dim" : ""));
+  }
+  for (const { e, p } of edgeEls) {
+    const on = lit ? lit.has(e.u) && lit.has(e.v) : selNode ? e.u === selNode || e.v === selNode : false;
+    p.setAttribute("class", "edge" + (e.rev ? " rev" : "") + (on ? " lit" : active ? " dim" : ""));
+  }
+}
+
+// ---------------------------------------------------------------- tooltip
+function showTip(n) {
+  if (drag && drag.moved) return;
+  const tip = $("tip"), w = activeWork();
+  let body;
+  if (w && w.tech.includes(n.id)) {
+    body = `<span class="k">In ${esc(w.title)}:</span> ${esc(w.why[n.id] || "No rationale written for this link yet.")}`;
+  } else {
+    body = `${esc(n.desc)} <span class="k">${fmt(worksOf[n.id].length)} works.</span>`;
+  }
+  tip.innerHTML = `<b>${esc(n.label)}</b>${body}`;
+  tip.hidden = false;
+  const r = nodeEls[n.id].getBoundingClientRect(), st = $("stage").getBoundingClientRect();
+  let x = r.left - st.left, y = r.bottom - st.top + 6;
+  x = Math.max(4, Math.min(x, st.width - tip.offsetWidth - 4));
+  if (y + tip.offsetHeight > st.height - 4) y = r.top - st.top - tip.offsetHeight - 6;
+  tip.style.left = x + "px";
+  tip.style.top = Math.max(4, y) + "px";
+}
+function hideTip() { $("tip").hidden = true; }
+
+// ---------------------------------------------------------------- works list
+function visibleWorks() {
+  const q = $("q").value.trim().toLowerCase(), m = $("medium").value, all = $("unmapped").checked;
+  const node = sel && sel.kind === "node" ? sel.id : null;
+  return D.works.filter((w) =>
+    (all || w.tech.length || (sel && sel.kind === "work" && sel.id === w.id)) &&
+    (!m || w.medium === m) &&
+    (!node || w.tech.includes(node)) &&
+    (!q || w.title.toLowerCase().includes(q) || (w.author || "").toLowerCase().includes(q)));
+}
+function renderList() {
+  const list = visibleWorks();
+  $("rows").innerHTML = list.map((w) =>
+    `<tr data-id="${w.id}" class="${sel && sel.kind === "work" && sel.id === w.id ? "on" : ""}">` +
+    `<td class="t${w.path ? "" : " ref"}" title="${esc(w.title)}">${esc(w.title)}</td><td>${mtile(w.medium)}</td><td class="num">${w.tech.length}</td></tr>`).join("");
+  const node = sel && sel.kind === "node" ? ` · node: ${nodeById[sel.id].label}` : "";
+  $("status").textContent = `${fmt(list.length)} of ${fmt(D.works.length)} works${node}`;
+}
+$("rows").addEventListener("click", (ev) => {
+  const tr = ev.target.closest("tr");
+  if (tr) go({ kind: "work", id: +tr.dataset.id });
+});
+$("rows").addEventListener("mouseover", (ev) => {
+  const tr = ev.target.closest("tr");
+  const id = tr ? +tr.dataset.id : null;
+  if (id !== hover) { hover = id; paint(); }
+});
+$("rows").addEventListener("mouseleave", () => { hover = null; paint(); });
+for (const id of ["q", "medium", "unmapped"]) $(id).addEventListener("input", renderList);
+
+// ---------------------------------------------------------------- details
+const bc = (id) => `style="--bc:var(--b-${nodeById[id].branch})"`;
+const mtile = (m) => `<span class="mt" style="--mc:var(--m-${m.toLowerCase()})">${esc(m)}</span>`;
+const workDt = (w) => `<dt class="w">${mtile(w.medium)}<span>${workLink(w)}${w.year ? ` <span class="m">${w.year}</span>` : ""}</span></dt>`;
+const nodeLink = (id) => `<span class="sw" ${bc(id)}></span><a href="#node=${id}">${esc(nodeById[id].label)}</a>`;
+const chip = (id, c) => `<a class="chip" ${bc(id)} href="#node=${id}">${esc(nodeById[id].label)}${c ? `<span class="c">${c}</span>` : ""}</a>`;
+const btag = (b) => `<span class="btag"><span class="sw" style="--bc:var(--b-${b})"></span>${esc(D.branches[b])}</span>`;
+const workLink = (w) => `<a href="#work=${encodeURIComponent(w.title)}"${w.path ? "" : ' class="ref"'}>${esc(w.title)}</a>`;
+function renderDetail() {
+  const el = $("dbody");
+  if (!sel) {
+    el.innerHTML = `<h2>Sci-fi tech tree</h2>
+      <p class="lede">A map of the technologies science fiction expects after AGI, and the stories that depict each one.</p>
+      <ul><li>Select a node to read about it and list its works.</li>
+      <li>Select a work to fill in its nodes. Hover a filled node to see why it applies.</li>
+      <li>Drag to pan. Pinch or Ctrl+scroll to zoom.</li></ul>
+      <p style="margin-top:8px"><a class="more" href="#about">About this site</a></p>
+      <h3>Branches</h3><dl>${D.lanes.map((l) => l.id).map((b) =>
+        `<dt>${btag(b)} <span class="m">${D.nodes.filter((n) => n.branch === b).length} nodes</span></dt>`).join("")}</dl>`;
+    return;
+  }
+  if (sel.kind === "work") {
+    const w = D.works[sel.id];
+    const meta = [w.medium, w.author, w.year, w.collection && `in ${w.collection}`].filter(Boolean).map((x) => `<span>${esc(x)}</span>`).join("<span>·</span>");
+    const mine = new Set(w.tech);
+    const related = D.works.filter((o) => o.id !== w.id && o.tech.length).map((o) => {
+      const shared = o.tech.filter((t) => mine.has(t)).length;
+      return { o, shared, score: shared / (mine.size + o.tech.length - shared) };
+    }).filter((r) => r.shared).sort((a, b) => b.score - a.score || b.shared - a.shared).slice(0, 10);
+    el.innerHTML = `<h2${w.path ? "" : ' class="ref"'}>${esc(w.title)}</h2><p class="meta">${meta}</p>
+      ${w.about ? `<p class="lede">${esc(w.about)}</p>` : ""}
+      <h3>Nodes <span class="c">${w.tech.length}</span></h3>
+      ${w.tech.length ? `<dl>${w.tech.map((t) => `<dt>${nodeLink(t)}</dt>${w.why[t] ? `<dd>${esc(w.why[t])}</dd>` : ""}`).join("")}</dl>` : `<p class="none">0 nodes.</p>`}
+      ${related.length ? `<h3>Closest works</h3><table><thead><tr><th>Title</th><th>Medium</th><th class="num">Shared</th></tr></thead>
+        <tbody>${related.map((r) => `<tr data-id="${r.o.id}"><td class="t${r.o.path ? "" : " ref"}" title="${esc(r.o.title)}">${esc(r.o.title)}</td><td>${mtile(r.o.medium)}</td><td class="num">${r.shared}</td></tr>`).join("")}</tbody></table>` : ""}
+      ${w.tags.length ? `<h3>Tags</h3><p class="tags">${w.tags.map((t) => "#" + esc(t)).join(" ")}</p>` : ""}`;
+  } else {
+    const n = nodeById[sel.id], ws = worksOf[n.id];
+    const co = {};
+    ws.forEach((w) => w.tech.forEach((t) => { if (t !== n.id) co[t] = (co[t] || 0) + 1; }));
+    const top = Object.entries(co).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const list = (ids) => ids.length ? `<div class="chips">${ids.map((i) => chip(i)).join("")}</div>` : `<p class="none">None. This is a starting node.</p>`;
+    const ends = `<p class="none">None.</p>`;
+    el.innerHTML = `<h2>${esc(n.label)}</h2><p class="meta">${btag(n.branch)}<span>·</span><span>${fmt(ws.length)} works</span></p>
+      <p class="lede">${esc(n.desc)}</p>${n.copy ? `<p>${esc(n.copy)}</p>` : ""}
+      <h3>Requires</h3>${list(requires[n.id])}
+      <h3>Unlocks</h3>${unlocks[n.id].length ? list(unlocks[n.id]) : ends}
+      ${top.length ? `<h3>Appears with</h3><div class="chips">${top.map(([t, c]) => chip(t, c)).join("")}</div>` : ""}
+      <h3>Works <span class="c">${ws.length}</span></h3>
+      ${ws.length ? `<dl>${ws.map((w) => `${workDt(w)}${w.why[n.id] ? `<dd>${esc(w.why[n.id])}</dd>` : ""}`).join("")}</dl>` : `<p class="none">0 works.</p>`}`;
+  }
+  el.parentElement.scrollTop = 0;
+}
+let cardAt = 0;
+function renderCard() {
+  const c = $("card"), d = $("drawer");
+  cardAt = performance.now();
+  c.hidden = !(sel && sel.kind === "node");
+  d.classList.toggle("shut", c.hidden);
+  if (c.hidden) return;
+  layDrawer();
+  const n = nodeById[sel.id], ws = worksOf[n.id];
+  c.innerHTML = `<div class="chead" ${bc(n.id)} title="Close"><span class="t">${esc(n.label)}</span><span class="x">${fmt(ws.length)} works · close</span></div>
+    <div class="cbody dbody"><p class="lede">${esc(n.desc)}</p>${n.copy ? `<p>${esc(n.copy)}</p>` : ""}
+</div>`;
+  const by = {};
+  ws.forEach((w) => { by[w.medium] = (by[w.medium] || 0) + 1; });
+  d.innerHTML = `<div class="dhead"><b>${esc(n.label)}</b><span class="cnt">${fmt(ws.length)} works</span><span class="sp"></span>
+    ${Object.entries(by).sort((a, b) => b[1] - a[1]).map(([m, c]) => `<span class="cnt">${mtile(m)}${c}</span>`).join("")}</div>
+    <div class="grid">${ws.length ? ws.map((w) => `<div class="wk"><div class="h">${mtile(w.medium)}<span>${workLink(w)}${w.year ? ` <span class="m">${w.year}</span>` : ""}</span></div>${w.why[n.id] ? `<p>${esc(w.why[n.id])}</p>` : ""}</div>`).join("") : `<p class="none">0 works.</p>`}</div>`;
+  d.querySelector(".grid").scrollTop = 0;
+  placeCard();
+}
+$("card").addEventListener("click", (ev) => { if (ev.target.closest(".chead") && performance.now() - cardAt > 500) go(null); });
+$("dbody").addEventListener("click", (ev) => {
+  const tr = ev.target.closest("tbody tr");
+  if (tr) go({ kind: "work", id: +tr.dataset.id });
+});
+
+// ---------------------------------------------------------------- about
+function renderAbout() {
+  const mapped = D.works.filter((w) => w.tech.length), logged = D.works.filter((w) => w.path);
+  const links = D.works.reduce((a, w) => a + w.tech.length, 0);
+  const why = D.works.reduce((a, w) => a + Object.keys(w.why).length, 0);
+  const row = (k, v) => `<tr><td>${k}</td><td class="num">${v}</td></tr>`;
+  const byCount = [...D.nodes].sort((a, b) => worksOf[b.id].length - worksOf[a.id].length);
+  $("about-inner").innerHTML = `
+    <h1>Sci-fi tech tree</h1>
+    <p class="lede">A map of the technologies science fiction expects after artificial general intelligence, and an index of the stories that depict each one.</p>
+    <section><h2><span class="sec">1</span> What this is</h2>
+      <p>Science fiction keeps returning to the same set of ideas about what comes after machines can think: uploaded minds, cured aging, simulated worlds, orbital industry, probes to other stars. This site arranges ${D.nodes.length} of those ideas into a tech tree of what follows, and maps ${fmt(mapped.length)} novels, stories, films, shows, comics, and games onto it.</p>
+      <p>An arrow from one node to another means the first makes the second possible, or that fiction usually treats it as a precondition. The tree is a reading of the genre. It is not a forecast.</p></section>
+    <section><h2><span class="sec">2</span> How to use it</h2>
+      <ul>
+        <li>Select a node to read about it, see what it requires and unlocks, and list every work that depicts it.</li>
+        <li>Select a work from the Works panel to fill in its nodes. Hover a filled node, or open Details, to read why that node applies to that work.</li>
+        <li>Hover a row in the Works panel to preview its nodes without selecting it.</li>
+        <li>Drag to pan. Scroll to pan; pinch or Ctrl+scroll to zoom. Keys: <code>+</code> <code>-</code> zoom, <code>0</code> reset, <code>Esc</code> clear.</li>
+        <li>The Works and Details buttons slide each panel in and out.</li>
+        <li>Every selection has its own address. Copy the URL to share a node or a work.</li>
+      </ul></section>
+    <section><h2><span class="sec">3</span> Where the data comes from</h2>
+      <p>The works are one reader's log of science fiction read and watched, plus a set of well-known reference works that have not been logged yet. Reference works are set in italics.</p>
+      <p>Which nodes a work belongs to is an editorial judgment. A node is assigned when the technology is present in the story's world; it does not have to be the subject of the plot. Works about time travel, aliens, or other premises outside the tree have 0 nodes and are hidden from the list by default.</p>
+      <p>LIMIT: the one-line summaries and per-node rationales were drafted with AI assistance from public summaries of each work and have not all been checked against the source. Expect errors. ${fmt(why)} of ${fmt(links)} work-to-node links have a rationale.</p>
+      <p>Source and corrections: <a href="https://github.com/kh3dron/scifi-database">github.com/kh3dron/scifi-database</a>.</p></section>
+    <section><h2><span class="sec">4</span> Counts</h2><table><tbody>
+      ${row("Nodes", fmt(D.nodes.length))}${row("Edges", fmt(D.edges.length))}
+      ${row("Works", fmt(D.works.length))}${row("Logged works", fmt(logged.length))}
+      ${row("Reference works", fmt(D.works.length - logged.length))}
+      ${row("Works with 1 or more nodes", fmt(mapped.length))}${row("Work-to-node links", fmt(links))}
+      </tbody></table>
+      <p></p>
+      <details><summary>Nodes by work count</summary><table><thead><tr><th>Node</th><th>Branch</th><th class="num">Works</th></tr></thead><tbody>
+      ${byCount.map((n) => `<tr><td>${nodeLink(n.id)}</td><td>${esc(D.branches[n.branch])}</td><td class="num">${worksOf[n.id].length}</td></tr>`).join("")}
+      </tbody></table></details>
+      <p></p><p><span class="build-tag">REV ${D.rev}</span></p></section>`;
+}
+
+// ---------------------------------------------------------------- routing
+function parse() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h === "about") return "about";
+  const m = h.match(/^(work|node)=(.+)$/);
+  if (!m) return null;
+  if (m[1] === "node") return nodeById[m[2]] ? { kind: "node", id: m[2] } : null;
+  const w = D.works.find((x) => x.title === m[2]);
+  return w ? { kind: "work", id: w.id } : null;
+}
+function go(s) {
+  const target = s ? (s.kind === "node" ? `#node=${s.id}` : `#work=${encodeURIComponent(D.works[s.id].title)}`) : "";
+  if (location.hash === target || (!target && location.hash.length < 2)) { if (s || sel) route(); return; }
+  if (target) location.hash = target;
+  else { history.pushState(null, "", location.pathname + location.search); route(); }
+}
+function route() {
+  const r = parse();
+  const about = r === "about";
+  $("about").hidden = !about;
+  $("stage").hidden = about;
+  $("treectl").hidden = about;
+  $("nav-about").classList.toggle("on", about);
+  $("nav-tree").classList.toggle("on", !about);
+  if (about) { $("selstat").textContent = ""; $("clear").hidden = true; return; }
+  sel = r;
+  hover = null;
+  setPanel("detail", !!sel && sel.kind === "work", false);
+  renderCard();
+  renderList(); renderDetail(); paint();
+  $("clear").hidden = !sel;
+  $("selstat").textContent = !sel ? ""
+    : sel.kind === "node" ? `Node: ${nodeById[sel.id].label} · ${worksOf[sel.id].length} works`
+    : `Work: ${D.works[sel.id].title} · ${D.works[sel.id].tech.length} nodes`;
+  if (sel && sel.kind === "node") focusNode(sel.id);
+  else if (sel) reveal(D.works[sel.id].tech, false);
+  const on = $("rows").querySelector("tr.on");
+  if (on) on.scrollIntoView({ block: "nearest" });
+}
+$("clear").addEventListener("click", () => go(null));
+addEventListener("hashchange", route);
+addEventListener("popstate", route);
+
+for (const m of [...new Set(D.works.map((w) => w.medium))].sort()) $("medium").add(new Option(m, m));
+buildGraph();
+renderAbout();
+const wide = innerWidth >= 1100;
+setPanel("works", store.get("works", wide), false);
+setPanel("detail", false, false);
+home();
+route();
+</script>
+</body>
+</html>

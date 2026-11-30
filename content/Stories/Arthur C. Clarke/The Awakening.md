@@ -2,6 +2,9 @@
 rate: 6
 author: "[[Arthur C. Clarke]]"
 read: 10/7/2022
+tech:
+  - cryonics
+  - cure
 ---
 
 #time/time-gap #time/time-travel #twist #punchline 
