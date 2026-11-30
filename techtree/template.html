@@ -207,6 +207,19 @@ svg text { font-family: var(--font); font-size: 12px; }
   #drawer { height: clamp(200px, 44%, 380px); }
   #drawer .grid { grid-template-columns: 1fr; }
 }
+#welcome { position: absolute; inset: 0; z-index: 4; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(253, 253, 253, 0.72); }
+#welcome .box { width: 100%; max-width: 520px; max-height: 100%; overflow: auto; background: var(--paper); border: 1px solid var(--ink-2); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.22); padding: 26px 28px 22px; }
+#welcome h1 { font-size: 26px; line-height: 1.15; margin-bottom: 10px; }
+#welcome .lede { font-size: 16px; line-height: 1.4; margin-bottom: 14px; }
+#welcome ul { margin: 0 0 18px; padding: 0; list-style: none; }
+#welcome li { display: flex; gap: 10px; align-items: baseline; padding: 3px 0; color: var(--soft); }
+#welcome li b { color: var(--ink); }
+#welcome .sw { align-self: center; }
+#welcome .acts { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+#welcome .acts button { padding: 6px 16px; }
+#welcome .acts button.primary { background: var(--ink-2); border-color: var(--ink-2); color: var(--paper); }
+#welcome .acts button.primary:hover { background: var(--ink); border-color: var(--ink); }
+#welcome .acts a { font-size: 13px; margin-left: auto; }
 #tip {
   position: absolute; z-index: 3; width: 300px; max-width: 80vw; pointer-events: none;
   background: var(--paper); border: 1px solid var(--ink); padding: 6px 8px;
@@ -302,6 +315,7 @@ svg text { font-family: var(--font); font-size: 12px; }
   <div id="card" hidden></div>
   <div id="drawer" class="shut"></div>
   <div id="tip" hidden></div>
+  <div id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcome-h" hidden><div class="box" id="welcome-box"></div></div>
 </main>
 
 <div id="works" hidden><div class="inner">
@@ -497,7 +511,7 @@ addEventListener("keydown", (ev) => {
   if (ev.key === "+" || ev.key === "=") zoomAt(1.25, s.w / 2, s.h / 2);
   else if (ev.key === "-") zoomAt(0.8, s.w / 2, s.h / 2);
   else if (ev.key === "0") home();
-  else if (ev.key === "Escape") go(null);
+  else if (ev.key === "Escape") { if (!$("welcome").hidden) closeWelcome(); else go(null); }
 });
 
 // ---------------------------------------------------------------- graph
@@ -743,6 +757,29 @@ function renderAbout() {
       <p></p><p><span class="build-tag">REV ${D.rev}</span></p></section>`;
 }
 
+// ---------------------------------------------------------------- welcome
+function closeWelcome() {
+  $("welcome").hidden = true;
+  store.set("welcomed", true);
+}
+function showWelcome() {
+  const mapped = D.works.filter((w) => w.tech.length).length;
+  $("welcome-box").innerHTML = `<h1 id="welcome-h">Sci-fi tech tree</h1>
+    <p class="lede">A map of the futures science fiction imagines after thinking machines: ${D.nodes.length} ideas, from uploaded minds to Dyson spheres, arranged as a tech tree, with ${fmt(mapped)} novels, films, shows, and stories placed on it.</p>
+    <ul>
+      <li><span class="sw" style="--bc:var(--b-mind)"></span><span><b>Click an idea</b> to read about it and see every work that depicts it.</span></li>
+      <li><span class="sw" style="--bc:var(--b-space)"></span><span><b>Follow the arrows</b> left to right: each idea makes the next ones possible.</span></li>
+      <li><span class="sw" style="--bc:var(--b-ai)"></span><span><b>Open Works</b> to find a title and light up its ideas on the tree.</span></li>
+    </ul>
+    <div class="acts"><button type="button" class="primary" id="w-go">Explore the tree</button><button type="button" id="w-works">Browse works</button><a href="#about">About this site</a></div>`;
+  $("welcome").hidden = false;
+  $("w-go").addEventListener("click", closeWelcome);
+  $("w-works").addEventListener("click", () => { closeWelcome(); location.hash = "#works"; });
+  $("welcome-box").querySelector("a").addEventListener("click", closeWelcome);
+  $("w-go").focus();
+}
+$("welcome").addEventListener("pointerdown", (ev) => { if (ev.target === $("welcome")) closeWelcome(); });
+
 // ---------------------------------------------------------------- routing
 function parse() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -796,6 +833,7 @@ renderAbout();
 setPanel("detail", false);
 home();
 route();
+if (location.hash.length < 2 && !store.get("welcomed", false)) showWelcome();
 </script>
 </body>
 </html>
