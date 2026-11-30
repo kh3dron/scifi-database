@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scifi DB</title>
-<meta name="description" content="A map of the technologies science fiction expects after AGI, and the stories that depict each one.">
+<meta name="description" content="A tech tree of tropes and technologies from science fiction stories.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%235b21b6'/%3E%3Cpath d='M3 8h4M7 4v8M7 4h6M7 12h6' stroke='%23fdfdfd' stroke-width='2' fill='none'/%3E%3C/svg%3E">
 <style>
 :root {
@@ -654,7 +654,7 @@ function renderDetail() {
   const el = $("dbody");
   if (!sel) {
     el.innerHTML = `<h2>Scifi DB</h2>
-      <p class="lede">A map of the technologies science fiction expects after AGI, and the stories that depict each one.</p>
+      <p class="lede">A tech tree of tropes and technologies from science fiction stories.</p>
       <ul><li>Select a node to read about it and list its works.</li>
       <li>Select a work to fill in its nodes. Hover a filled node to see why it applies.</li>
       <li>Drag to pan. Pinch or Ctrl+scroll to zoom.</li></ul>
@@ -731,7 +731,7 @@ function renderAbout() {
   const byCount = [...D.nodes].sort((a, b) => worksOf[b.id].length - worksOf[a.id].length);
   $("about-inner").innerHTML = `
     <h1>Scifi DB</h1>
-    <p class="lede">A map of the technologies science fiction expects after artificial general intelligence, and an index of the stories that depict each one.</p>
+    <p class="lede">A tech tree of tropes and technologies from science fiction stories.</p>
     <section><h2><span class="sec">1</span> What this is</h2>
       <p>Science fiction keeps returning to the same set of ideas about what comes after machines can think: uploaded minds, cured aging, simulated worlds, orbital industry, probes to other stars. This site arranges ${D.nodes.length} of those ideas into a tech tree of what follows, and maps ${fmt(mapped.length)} novels, stories, films, shows, comics, and games onto it.</p>
       <p>An arrow from one node to another means the first makes the second possible, or that fiction usually treats it as a precondition. The tree is a reading of the genre. It is not a forecast.</p></section>
