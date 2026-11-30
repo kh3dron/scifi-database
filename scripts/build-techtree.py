@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the tech tree explorer and vault pages.
 
-Inputs:  techtree/tree.toml, techtree/library.toml, techtree/annotations/*.toml,
+Inputs:  techtree/tree.toml, techtree/library.toml, techtree/links.toml, techtree/annotations/*.toml,
          techtree/template.html,
          `tech:` frontmatter lists in content/{Comics,Movies,Novels,Stories,TV}
 Outputs: content/tech-tree.html, content/Tech Tree/*.md
@@ -15,6 +15,7 @@ import sys
 import textwrap
 import tomllib
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
@@ -65,6 +66,35 @@ def fm_list(fm, key):
             break
         out.append(item.group(1).strip("\"'"))
     return out
+
+
+def load_links(nodes, works):
+    links = tomllib.loads((SRC / "links.toml").read_text(encoding="utf-8"))
+    for nid, title in links.get("wikipedia", {}).items():
+        if nid not in nodes:
+            fail(f"links.toml: wikipedia entry for unknown node {nid!r}")
+        page, _, frag = title.partition("#")
+        url = "https://en.wikipedia.org/wiki/" + quote(page.replace(" ", "_"))
+        nodes[nid]["wiki"] = url + ("#" + quote(frag.replace(" ", "_")) if frag else "")
+    book = lambda i: f"https://www.goodreads.com/book/show/{i}"
+    find = lambda q: "https://www.goodreads.com/search?q=" + quote(q)
+    titles = {w["title"] for w in works}
+    for table in ("goodreads", "goodreads_search"):
+        for t in links.get(table, {}):
+            if t not in titles:
+                print(f"WARN: links.toml [{table}]: no work titled {t!r}")
+    for w in works:
+        t, c = w["title"], w["collection"]
+        if t in links.get("goodreads", {}):
+            w["gr"] = [book(links["goodreads"][t]), "Goodreads"]
+        elif t in links.get("goodreads_search", {}):
+            w["gr"] = [find(links["goodreads_search"][t]), "Search Goodreads"]
+        elif c in links.get("goodreads_collection", {}):
+            w["gr"] = [book(links["goodreads_collection"][c]), "Collection on Goodreads"]
+        elif c in links.get("goodreads_collection_search", {}):
+            w["gr"] = [find(links["goodreads_collection_search"][c]), "Search Goodreads for the collection"]
+        else:
+            w["gr"] = None
 
 
 def load_tree():
@@ -467,6 +497,7 @@ def write_pages(nodes, branches, edges, works):
 def main():
     nodes, branches, edges = load_tree()
     works = load_works(nodes)
+    load_links(nodes, works)
     lay = layout(nodes, edges, list(branches))
     titles = write_pages(nodes, branches, edges, works)
 
@@ -480,6 +511,7 @@ def main():
                 "branch": n["branch"],
                 "desc": n["desc"],
                 "copy": n.get("copy"),
+                "wiki": n.get("wiki"),
                 "page": f"Tech Tree/{titles[nid]}",
                 **lay["pos"][nid],
             }

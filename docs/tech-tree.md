@@ -65,7 +65,8 @@ The build prints `WARN:` for an annotation whose title matches no work, or whose
 ## 3 Build
 
 - Script: `scripts/build-techtree.py`. Python 3.11+, standard library only.
-- Inputs: `techtree/tree.toml`, `techtree/library.toml`, `techtree/annotations/*.toml`, `techtree/template.html`, `tech` frontmatter under `content/{Comics,Movies,Novels,Stories,TV}`.
+- External links live in `techtree/links.toml`: `[wikipedia]` maps a node id to an article title; `[goodreads]` maps a work title to a book id; `[goodreads_search]` gives a search query where no id is known; `[goodreads_collection]` and `[goodreads_collection_search]` do the same per story collection. The node card shows the Wikipedia link; the work Details panel shows the Goodreads link. A node or work with no entry shows no link.
+- Inputs: `techtree/tree.toml`, `techtree/library.toml`, `techtree/links.toml`, `techtree/annotations/*.toml`, `techtree/template.html`, `tech` frontmatter under `content/{Comics,Movies,Novels,Stories,TV}`.
 - Outputs: `content/tech-tree.html` (self-contained, data inlined), `content/Tech Tree/*.md` (frontmatter `generated: true`; overwritten on every build; pages for removed nodes are deleted).
 - The build exits non-zero on an unknown node id, a duplicate edge, or a page title that collides with an existing note.
 - Layout is computed at build time: layered left to right, longest-path ranking, barycenter ordering.

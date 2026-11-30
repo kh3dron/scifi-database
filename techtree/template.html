@@ -238,6 +238,7 @@ svg text { font-family: var(--font); font-size: 12px; }
 .dbody a { color: var(--ink); text-decoration: none; }
 .dbody a:hover, .dbody a:focus-visible { text-decoration: underline; }
 .dbody a.more { color: var(--ink-2); text-decoration: underline; }
+.dbody .ext { font-size: 13px; margin: 10px 0 0; }
 .dbody ul { margin: 0; padding: 0 0 0 16px; }
 .dbody li { padding: 1px 0; }
 .mt { display: inline-block; flex: none; min-width: 46px; text-align: center; font-size: 11px; font-weight: 600; line-height: 16px; padding: 0 6px; color: #fff; background: var(--mc, var(--soft)); border-radius: 2px; }
@@ -647,6 +648,7 @@ const workDt = (w) => `<dt class="w">${mtile(w.medium)}<span>${workLink(w)}${w.y
 const nodeLink = (id) => `<span class="sw" ${bc(id)}></span><a href="#node=${id}">${esc(nodeById[id].label)}</a>`;
 const chip = (id, c) => `<a class="chip" ${bc(id)} href="#node=${id}">${esc(nodeById[id].label)}${c ? `<span class="c">${c}</span>` : ""}</a>`;
 const btag = (b) => `<span class="btag"><span class="sw" style="--bc:var(--b-${b})"></span>${esc(D.branches[b])}</span>`;
+const ext = (url, label) => `<a class="more" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} &#8599;</a>`;
 const workLink = (w) => `<a href="#work=${encodeURIComponent(w.title)}"${w.path ? "" : ' class="ref"'}>${esc(w.title)}</a>`;
 function renderDetail() {
   const el = $("dbody");
@@ -671,6 +673,7 @@ function renderDetail() {
     }).filter((r) => r.shared).sort((a, b) => b.score - a.score || b.shared - a.shared).slice(0, 10);
     el.innerHTML = `<h2${w.path ? "" : ' class="ref"'}>${esc(w.title)}</h2><p class="meta">${meta}</p>
       ${w.about ? `<p class="lede">${esc(w.about)}</p>` : ""}
+      ${w.gr ? `<p class="ext">${ext(w.gr[0], w.gr[1])}</p>` : ""}
       <h3>Ideas <span class="c">${w.tech.length}</span></h3>
       ${w.tech.length ? `<dl>${w.tech.map((t) => `<dt>${nodeLink(t)}</dt>${w.why[t] ? `<dd>${esc(w.why[t])}</dd>` : ""}`).join("")}</dl>` : `<p class="none">Not on the tree yet.</p>`}
       ${related.length ? `<h3>Closest works</h3><table><thead><tr><th>Title</th><th>Medium</th><th class="num">Shared</th></tr></thead>
@@ -704,7 +707,7 @@ function renderCard() {
   const n = nodeById[sel.id], ws = worksOf[n.id];
   c.innerHTML = `<div class="chead" ${bc(n.id)} title="Close"><span class="t">${esc(n.label)}</span><span class="x">${fmt(ws.length)} works · close</span></div>
     <div class="cbody dbody"><p class="lede">${esc(n.desc)}</p>${n.copy ? `<p>${esc(n.copy)}</p>` : ""}
-</div>`;
+${n.wiki ? `<p class="ext">${ext(n.wiki, "Wikipedia")}</p>` : ""}</div>`;
   const by = {};
   ws.forEach((w) => { by[w.medium] = (by[w.medium] || 0) + 1; });
   d.innerHTML = `<div class="dhead"><b>${esc(n.label)}</b><span class="cnt">${fmt(ws.length)} works</span><span class="sp"></span>
