@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sci-fi tech tree</title>
+<title>Scifi DB</title>
 <meta name="description" content="A map of the technologies science fiction expects after AGI, and the stories that depict each one.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%235b21b6'/%3E%3Cpath d='M3 8h4M7 4v8M7 4h6M7 12h6' stroke='%23fdfdfd' stroke-width='2' fill='none'/%3E%3C/svg%3E">
 <style>
@@ -281,7 +281,7 @@ svg text { font-family: var(--font); font-size: 12px; }
 </head>
 <body>
 <header class="bar">
-  <span class="mark">Sci-fi tech tree</span>
+  <span class="mark">Scifi DB</span>
   <span class="grp" id="treectl">
     <span class="div"></span>
     <button id="z-out" aria-label="Zoom out">&minus;</button>
@@ -653,7 +653,7 @@ const workLink = (w) => `<a href="#work=${encodeURIComponent(w.title)}"${w.path 
 function renderDetail() {
   const el = $("dbody");
   if (!sel) {
-    el.innerHTML = `<h2>Sci-fi tech tree</h2>
+    el.innerHTML = `<h2>Scifi DB</h2>
       <p class="lede">A map of the technologies science fiction expects after AGI, and the stories that depict each one.</p>
       <ul><li>Select a node to read about it and list its works.</li>
       <li>Select a work to fill in its nodes. Hover a filled node to see why it applies.</li>
@@ -730,7 +730,7 @@ function renderAbout() {
   const row = (k, v) => `<tr><td>${k}</td><td class="num">${v}</td></tr>`;
   const byCount = [...D.nodes].sort((a, b) => worksOf[b.id].length - worksOf[a.id].length);
   $("about-inner").innerHTML = `
-    <h1>Sci-fi tech tree</h1>
+    <h1>Scifi DB</h1>
     <p class="lede">A map of the technologies science fiction expects after artificial general intelligence, and an index of the stories that depict each one.</p>
     <section><h2><span class="sec">1</span> What this is</h2>
       <p>Science fiction keeps returning to the same set of ideas about what comes after machines can think: uploaded minds, cured aging, simulated worlds, orbital industry, probes to other stars. This site arranges ${D.nodes.length} of those ideas into a tech tree of what follows, and maps ${fmt(mapped.length)} novels, stories, films, shows, comics, and games onto it.</p>
@@ -767,7 +767,7 @@ function closeWelcome() {
 }
 function showWelcome() {
   const mapped = D.works.filter((w) => w.tech.length).length;
-  $("welcome-box").innerHTML = `<h1 id="welcome-h">Sci-fi tech tree</h1>
+  $("welcome-box").innerHTML = `<h1 id="welcome-h">Scifi DB</h1>
     <p class="lede">A map of the futures science fiction imagines after thinking machines: ${D.nodes.length} ideas, from uploaded minds to Dyson spheres, arranged as a tech tree, with ${fmt(mapped)} novels, films, shows, and stories placed on it.</p>
     <ul>
       <li><span class="sw" style="--bc:var(--b-mind)"></span><span><b>Click an idea</b> to read about it and see every work that depicts it.</span></li>
