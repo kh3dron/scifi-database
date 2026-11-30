@@ -768,7 +768,7 @@ function closeWelcome() {
 function showWelcome() {
   const mapped = D.works.filter((w) => w.tech.length).length;
   $("welcome-box").innerHTML = `<h1 id="welcome-h">Scifi DB</h1>
-    <p class="lede">A map of the futures science fiction imagines after thinking machines: ${D.nodes.length} ideas, from uploaded minds to Dyson spheres, arranged as a tech tree, with ${fmt(mapped)} novels, films, shows, and stories placed on it.</p>
+    <p class="lede">A tech tree of tropes and technologies from science fiction stories.</p>
     <ul>
       <li><span class="sw" style="--bc:var(--b-mind)"></span><span><b>Click an idea</b> to read about it and see every work that depicts it.</span></li>
       <li><span class="sw" style="--bc:var(--b-space)"></span><span><b>Follow the arrows</b> left to right: each idea makes the next ones possible.</span></li>
