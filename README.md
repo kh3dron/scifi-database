@@ -1,7 +1,7 @@
 # Global Statistics
 * Total Pages: 286
 * Total Tag occurrences: 994
-* Total Link occurrences: 247
+* Total Link occurrences: 248
 
 
 # Pages by Category:
@@ -140,7 +140,7 @@ Tags by usage:
 * #space/asteroids: 1
 
 
-# Unique links: 127
+# Unique links: 128
 Links by usage:
 * Arthur C. Clarke: 36
 * Greg Eagan: 20
@@ -243,6 +243,7 @@ Links by usage:
 * Stories: 1
 * Stranger in a Strange Land: 1
 * TV: 1
+* Tech Tree/index|Tech Tree: 1
 * Tenet: 1
 * The Congress: 1
 * The Dark Forest: 1
